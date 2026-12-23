@@ -15,117 +15,147 @@ License: BSD-3-Clause
 Priority: optional
 
 Package: alsa-ucm-conf
-Version: 1.2.15.3-r0
+Version: 1.2.16.1-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9ef18eb29ef44a3159691a4a78307e25
-SHA256sum: f970c12c3cbc38355e287385e4ddbb10fd330de3ee301505fec95cf7c33fb980
-Size: 114374
-Filename: alsa-ucm-conf_1.2.15.3-r0_all.ipk
-Source: alsa-ucm-conf_1.2.15.3.bb
+MD5Sum: 712a906856c510d0b080f434f7f863f6
+SHA256sum: 012bbd8c5ae802ae6a2e2b37c8482eeaf68dcece4157277fa7fe953cf0e2867f
+Size: 123224
+Filename: alsa-ucm-conf_1.2.16.1-r0_all.ipk
+Source: alsa-ucm-conf_1.2.16.1.bb
 Description: ALSA Use Case Manager configuration
 OE: alsa-ucm-conf
 HomePage: https://alsa-project.org
 License: BSD-3-Clause
 Priority: optional
 
-Package: autoconf-archive-doc
-Version: 2024.10.16-r0
-Section: doc
-Architecture: all
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: d2aa47bf544da663ff7a746d393649ee
-SHA256sum: 23e575776bf0ed36d86b4aff702e94fdf38dc0ebac2d64b31a566aebf0aeb626
-Size: 182546
-Filename: autoconf-archive-doc_2024.10.16-r0_all.ipk
-Source: autoconf-archive_2024.10.16.bb
-Description: a collection of freely re-usable Autoconf macros - Documentation files
-OE: autoconf-archive
-HomePage: http://www.gnu.org/software/autoconf-archive/
-License: GPL-3.0-with-autoconf-exception
-Priority: optional
-
-Package: autoconf-archive
-Version: 2024.10.16-r0
-Section: devel
-Architecture: all
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 292ddc19563d583692fef9e43d866d2c
-SHA256sum: 02b4ca292e40cbfea69fcfd1bd4c4be8d402760bf3e3b06914cf5971523a4a7b
-Size: 406986
-Filename: autoconf-archive_2024.10.16-r0_all.ipk
-Source: autoconf-archive_2024.10.16.bb
-Description: a collection of freely re-usable Autoconf macros
-OE: autoconf-archive
-HomePage: http://www.gnu.org/software/autoconf-archive/
-License: GPL-3.0-with-autoconf-exception
-Priority: optional
-
 Package: ca-certificates-dbg
-Version: 20250419-r0
+Version: 20260816-r0
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 5668c6f4efb64dbd79ac29dc2aaddfe2
-SHA256sum: 06cd4e0ad753c0808055e38800d38de37b222f394a7c0c42b53705b5afd1f5db
-Size: 706
-Filename: ca-certificates-dbg_20250419-r0_all.ipk
-Source: ca-certificates_20250419.bb
+MD5Sum: a216a80739c327f61b5d28b9ac68ff84
+SHA256sum: 8891f3a0e66d6549d958b7b5494503cb812cfad604512dc71fe70f4ea9d463ce
+Size: 708
+Filename: ca-certificates-dbg_20260816-r0_all.ipk
+Source: ca-certificates_20260816.bb
 Description: Common CA certificates - Debugging files
 OE: ca-certificates
 HomePage: http://packages.debian.org/sid/ca-certificates
-License: GPL-2.0-or-later & MPL-2.0
+License: GPL-2.0-or-later AND MPL-2.0
 Priority: optional
 
 Package: ca-certificates-dev
-Version: 20250419-r0
-Recommends: ca-certificates (= 20250419-r0), openssl-bin-dev, openssl-dev
+Version: 20260816-r0
+Recommends: ca-certificates (= 20260816-r0), openssl-bin-dev, openssl-dev
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 886832bb087cf2819a6a4df195a3e257
-SHA256sum: 5ad6c928df6fdad648ab642307e331f3238219de20bf4bdf55028a0693203d86
-Size: 752
-Filename: ca-certificates-dev_20250419-r0_all.ipk
-Source: ca-certificates_20250419.bb
+MD5Sum: 8657b805eb26134ad01ae630b99ac4ee
+SHA256sum: a5147a3b521ac9f5e8aa8297cd8cd17bb0df8b28b692564e12f2f4f56775002e
+Size: 754
+Filename: ca-certificates-dev_20260816-r0_all.ipk
+Source: ca-certificates_20260816.bb
 Description: Common CA certificates - Development files
 OE: ca-certificates
 HomePage: http://packages.debian.org/sid/ca-certificates
-License: GPL-2.0-or-later & MPL-2.0
+License: GPL-2.0-or-later AND MPL-2.0
 Priority: optional
 
 Package: ca-certificates-doc
-Version: 20250419-r0
+Version: 20260816-r0
 Section: doc
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 236bd80036e6e95c49739e6fa2b09f0a
-SHA256sum: 55cfe4be41a35de391a336bd80f7f3e8a2050db227514a8e79f6223252ee4569
-Size: 2330
-Filename: ca-certificates-doc_20250419-r0_all.ipk
-Source: ca-certificates_20250419.bb
+MD5Sum: 6df499f27e5311a457650a5ecb8caf5a
+SHA256sum: 983c9bb799790e3b0c534c28eec39efe0918a0e202b43c4ca713c2b6e51e5190
+Size: 2338
+Filename: ca-certificates-doc_20260816-r0_all.ipk
+Source: ca-certificates_20260816.bb
 Description: Common CA certificates - Documentation files
 OE: ca-certificates
 HomePage: http://packages.debian.org/sid/ca-certificates
-License: GPL-2.0-or-later & MPL-2.0
+License: GPL-2.0-or-later AND MPL-2.0
 Priority: optional
 
 Package: ca-certificates
-Version: 20250419-r0
+Version: 20260816-r0
 Depends: openssl, openssl-bin
 Section: misc
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 5646d0bde6f775c8b022e20154c72558
-SHA256sum: d2e9f0e421b76d1bb31ee1e1d35464cfcf6067d6dc206fa71e51c43ad56afe39
-Size: 136350
-Filename: ca-certificates_20250419-r0_all.ipk
-Source: ca-certificates_20250419.bb
+MD5Sum: b3bf737636e9f2f8e2ea458731705e06
+SHA256sum: 0983e8f85fa06c5c50eb8673b9ab11458d6dd71265666c3e84094a9844900f9c
+Size: 112386
+Filename: ca-certificates_20260816-r0_all.ipk
+Source: ca-certificates_20260816.bb
 Description: Common CA certificates
 OE: ca-certificates
 HomePage: http://packages.debian.org/sid/ca-certificates
-License: GPL-2.0-or-later & MPL-2.0
+License: GPL-2.0-or-later AND MPL-2.0
+Priority: optional
+
+Package: enigma2-plugin-extensions-autobackup-dbg
+Version: 2.0+git320+dc77532-r2
+Section: devel
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 72bdfc951646faa3321bda83c5703a53
+SHA256sum: a6e74ca091aaf339fbe5dbb842da8a9a3c80594029490564d991ef4debc836a9
+Size: 662
+Filename: enigma2-plugin-extensions-autobackup-dbg_2.0+git320+dc77532-r2_all.ipk
+Source: enigma2-plugin-extensions-autobackup.bb
+Description: Backup settings and restore them automatically - Debugging files
+OE: enigma2-plugin-extensions-autobackup
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-autobackup-dev
+Version: 2.0+git320+dc77532-r2
+Recommends: enigma2-plugin-extensions-autobackup (= 2.0+git320+dc77532-r2), python3-core-dev, python3-dev
+Section: devel
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: fecbab8de9a1ca8ffe3ddb14868243e7
+SHA256sum: 320bad3f67bc7bac58b0751ee6b6be29fd45b0c5ef9797c7c550d45a80651c2d
+Size: 710
+Filename: enigma2-plugin-extensions-autobackup-dev_2.0+git320+dc77532-r2_all.ipk
+Source: enigma2-plugin-extensions-autobackup.bb
+Description: Backup settings and restore them automatically - Development files
+OE: enigma2-plugin-extensions-autobackup
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-autobackup-src
+Version: 2.0+git320+dc77532-r2
+Section: devel
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: c3b2452eddfe74d4d6e52cf56ef0c2bc
+SHA256sum: 71b3b7c5ca1b38400f34719ed5d3dea336fe2edbfee324211c9c1e5401ad3567
+Size: 19116
+Filename: enigma2-plugin-extensions-autobackup-src_2.0+git320+dc77532-r2_all.ipk
+Source: enigma2-plugin-extensions-autobackup.bb
+Description: Backup settings and restore them automatically - Source files
+OE: enigma2-plugin-extensions-autobackup
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-autobackup
+Version: 2.0+git320+dc77532-r2
+Depends: python3-core
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: ad9aaed4e0abd972459bec2d8ba38dfd
+SHA256sum: dbace43a49562cc3a1f2845a385e9ab6ae6d48e88e064286f1d1ee2ccbdfbf0a
+Size: 74274
+Filename: enigma2-plugin-extensions-autobackup_2.0+git320+dc77532-r2_all.ipk
+Source: enigma2-plugin-extensions-autobackup.bb
+Description: Backup settings and restore them automatically
+OE: enigma2-plugin-extensions-autobackup
+License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-checkpycode-dbg
@@ -133,15 +163,15 @@ Version: 1.1+git21+0d43dbf-r0
 Section: devel
 Architecture: all
 Maintainer: Vasiliks
-MD5Sum: 46460ccbf0767f730aa1e1baaf388ae3
-SHA256sum: 25ee09d38f9209f214cb43dbfc8b954b40670977690f164afaddd55decadbc34
-Size: 596
+MD5Sum: f91f9019a0b59a8b1c77fb05cb007f9f
+SHA256sum: a1ca32614adbc1ab06cf5a59208d62593f83fae5b6950f5e1f71ea0253800913
+Size: 602
 Filename: enigma2-plugin-extensions-checkpycode-dbg_1.1+git21+0d43dbf-r0_all.ipk
 Source: enigma2-plugin-extensions-checkpycode.bb
 Description: Tool to check your Python code  - Debugging files
 OE: enigma2-plugin-extensions-checkpycode
 HomePage: http://gisclub.tv
-License: PD
+License: LicenseRef-PD
 Priority: required
 
 Package: enigma2-plugin-extensions-checkpycode-dev
@@ -150,15 +180,15 @@ Recommends: enigma2-plugin-extensions-checkpycode (= 1.1+git21+0d43dbf-r0), pyth
 Section: devel
 Architecture: all
 Maintainer: Vasiliks
-MD5Sum: 424a7a044a9fb5f5b322d55757d7143a
-SHA256sum: 6b0a8de8ec652d0998dff7a3ff8dcf177359f03d06ea4097754320d2c6c590e2
-Size: 644
+MD5Sum: d68eac9e76c31324c6ccc36ceb2e7283
+SHA256sum: 1911532c8b7cff31306d596a7713da9d3525fe70db66c06c8eb0eb65e71139a5
+Size: 650
 Filename: enigma2-plugin-extensions-checkpycode-dev_1.1+git21+0d43dbf-r0_all.ipk
 Source: enigma2-plugin-extensions-checkpycode.bb
 Description: Tool to check your Python code  - Development files
 OE: enigma2-plugin-extensions-checkpycode
 HomePage: http://gisclub.tv
-License: PD
+License: LicenseRef-PD
 Priority: required
 
 Package: enigma2-plugin-extensions-checkpycode
@@ -167,47 +197,30 @@ Depends: python3-core
 Section: base
 Architecture: all
 Maintainer: Vasiliks
-MD5Sum: 15d389b96b333357c904c6b8f34c711d
-SHA256sum: 9abc9e52a90d0a556b6c0b9d630dc5c3b806482fa8cff055295b56611fe11051
-Size: 316762
+MD5Sum: 3771c785cfa3a15de32004c2a2ba6247
+SHA256sum: 4e6973a2cee40e9bfa4f4ae118707802512ace9b60a4761d2aca917345184fef
+Size: 316770
 Filename: enigma2-plugin-extensions-checkpycode_1.1+git21+0d43dbf-r0_all.ipk
 Source: enigma2-plugin-extensions-checkpycode.bb
 Description: Tool to check your Python code
 OE: enigma2-plugin-extensions-checkpycode
 HomePage: http://gisclub.tv
-License: PD
+License: LicenseRef-PD
 Priority: required
-
-Package: enigma2-plugin-extensions-epgimport-sources
-Version: git167+1a807d40+1a807d4ec6-r0
-Replaces: enigma2-plugin-extensions-epgimport-rytec, enigma2-plugin-extensions-xmltvimport-rytec
-Conflicts: enigma2-plugin-extensions-epgimport-rytec, enigma2-plugin-extensions-xmltvimport-rytec
-Section: base
-Architecture: all
-Maintainer: Doglover @ https://forums.openpli.org/forum/52-en-rytec-xmltv-and-epg-support/
-MD5Sum: db0aacd909026af27ed7728f1898ce4d
-SHA256sum: d1c14cba8fa2920af5710ef139336d1422f29f71886fe950881460331f346914
-Size: 3794
-Filename: enigma2-plugin-extensions-epgimport-sources_git167+1a807d40+1a807d4ec6-r0_all.ipk
-Source: enigma2-plugin-extensions-epgimport-sources.bb
-Description: enigma2-plugin-extensions-epgimport-sources version git-r0
-OE: enigma2-plugin-extensions-epgimport-sources
-License: GPL-2.0-only
-Priority: optional
 
 Package: enigma2-plugin-extensions-timeseekbar-dbg
 Version: 1.1+git6+7473f83-r0
 Section: devel
 Architecture: all
 Maintainer: AliAbdul <nabil1978@web.de>, Dima73 <Dima-73@inbox.lv>, vadim72, nikolasi, MegANDREtH, Vasiliks
-MD5Sum: 6996fc898b08037d1e1e6196270fe6de
-SHA256sum: 9fca18760bdca02f3d0d92aa35f5c00a3af6f379c1a621139a1053bfc63fd4d8
-Size: 644
+MD5Sum: d16404b9fcbeb656aea9c876960682bf
+SHA256sum: f72772aa90281aca6a75bf61ee28c592b9de82f3e73312d81cc6c460f4a0630a
+Size: 648
 Filename: enigma2-plugin-extensions-timeseekbar-dbg_1.1+git6+7473f83-r0_all.ipk
 Source: enigma2-plugin-extensions-timeseekbar.bb
 Description: Enigma2 plugin to  - Debugging files
 OE: enigma2-plugin-extensions-timeseekbar
-License: Proprietary
+License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-timeseekbar-dev
@@ -216,14 +229,14 @@ Recommends: enigma2-plugin-extensions-timeseekbar (= 1.1+git6+7473f83-r0), pytho
 Section: devel
 Architecture: all
 Maintainer: AliAbdul <nabil1978@web.de>, Dima73 <Dima-73@inbox.lv>, vadim72, nikolasi, MegANDREtH, Vasiliks
-MD5Sum: 0effe1adccde5704355c525cb19dc77e
-SHA256sum: 0ff6de74143b94e11b39aba2c3ff0727881c321e9b249a134ec91cfd5f37b570
-Size: 692
+MD5Sum: 614137b33dad02354a1c0e4aa03de5ce
+SHA256sum: 6fe5b7f497ea8bef5d812ff82bada6bc5b900e455ea34254690f3706a9d5249c
+Size: 700
 Filename: enigma2-plugin-extensions-timeseekbar-dev_1.1+git6+7473f83-r0_all.ipk
 Source: enigma2-plugin-extensions-timeseekbar.bb
 Description: Enigma2 plugin to  - Development files
 OE: enigma2-plugin-extensions-timeseekbar
-License: Proprietary
+License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-timeseekbar
@@ -232,14 +245,14 @@ Depends: python3-core
 Section: base
 Architecture: all
 Maintainer: AliAbdul <nabil1978@web.de>, Dima73 <Dima-73@inbox.lv>, vadim72, nikolasi, MegANDREtH, Vasiliks
-MD5Sum: 2ea676248d1b07679ae9b13b7db9cd49
-SHA256sum: 48ab48cdb695b35890e506a75ef55f5c7e51874ef021b831532cb9e0102255db
-Size: 19826
+MD5Sum: 87dab4bdbce86813d5be32a7db0220c9
+SHA256sum: b3f6722fff9af19cae6b5547815b14d153f08a0cf6ab17d3f8ae748619e6c9ba
+Size: 19830
 Filename: enigma2-plugin-extensions-timeseekbar_1.1+git6+7473f83-r0_all.ipk
 Source: enigma2-plugin-extensions-timeseekbar.bb
 Description: Enigma2 plugin to
 OE: enigma2-plugin-extensions-timeseekbar
-License: Proprietary
+License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-vzaphistory-dbg
@@ -247,15 +260,15 @@ Version: 1.0+git23+c6b1125-r0
 Section: devel
 Architecture: all
 Maintainer: Vasiliks
-MD5Sum: 35d06cef2dc4e1a988ed6e64f1592579
-SHA256sum: 9705b17dd803b84727c86478006c49301ee2556dc0109c1bf49dbeb225efe1c9
-Size: 616
+MD5Sum: f652b639a2610fdda6b7c908322f6aea
+SHA256sum: 913dd6479ff71acf48d24c0880be9fabbfa539309eeb35cc42a23f20146c6acc
+Size: 622
 Filename: enigma2-plugin-extensions-vzaphistory-dbg_1.0+git23+c6b1125-r0_all.ipk
 Source: enigma2-plugin-extensions-vzaphistory.bb
 Description: Enigma2 plugin to  - Debugging files
 OE: enigma2-plugin-extensions-vzaphistory
 HomePage: http://gisclub.tv, http://giclub.tv
-License: PD
+License: LicenseRef-PD
 Priority: required
 
 Package: enigma2-plugin-extensions-vzaphistory-dev
@@ -264,15 +277,15 @@ Recommends: enigma2-plugin-extensions-vzaphistory (= 1.0+git23+c6b1125-r0), pyth
 Section: devel
 Architecture: all
 Maintainer: Vasiliks
-MD5Sum: 05ae6a2ec5762b5b737a6e6b685128c0
-SHA256sum: d05a3c2c43ddf0dbb829487ee23b2316538b27030e8856de49dd8b5b30716732
-Size: 666
+MD5Sum: fbd4a18e1172cef53717802c30e787a6
+SHA256sum: 86fd92b387a37318e48b9ac5a4de15ff27f5168239ff69827a34124fa26a64e1
+Size: 672
 Filename: enigma2-plugin-extensions-vzaphistory-dev_1.0+git23+c6b1125-r0_all.ipk
 Source: enigma2-plugin-extensions-vzaphistory.bb
 Description: Enigma2 plugin to  - Development files
 OE: enigma2-plugin-extensions-vzaphistory
 HomePage: http://gisclub.tv, http://giclub.tv
-License: PD
+License: LicenseRef-PD
 Priority: required
 
 Package: enigma2-plugin-extensions-vzaphistory
@@ -281,30 +294,77 @@ Depends: python3-core
 Section: base
 Architecture: all
 Maintainer: Vasiliks
-MD5Sum: c00630fc94ba0eb7b8a6186d3d91078c
-SHA256sum: 4f04dbd02edc8cdc315641d138bbd76b2cd3ba4762596655c78b4b4116f9bf45
-Size: 27860
+MD5Sum: 30e62f4aef7217f0d96ee66dec732b4c
+SHA256sum: fe172aeef8b5a1c6bc644d9f7e7d12d83e1246150d2ebe6bfc9ffcc23de1ac3e
+Size: 27866
 Filename: enigma2-plugin-extensions-vzaphistory_1.0+git23+c6b1125-r0_all.ipk
 Source: enigma2-plugin-extensions-vzaphistory.bb
 Description: Enigma2 plugin to
 OE: enigma2-plugin-extensions-vzaphistory
 HomePage: http://gisclub.tv, http://giclub.tv
-License: PD
+License: LicenseRef-PD
 Priority: required
+
+Package: enigma2-plugin-extensions-youtube-dbg
+Version: 1+git1322+a863516-r0
+Section: devel
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 3c6cc66f5a3d7bf785333271f2e5bae9
+SHA256sum: 245abf51c8a42ccf65e29bafc7e73b15b9479ab5a1bfb456b16d043e0654cf52
+Size: 630
+Filename: enigma2-plugin-extensions-youtube-dbg_1+git1322+a863516-r0_all.ipk
+Source: enigma2-plugin-extensions-youtube.bb
+Description: enigma2-plugin-extensions-youtube version 1+git-r0 - Debugging files
+OE: enigma2-plugin-extensions-youtube
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-youtube-dev
+Version: 1+git1322+a863516-r0
+Recommends: enigma2-plugin-extensions-youtube (= 1+git1322+a863516-r0), python3-core-dev, python3-crypt-dev, python3-datetime-dev, python3-dev, python3-email-dev, python3-io-dev, python3-json-dev, python3-netclient-dev, python3-threading-dev, python3-twisted-core-dev
+Section: devel
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 2ecc9f56f78e540a8ddfb6b266d137da
+SHA256sum: 9c046efa8731f875bff4c182a67edde9d916a101eb7d66149ab7d3d4b995f3fb
+Size: 730
+Filename: enigma2-plugin-extensions-youtube-dev_1+git1322+a863516-r0_all.ipk
+Source: enigma2-plugin-extensions-youtube.bb
+Description: enigma2-plugin-extensions-youtube version 1+git-r0 - Development files
+OE: enigma2-plugin-extensions-youtube
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-youtube
+Version: 1+git1322+a863516-r0
+Depends: python3-core, python3-crypt, python3-datetime, python3-email, python3-io, python3-json, python3-netclient, python3-threading, python3-twisted-core
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 53941fc19d620dc05781784644d88e8e
+SHA256sum: 0ca70ea7b29b897d39c039eec7e52fdcf6f8305ffb8670cf95b75c647f15dee2
+Size: 275142
+Filename: enigma2-plugin-extensions-youtube_1+git1322+a863516-r0_all.ipk
+Source: enigma2-plugin-extensions-youtube.bb
+Description: enigma2-plugin-extensions-youtube version 1+git-r0
+OE: enigma2-plugin-extensions-youtube
+License: GPL-2.0-or-later
+Priority: optional
 
 Package: enigma2-plugin-skins-cyber-fhd-dbg
 Version: git324+78f2d1f-r0
 Section: devel
 Architecture: all
 Maintainer: Vasiliks
-MD5Sum: 1ee2cb31f28adf36c4eaaababc4e5f3b
-SHA256sum: 3c6ebd4df75aafb631b7d1a306bd26a8ee2c3a812a34e5b6312a48c23557858e
-Size: 562
+MD5Sum: 66660231548898bc077d1ca85126ac59
+SHA256sum: f402198cc6faf1f1dbed5f7b64850006aa95df9da3b752ea4d6b007a747989fa
+Size: 566
 Filename: enigma2-plugin-skins-cyber-fhd-dbg_git324+78f2d1f-r0_all.ipk
 Source: enigma2-plugin-skins-cyber-fhd.bb
 Description: enigma2-plugin-skins-cyber-fhd version git-r0 - Debugging files
 OE: enigma2-plugin-skins-cyber-fhd
-License: PD
+License: LicenseRef-PD
 Priority: optional
 
 Package: enigma2-plugin-skins-cyber-fhd-dev
@@ -313,14 +373,14 @@ Recommends: enigma2-plugin-skins-cyber-fhd (= git324+78f2d1f-r0)
 Section: devel
 Architecture: all
 Maintainer: Vasiliks
-MD5Sum: 0abbcde31403f47cefb22c6fb9f96d1c
-SHA256sum: 85187c4b12adc096fcf48de83079ce46f0f61b5f274e24d3b7afc501a7003688
-Size: 600
+MD5Sum: 66ddd40755da2f31c0fcb283295557e9
+SHA256sum: 14e27a48b112cc555220967165f90a8d5ba75ecf332d7df7eda2ee871277341d
+Size: 604
 Filename: enigma2-plugin-skins-cyber-fhd-dev_git324+78f2d1f-r0_all.ipk
 Source: enigma2-plugin-skins-cyber-fhd.bb
 Description: enigma2-plugin-skins-cyber-fhd version git-r0 - Development files
 OE: enigma2-plugin-skins-cyber-fhd
-License: PD
+License: LicenseRef-PD
 Priority: optional
 
 Package: enigma2-plugin-skins-cyber-fhd
@@ -328,25 +388,25 @@ Version: git324+78f2d1f-r0
 Section: base
 Architecture: all
 Maintainer: Vasiliks
-MD5Sum: 824052963074c212ca8edb57deb12827
-SHA256sum: 974cb92afcfc38871c56f39014e9f2ccf13095c89f0fb4fcc0404c99fbcfa5c5
-Size: 5515380
+MD5Sum: cd0c7460e9e3c4fcb190f28f35777731
+SHA256sum: e0bcb8a878da4557d5ab8233fd3347220dc13b71da1c7cede71d9f3366b55879
+Size: 5515388
 Filename: enigma2-plugin-skins-cyber-fhd_git324+78f2d1f-r0_all.ipk
 Source: enigma2-plugin-skins-cyber-fhd.bb
 Description: enigma2-plugin-skins-cyber-fhd version git-r0
 OE: enigma2-plugin-skins-cyber-fhd
-License: PD
+License: LicenseRef-PD
 Priority: optional
 
 Package: enigma2-plugin-skins-e2darkos-dbg
-Version: 1.0+git291+1f3de12-r0
+Version: 1.0+git313+fde879d-r0
 Section: devel
 Architecture: all
 Maintainer: DimitarCC
-MD5Sum: f4f605b0dcb52e0e4ae1908659326ebc
-SHA256sum: a4d33fe95ee81ca6533d950b9a44adef3ba66f250fbf27f5911fa585e64cd562
-Size: 594
-Filename: enigma2-plugin-skins-e2darkos-dbg_1.0+git291+1f3de12-r0_all.ipk
+MD5Sum: 11729a597d10f323523c320129abbaab
+SHA256sum: c2338d3d71f51c628e716898d695d93f66ec0b39da8b07c208ffac40ba44a1c1
+Size: 592
+Filename: enigma2-plugin-skins-e2darkos-dbg_1.0+git313+fde879d-r0_all.ipk
 Source: enigma2-plugin-skins-e2darkos.bb
 Description: enigma2-plugin-skins-e2darkos version 1.0+git-r0 - Debugging files
 OE: enigma2-plugin-skins-e2darkos
@@ -354,15 +414,15 @@ License: GPL-3.0-only
 Priority: optional
 
 Package: enigma2-plugin-skins-e2darkos-dev
-Version: 1.0+git291+1f3de12-r0
-Recommends: enigma2-plugin-skins-e2darkos (= 1.0+git291+1f3de12-r0)
+Version: 1.0+git313+fde879d-r0
+Recommends: enigma2-plugin-skins-e2darkos (= 1.0+git313+fde879d-r0)
 Section: devel
 Architecture: all
 Maintainer: DimitarCC
-MD5Sum: 65f31605de6c29a9da3f8beeb34f0547
-SHA256sum: 97453803e54360c4ed14430e571807c91d113e5dcc728367f2f2c42d36c7c838
+MD5Sum: f3bd35015950c60e23e0e4599905da55
+SHA256sum: 0002fb06463a157a5b25907a5a100d4f92b5a9e46129f2ea1ec2b9dd1268db93
 Size: 630
-Filename: enigma2-plugin-skins-e2darkos-dev_1.0+git291+1f3de12-r0_all.ipk
+Filename: enigma2-plugin-skins-e2darkos-dev_1.0+git313+fde879d-r0_all.ipk
 Source: enigma2-plugin-skins-e2darkos.bb
 Description: enigma2-plugin-skins-e2darkos version 1.0+git-r0 - Development files
 OE: enigma2-plugin-skins-e2darkos
@@ -370,15 +430,15 @@ License: GPL-3.0-only
 Priority: optional
 
 Package: enigma2-plugin-skins-e2darkos
-Version: 1.0+git291+1f3de12-r0
+Version: 1.0+git313+fde879d-r0
 Recommends: enigma2-boxlogos
 Section: base
 Architecture: all
 Maintainer: DimitarCC
-MD5Sum: c51a02ba86cd09773cfcdbbe7db55a26
-SHA256sum: 8ab87c9420acffe7569cfbbd99cb4324a5b81878c1632107dad82f5a55260b40
-Size: 3078326
-Filename: enigma2-plugin-skins-e2darkos_1.0+git291+1f3de12-r0_all.ipk
+MD5Sum: b3ac052fb7efa42d5c91d9947fa2940c
+SHA256sum: b2d481a3805470e50f69080750aabc26df1b05ea4764f339a6762b28754ba5b0
+Size: 3317460
+Filename: enigma2-plugin-skins-e2darkos_1.0+git313+fde879d-r0_all.ipk
 Source: enigma2-plugin-skins-e2darkos.bb
 Description: enigma2-plugin-skins-e2darkos version 1.0+git-r0
 OE: enigma2-plugin-skins-e2darkos
@@ -386,111 +446,65 @@ License: GPL-3.0-only
 Priority: optional
 
 Package: enigma2-plugin-skins-magic
-Version: 1.0+git331+8b5fb84-r0
+Version: 1.0+git333+d781319-r0
 Depends: font-valis-enigma
 Section: base
 Architecture: all
 Maintainer: Mike Looijmans
-MD5Sum: 6c020447463e63599c8ed8a34ba5a006
-SHA256sum: 6feb9e16e86e3dbd2653a8fbc6c1be0ffdd30562edba01a8d3358ff04613d38f
-Size: 123212
-Filename: enigma2-plugin-skins-magic_1.0+git331+8b5fb84-r0_all.ipk
+MD5Sum: 13218f60935bec712b59fe908576bcc8
+SHA256sum: 3d99cbd2fec39bd2c277ce0f8278df05e76aefe724f848ee483bafe512aa0322
+Size: 123210
+Filename: enigma2-plugin-skins-magic_1.0+git333+d781319-r0_all.ipk
 Source: enigma2-plugin-skins-magic.bb
 Description: enigma2-plugin-skins-magic version 1.0+git-r0
 OE: enigma2-plugin-skins-magic
-License: GPL-2.0-only
+License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-skins-pli-hd-dbg
-Version: 0.1+git67+fc35f17-r0
+Version: 0.1+git2357+220a1dc-r0
 Section: devel
 Architecture: all
 Maintainer: littlesat
-MD5Sum: df806b7bf21d4b7d325d97f38dc4d6b5
-SHA256sum: cf7facf2eab1bb0c91d37dc085b208bf866e158075373009110d61994bec9d51
-Size: 566
-Filename: enigma2-plugin-skins-pli-hd-dbg_0.1+git67+fc35f17-r0_all.ipk
+MD5Sum: c8e2b4fdfc0d90517d6388a6d3a0a829
+SHA256sum: 42e51947d305c931967a8a8e16a0f573d0691c6a2d4ab69eea1464159ce9f5ff
+Size: 570
+Filename: enigma2-plugin-skins-pli-hd-dbg_0.1+git2357+220a1dc-r0_all.ipk
 Source: enigma2-plugin-skins-pli-hd.bb
 Description: enigma2-plugin-skins-pli-hd version 0.1+git-r0 - Debugging files
 OE: enigma2-plugin-skins-pli-hd
-License: Proprietary
+License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-skins-pli-hd-dev
-Version: 0.1+git67+fc35f17-r0
-Recommends: enigma2-plugin-skins-pli-hd (= 0.1+git67+fc35f17-r0)
+Version: 0.1+git2357+220a1dc-r0
+Recommends: enigma2-plugin-skins-pli-hd (= 0.1+git2357+220a1dc-r0)
 Section: devel
 Architecture: all
 Maintainer: littlesat
-MD5Sum: 5b31fe83e0e8b8697d000b867a3bfd24
-SHA256sum: 4f22457ad35ce399447d5838e2663c532dd1d2b868c82889d310d94977c52a59
-Size: 602
-Filename: enigma2-plugin-skins-pli-hd-dev_0.1+git67+fc35f17-r0_all.ipk
+MD5Sum: 6874a86ef3dc198e8a6166b8defdcc1b
+SHA256sum: c5f9544e0023513a689c8c59abeb6ee22dadbe55595fb47da37208ef4e217fac
+Size: 610
+Filename: enigma2-plugin-skins-pli-hd-dev_0.1+git2357+220a1dc-r0_all.ipk
 Source: enigma2-plugin-skins-pli-hd.bb
 Description: enigma2-plugin-skins-pli-hd version 0.1+git-r0 - Development files
 OE: enigma2-plugin-skins-pli-hd
-License: Proprietary
+License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-skins-pli-hd
-Version: 0.1+git67+fc35f17-r0
+Version: 0.1+git2357+220a1dc-r0
 Section: base
 Architecture: all
 Maintainer: littlesat
-MD5Sum: 628a0f2008ece0e13bc79f6a1fe291ec
-SHA256sum: 6ef5f701ca21a426f747fa6392b71d6da6bb63d4158e50c6d39e09e91d8e8d04
-Size: 2622628
-Filename: enigma2-plugin-skins-pli-hd_0.1+git67+fc35f17-r0_all.ipk
+MD5Sum: 17308ebef676ac3e8dea4402ff89daa4
+SHA256sum: f664554d8df77473fe64c79635ab1fb84795fb51a7c82e0d1e256e44719389c6
+Size: 463154
+Filename: enigma2-plugin-skins-pli-hd_0.1+git2357+220a1dc-r0_all.ipk
 Source: enigma2-plugin-skins-pli-hd.bb
 Description: enigma2-plugin-skins-pli-hd version 0.1+git-r0
 OE: enigma2-plugin-skins-pli-hd
-License: Proprietary
-Priority: optional
-
-Package: enigma2-plugin-softcams-oscam-whitelist-dbg
-Version: 2.0+git10+b7133b00+b7133b0b49-r0
-Section: devel
-Architecture: all
-Maintainer: AbuBaniaz
-MD5Sum: 2749ac88687d37f5d20bd819fa2f63f9
-SHA256sum: 6ca85372c3811183f0c5def6c0ed9aa807b2535a60e4b4002aefbab77e94b745
-Size: 580
-Filename: enigma2-plugin-softcams-oscam-whitelist-dbg_2.0+git10+b7133b00+b7133b0b49-r0_all.ipk
-Source: enigma2-plugin-softcams-oscam-whitelist.bb
-Description: enigma2-plugin-softcams-oscam-whitelist version 2.0+git-r0 - Debugging files
-OE: enigma2-plugin-softcams-oscam-whitelist
-License: CLOSED
-Priority: optional
-
-Package: enigma2-plugin-softcams-oscam-whitelist-dev
-Version: 2.0+git10+b7133b00+b7133b0b49-r0
-Recommends: enigma2-plugin-softcams-oscam-whitelist (= 2.0+git10+b7133b00+b7133b0b49-r0)
-Section: devel
-Architecture: all
-Maintainer: AbuBaniaz
-MD5Sum: 92315e3180a989756d2c1ca7bbc5ff65
-SHA256sum: 3fb7da7de62a4ac4f38f31e89288306e38a7081207e0366c6901c5ef3eca18c8
-Size: 618
-Filename: enigma2-plugin-softcams-oscam-whitelist-dev_2.0+git10+b7133b00+b7133b0b49-r0_all.ipk
-Source: enigma2-plugin-softcams-oscam-whitelist.bb
-Description: enigma2-plugin-softcams-oscam-whitelist version 2.0+git-r0 - Development files
-OE: enigma2-plugin-softcams-oscam-whitelist
-License: CLOSED
-Priority: optional
-
-Package: enigma2-plugin-softcams-oscam-whitelist
-Version: 2.0+git10+b7133b00+b7133b0b49-r0
-Section: base
-Architecture: all
-Maintainer: AbuBaniaz
-MD5Sum: 0b9a8664396399dda627e7d8f7319ee8
-SHA256sum: df5dd2b2d3f02f802117cc5da1b7ae78c494d6210bb7e107372b84c35f0ab800
-Size: 930
-Filename: enigma2-plugin-softcams-oscam-whitelist_2.0+git10+b7133b00+b7133b0b49-r0_all.ipk
-Source: enigma2-plugin-softcams-oscam-whitelist.bb
-Description: enigma2-plugin-softcams-oscam-whitelist version 2.0+git-r0
-OE: enigma2-plugin-softcams-oscam-whitelist
-License: CLOSED
+License: LicenseRef-Proprietary
 Priority: optional
 
 Package: fakelocale-dbg
@@ -498,14 +512,14 @@ Version: 1.0-r0
 Section: devel
 Architecture: all
 Maintainer: OpenPli team
-MD5Sum: 170d35cb0d013b9bc61bd40a1eb0098d
-SHA256sum: 877ce9703e8b8dfda91a8fe730803cedb6c5163c2a5fee3e8d5b167d62e450a7
-Size: 544
+MD5Sum: 5956e4a6a95aec4ce81334dcec0d4772
+SHA256sum: 3a1a839ffe90e9fa3875b19bf023208407bfc6c55670bf5e45b6f6d60df11f04
+Size: 552
 Filename: fakelocale-dbg_1.0-r0_all.ipk
 Source: fakelocale.bb
 Description: LC_TIME locale support - Debugging files
 OE: fakelocale
-License: CLOSED
+License: LicenseRef-Proprietary
 Priority: required
 
 Package: fakelocale-dev
@@ -514,14 +528,14 @@ Recommends: fakelocale (= 1.0-r0)
 Section: devel
 Architecture: all
 Maintainer: OpenPli team
-MD5Sum: d5dde61e53846c9529111a21e90227df
-SHA256sum: 22c0aab6323a27f24c7b5bf44b7bc58062a52645962de0bf04aa8a1ce86a801a
-Size: 582
+MD5Sum: a093ee0838cf7a8151589fce72ce87a8
+SHA256sum: 85e5588d1f53e0e4f26235551c6c2f05969cf725bcb0cb0a09017060285770f6
+Size: 590
 Filename: fakelocale-dev_1.0-r0_all.ipk
 Source: fakelocale.bb
 Description: LC_TIME locale support - Development files
 OE: fakelocale
-License: CLOSED
+License: LicenseRef-Proprietary
 Priority: required
 
 Package: fakelocale-locale
@@ -529,14 +543,14 @@ Version: 1.0-r0
 Section: base
 Architecture: all
 Maintainer: OpenPli team
-MD5Sum: a13cc764381dcd1ce7591106919671ef
-SHA256sum: be3edfbc822bae86bfde271f95949985df1ecba1f8aeac52bbcc51ff94ce790f
-Size: 1020
+MD5Sum: ea918973a7f90b53abcec966bd2b98f9
+SHA256sum: 0cbef62bccfff8084d7add6665431918d8f07047e9496920eab772a0e0b91761
+Size: 1028
 Filename: fakelocale-locale_1.0-r0_all.ipk
 Source: fakelocale.bb
 Description: LC_TIME locale support
 OE: fakelocale
-License: CLOSED
+License: LicenseRef-Proprietary
 Priority: required
 
 Package: fakelocale
@@ -547,29 +561,29 @@ Conflicts: locale-base-ar-ae, locale-base-bg-bg, locale-base-c.utf-8, locale-bas
 Section: base
 Architecture: all
 Maintainer: OpenPli team
-MD5Sum: f58e63db0e6eaaf47995f4454a36bd4b
-SHA256sum: 18d887feca626e9bad66098d1a1f4f087561b43f749365f87be72d0e70d88fef
-Size: 1043150
+MD5Sum: 5d2400e648f940ed6817d6ffd55fb3c9
+SHA256sum: 0fdd309193c5f2596db569f40acb18f8284d5e42d2ba67cd5522d3b045531062
+Size: 1043158
 Filename: fakelocale_1.0-r0_all.ipk
 Source: fakelocale.bb
 Description: LC_TIME locale support
 OE: fakelocale
-License: CLOSED
+License: LicenseRef-Proprietary
 Priority: required
 
 Package: font-valis-enigma
-Version: 1.0+git331+8b5fb84-r0
+Version: 1.0+git333+d781319-r0
 Section: base
 Architecture: all
 Maintainer: Mike Looijmans
-MD5Sum: 7483cf8dbc9cb154b853c1bb3bc9a36c
-SHA256sum: b4fca6ab623721e33f6ea09d9ef7c75160a1b01111c6fe784ad90c0b579982a5
-Size: 37390
-Filename: font-valis-enigma_1.0+git331+8b5fb84-r0_all.ipk
+MD5Sum: 428553f44b4d76377f9397777ee9a479
+SHA256sum: 764e21ce68bcbad31e44401a0599d30020c77fa7659a69f8b7df62a9ddcd3c09
+Size: 37392
+Filename: font-valis-enigma_1.0+git333+d781319-r0_all.ipk
 Source: enigma2-plugin-skins-magic.bb
 Description: enigma2-plugin-skins-magic version 1.0+git-r0
 OE: enigma2-plugin-skins-magic
-License: GPL-2.0-only
+License: GPL-2.0-or-later
 Priority: optional
 
 Package: iso-codes-dbg
@@ -638,61 +652,61 @@ License: LGPL-2.1-or-later
 Priority: optional
 
 Package: mm-common-dbg
-Version: 1.0.7-r0
+Version: 1.0.8-r0
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7138ab8b61f30aa9fe472a455ae3f059
-SHA256sum: fce1275aea184782597aca57ccea50c7db0d8c09673603389793981496f2fb91
+MD5Sum: db8e6c211ead2c421fdc66aa825b41eb
+SHA256sum: c27a4fef68c9913739a9dbd136e3088246a7eab85b81c9bf52cab7893725c4e0
 Size: 594
-Filename: mm-common-dbg_1.0.7-r0_all.ipk
-Source: mm-common_1.0.7.bb
+Filename: mm-common-dbg_1.0.8-r0_all.ipk
+Source: mm-common_1.0.8.bb
 Description: Common GNOME build files for C++ bindings - Debugging files
 OE: mm-common
 License: GPL-2.0-only
 Priority: optional
 
 Package: mm-common-dev
-Version: 1.0.7-r0
-Recommends: mm-common (= 1.0.7-r0)
+Version: 1.0.8-r0
+Recommends: mm-common (= 1.0.8-r0)
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 5227fadc075335c717eb3c8a9befffa9
-SHA256sum: fd13f7e064ee0e46fcc680cd45cca1870e8eb736fd4a86d14a105d1f69ce03dd
+MD5Sum: 36212411f24c96df8d1da73d45443590
+SHA256sum: acb0bf813ba0336884f9f3903de22be7faff87b3d21c6791074d3d7d6043734a
 Size: 355364
-Filename: mm-common-dev_1.0.7-r0_all.ipk
-Source: mm-common_1.0.7.bb
+Filename: mm-common-dev_1.0.8-r0_all.ipk
+Source: mm-common_1.0.8.bb
 Description: Common GNOME build files for C++ bindings - Development files
 OE: mm-common
 License: GPL-2.0-only
 Priority: optional
 
 Package: mm-common-doc
-Version: 1.0.7-r0
+Version: 1.0.8-r0
 Section: doc
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3480eb9757a297a82687815648b56e58
-SHA256sum: f4857b3e1987c6a537298c31d243bebf1ce5ce23b6da429665c8290d2c079c22
-Size: 32886
-Filename: mm-common-doc_1.0.7-r0_all.ipk
-Source: mm-common_1.0.7.bb
+MD5Sum: 0ed9151d73ed08daf27a9ae28ca58392
+SHA256sum: 0753c190bad1670b666bb469f1e6d530942ebaffe258e43fbf3af60812bf88a2
+Size: 33176
+Filename: mm-common-doc_1.0.8-r0_all.ipk
+Source: mm-common_1.0.8.bb
 Description: Common GNOME build files for C++ bindings - Documentation files
 OE: mm-common
 License: GPL-2.0-only
 Priority: optional
 
 Package: netbase-dbg
-Version: 1:6.5-r0
+Version: 1:6.6-r0
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: fd446e2ab9be4106ebd42d313e1d72ca
-SHA256sum: 97d0d104f953f71f98ba54ff6b95f507e8f6d6a85ae41ed329ac807d4b3d24aa
+MD5Sum: 49f487e071b78bbfd55d88d5f77b8f36
+SHA256sum: fcc129887c86241d60dba7ebc7720b62eebb24ed737aca8a72ac655a686dd68f
 Size: 648
-Filename: netbase-dbg_6.5-r0_all.ipk
-Source: netbase_6.5.bb
+Filename: netbase-dbg_6.6-r0_all.ipk
+Source: netbase_6.6.bb
 Description: Basic TCP/IP networking support - Debugging files
 OE: netbase
 HomePage: http://packages.debian.org/netbase
@@ -700,16 +714,16 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: netbase-dev
-Version: 1:6.5-r0
-Recommends: netbase (= 1:6.5-r0)
+Version: 1:6.6-r0
+Recommends: netbase (= 1:6.6-r0)
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9c0fa45561bc140864759094d6cf3190
-SHA256sum: b120d3acdc66eba4e06af16d338df3ded9d10a8b4e522e6057b92d9276234f81
+MD5Sum: 3ea187f5671dc070a2c46abef77140cd
+SHA256sum: 6a5f2561c2483767ec310928a33dd6d89d7fbbda6faa1da604866810c318668b
 Size: 676
-Filename: netbase-dev_6.5-r0_all.ipk
-Source: netbase_6.5.bb
+Filename: netbase-dev_6.6-r0_all.ipk
+Source: netbase_6.6.bb
 Description: Basic TCP/IP networking support - Development files
 OE: netbase
 HomePage: http://packages.debian.org/netbase
@@ -717,15 +731,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: netbase
-Version: 1:6.5-r0
+Version: 1:6.6-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b7dddb5a6cd1e579879c75e166b77fee
-SHA256sum: 3b4930686e1ecd6e5a0e4fa6f3316b7d6715170de90b95a7707b520b39a6e4ee
-Size: 9294
-Filename: netbase_6.5-r0_all.ipk
-Source: netbase_6.5.bb
+MD5Sum: af9e8d9a00f04b0d213dc1cbc07edd5e
+SHA256sum: 02eae188b6a248765be62135a1cb7beb07a41ddd40178bc20831dde100abd55f
+Size: 8846
+Filename: netbase_6.6-r0_all.ipk
+Source: netbase_6.6.bb
 Description: Basic TCP/IP networking support
 OE: netbase
 HomePage: http://packages.debian.org/netbase
@@ -770,9 +784,9 @@ Recommends: update-rc.d
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: bc8dccf4b2eb6b4e3c906bf95bf54c86
-SHA256sum: 5afe305cfa22c4cde94ba3ef34c8d34a70eb4a63404ad140b0ff1eb2a7071ece
-Size: 1974
+MD5Sum: 321dc141901f29c07511d2d09ff48c87
+SHA256sum: 0029723ab78e7c67eed0e05cc3741537133837d5ee976fbb0361851d3e867117
+Size: 1980
 Filename: run-postinsts_1.0-r0_all.ipk
 Source: run-postinsts_1.0.bb
 Description: Runs postinstall scripts on first boot of the target device
@@ -785,302 +799,286 @@ Version: 2021081701-r0
 Section: base
 Architecture: all
 Maintainer: OpenPLi team
-MD5Sum: 38bef90fcd95dadbe5d555e906b5cb29
-SHA256sum: 5694357b563bdced68c53515ed1d6e9240be3876aa69a74d5df8cd04128a8e54
-Size: 6738
+MD5Sum: e8703a08e9ca59380f3e1e7fb23b58e4
+SHA256sum: f9a5f062396dac32c89070ad54a9fe5db97f3db726a1af932197826e028ad523
+Size: 6740
 Filename: settings-autorestore_2021081701-r0_all.ipk
 Source: settings-autorestore.bb
 Description: settings-autorestore version 2021081701-r0
 OE: settings-autorestore
-License: GPL-2.0-only
-Priority: optional
-
-Package: softcam-support
-Version: 2-r0
-Recommends: update-rc.d
-Section: base
-Architecture: all
-Maintainer: PLi team
-MD5Sum: 86781e325fe9ddaea63d40cf64faf0b5
-SHA256sum: 7295900f3aafc338583d5f82624208ef18056ed43f4775fee8c719386bcbc746
-Size: 888
-Filename: softcam-support_2-r0_all.ipk
-Source: softcam-support.bb
-Description: Start, stop and select softcams.
-OE: softcam-support
-License: GPL-2.0-only
+License: GPL-2.0-or-later
 Priority: optional
 
 Package: tuxbox-common-dbg
-Version: 2+git1323+f21c165-3
+Version: 2+git1626+da14f7e-3
 Section: devel
 Architecture: all
 Maintainer: PLi team
-MD5Sum: b3fa317fc6aa9ffc8c94c7df221a846f
-SHA256sum: 68e04dc9dc57f537048032ff19bb3b15baa5eb9fd8075be4964df5cb68369ae7
-Size: 560
-Filename: tuxbox-common-dbg_2+git1323+f21c165-3_all.ipk
+MD5Sum: f05378c2134749b06a3711511c164130
+SHA256sum: 1e2f0677935814d96ad721cc7f7a655023bd8d5cfdc1db3d408cf50f8ae8ece1
+Size: 562
+Filename: tuxbox-common-dbg_2+git1626+da14f7e-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3 - Debugging files
 OE: tuxbox-common
-License: GPL-2.0-only
+License: GPL-2.0-or-later
 Priority: optional
 
 Package: tuxbox-common-dev
-Version: 2+git1323+f21c165-3
-Recommends: tuxbox-common (>= 2+git1323+f21c165-3), tuxbox-common (<< 2+git1323+f21c165-3.0), xz-dev
+Version: 2+git1626+da14f7e-3
+Recommends: tuxbox-common (>= 2+git1626+da14f7e-3), tuxbox-common (<< 2+git1626+da14f7e-3.0), xz-dev
 Section: devel
 Architecture: all
 Maintainer: PLi team
-MD5Sum: eeb7611e7508047987d3fa27f5dc43f8
-SHA256sum: e2ec42fbe5d400a43812103a1dd73578d4f4b891680cd8961e960c5aab4ebf6a
-Size: 614
-Filename: tuxbox-common-dev_2+git1323+f21c165-3_all.ipk
+MD5Sum: 6766d3c43d3884b2f144dd7a4b3a26ee
+SHA256sum: 781839f7ba268bbe793b824a8e0656f52fcd7ed2d59f124a33cc83b9fd4dcf81
+Size: 616
+Filename: tuxbox-common-dev_2+git1626+da14f7e-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3 - Development files
 OE: tuxbox-common
-License: GPL-2.0-only
+License: GPL-2.0-or-later
 Priority: optional
 
 Package: tuxbox-common
-Version: 2+git1323+f21c165-3
+Version: 2+git1626+da14f7e-3
 Depends: xz
 Section: base
 Architecture: all
 Maintainer: PLi team
-MD5Sum: d108e8400a0052a00616dd80913c4428
-SHA256sum: eab7fd68adbad1ce0d0c172c13a98a909cee271cbb1d7a3a5990581f9fc833a3
-Size: 70904
-Filename: tuxbox-common_2+git1323+f21c165-3_all.ipk
+MD5Sum: 5f43c25169c0442b2f3cf84d05905fa7
+SHA256sum: e8728818aceca6bfda7a55d181b90aac81631d4fd41b364ba30dd38cfd1744fa
+Size: 69266
+Filename: tuxbox-common_2+git1626+da14f7e-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3
 OE: tuxbox-common
-License: GPL-2.0-only
+License: GPL-2.0-or-later
 Priority: optional
 
 Package: tzdata-africa
-Version: 2025c-r0
+Version: 2026e-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 00ff1ba2dfe87dc1ced16164a9554f94
-SHA256sum: 4317186703579e2dd0251162c334f71253e2ede51ab3fc3c9e5784d9d6e1a18a
-Size: 4466
-Filename: tzdata-africa_2025c-r0_all.ipk
+MD5Sum: bbd04ab60e13912c50e3130181c23f9e
+SHA256sum: 0deb9ad124b2c00470915a729799177a8f6be9b829dda8ed7887aa3c614a65bc
+Size: 3958
+Filename: tzdata-africa_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: tzdata-americas
-Version: 2025c-r0
+Version: 2026e-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 817b248eca2ec1f4000b937f917d5144
-SHA256sum: 86be28ccdf0a13094ea3e60efa613b6fb8ab0011c8d88e70fdda1d50c678407a
-Size: 21788
-Filename: tzdata-americas_2025c-r0_all.ipk
+MD5Sum: a4147b991c0befcb87a0a0aa52317036
+SHA256sum: b8b9f7a20ea9db477e94e0b04baa1f2d6331cd4dedc60642f2b796c766250a42
+Size: 22076
+Filename: tzdata-americas_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: tzdata-antarctica
-Version: 2025c-r0
+Version: 2026e-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9652701c6c14a6371e1c0e711181e32f
-SHA256sum: 8413d429d9ae05dfefe3758ce5b387ef84f1e984a286017bc53b89aaff9dc26e
-Size: 2836
-Filename: tzdata-antarctica_2025c-r0_all.ipk
+MD5Sum: 3cd12dcf8f5e4cd21b947b630ad4cbfc
+SHA256sum: 34e627ba5c2dc5b00e1b2e3c4d03015067c932e8e9ab7f444adc2e5d6d2de7c9
+Size: 2840
+Filename: tzdata-antarctica_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: tzdata-arctic
-Version: 2025c-r0
+Version: 2026e-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: fb7acae6ad78109124a06c377faf9d0a
-SHA256sum: 962b0da07a364cacea5a12718bd9759d60d31224628cb622c7272531f9a7756b
-Size: 1144
-Filename: tzdata-arctic_2025c-r0_all.ipk
+MD5Sum: 96b2d04f39643d452a219ac3c4d3f81f
+SHA256sum: 2c5ba857f5e7cb716fad20330f4799a652fab400ffde1a8e90d6283ff52c816f
+Size: 1152
+Filename: tzdata-arctic_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: tzdata-asia
-Version: 2025c-r0
+Version: 2026e-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 57bd60bc053bbf0e5f14129a64cdc1aa
-SHA256sum: 474a79c710b5645118a700fc4d7aca8cc36852a44c83b545fec9456e76cc923e
-Size: 14048
-Filename: tzdata-asia_2025c-r0_all.ipk
+MD5Sum: ab7a8d31aa890f867b497c59c16519fb
+SHA256sum: c00935307d076746841413988f7178f727ced85c8ead3e25660b57d73228ae85
+Size: 14052
+Filename: tzdata-asia_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: tzdata-atlantic
-Version: 2025c-r0
+Version: 2026e-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9639c4b61c7ea8ca27082962b80597be
-SHA256sum: a3fcf4a5cbf9725bfaf03c4753fb820ea573d41dd8d4765296361b2524f44fd9
-Size: 3558
-Filename: tzdata-atlantic_2025c-r0_all.ipk
+MD5Sum: e895ee04dd1c47c4393fff986b7de397
+SHA256sum: 06e3cd4b1c97e8e314e33661ceec37b06bbc4fbbcf7911737ad064f853c624c8
+Size: 3564
+Filename: tzdata-atlantic_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: tzdata-australia
-Version: 2025c-r0
+Version: 2026e-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 5a0bab66e656425cd732c724ed19748a
-SHA256sum: 8ddcfafe0c4228048a09be825b7a9370bc7c0c35467088411266050d1744a42c
-Size: 2702
-Filename: tzdata-australia_2025c-r0_all.ipk
+MD5Sum: f00bb029a24a7b68a6f05d0fec6aec27
+SHA256sum: c6de4d92958c6d8bc2d3562965d3f6d93a0d2a512f67718175f625c9122c1e5e
+Size: 2710
+Filename: tzdata-australia_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: tzdata-core
-Version: 2025c-r0
+Version: 2026e-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a474bc1659fe18f5418bc156d08d6cb5
-SHA256sum: ec0bbdbf5fdb05b0c4c07eb45ceab65a8173ee371682ae2c4a14eba84f3f2b1b
-Size: 58026
-Filename: tzdata-core_2025c-r0_all.ipk
+MD5Sum: 9b76dc91f73a596c5e33a3f26827323e
+SHA256sum: c9b8462d047b945abf9a425c322291e43d8116cd6a02dda892b1d4c1f979c9d7
+Size: 57586
+Filename: tzdata-core_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: tzdata-europe
-Version: 2025c-r0
+Version: 2026e-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: cb852a623aaa45e3a71694c5463d68aa
-SHA256sum: 35e21a49eb173433e71fdb9fc39c3e098bbf2845fb696ea18f6c989e6a1ef531
-Size: 8470
-Filename: tzdata-europe_2025c-r0_all.ipk
+MD5Sum: 5138a819c6bad17770e673bde715c29a
+SHA256sum: 28d201d348463389783d96b9893b3555c20f2d0d42ce7845b41936f4d2c9e747
+Size: 8564
+Filename: tzdata-europe_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: tzdata-misc
-Version: 2025c-r0
+Version: 2026e-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: ecc4a153097a2ce36487bf369e35a520
-SHA256sum: b6eb6bf88f21e5803303c1658f8117a7aa3ca986e95ac625b7bfcc49c3da9bcb
-Size: 6886
-Filename: tzdata-misc_2025c-r0_all.ipk
+MD5Sum: 135a19d8b2e5f8b6655e198171749876
+SHA256sum: 91371469c735b41727b4d93ebf020506545f5b52d06bcfc8007e743475b9a840
+Size: 6898
+Filename: tzdata-misc_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: tzdata-pacific
-Version: 2025c-r0
+Version: 2026e-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 2b7a3861f54d4d4f75168b88dd77e569
-SHA256sum: ead1ffc2f9da337bb91f92e58acd9b744d0a1e0d359354ca4a4c69563d24c840
-Size: 4672
-Filename: tzdata-pacific_2025c-r0_all.ipk
+MD5Sum: a02f15c9c0c35cc147e14772f5177ea2
+SHA256sum: e7c03d74b43b0882cc26d17abd5f77cac48daaa51acc89e43a4c05c62cde4a22
+Size: 4686
+Filename: tzdata-pacific_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: tzdata-posix
-Version: 2025c-r0
+Version: 2026e-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 953cbb5603e52088fa1832a9359687eb
-SHA256sum: 9cb52b2a68151087fb18a0f95bdb79a80b9d9051aa12f6f30b75cb0ba6bfd800
-Size: 56908
-Filename: tzdata-posix_2025c-r0_all.ipk
+MD5Sum: f27c4863abda37002547fd249f22d43f
+SHA256sum: 221d99a2a48847e97282b7f76625065a76ed4e71e69dd50a58f467e29c7803eb
+Size: 56970
+Filename: tzdata-posix_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: tzdata-right
-Version: 2025c-r0
+Version: 2026e-r0
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4a8019ea2a7fdfd09cd5537269c8d3c5
-SHA256sum: 757ef6301832458861130c46bf2c667cdfe2daa4c7840c03fdda6688d7d47c85
-Size: 58404
-Filename: tzdata-right_2025c-r0_all.ipk
+MD5Sum: 6eda7dcd8e4523a7b90d4db2ed186680
+SHA256sum: 64174e61a088280cb6b1161b515be6d5908a3a279d34379d6d45147cba4fdc23
+Size: 58446
+Filename: tzdata-right_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: tzdata
-Version: 2025c-r0
+Version: 2026e-r0
 Depends: tzdata-africa, tzdata-americas, tzdata-antarctica, tzdata-arctic, tzdata-asia, tzdata-atlantic, tzdata-australia, tzdata-core, tzdata-europe, tzdata-misc, tzdata-pacific, tzdata-posix, tzdata-right
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 14e43f9114f32c8deed464fed778e085
-SHA256sum: f02c0893c7342131f645d957fae8c6effc161dd91b682ad983b0f6c542bdfccf
-Size: 974
-Filename: tzdata_2025c-r0_all.ipk
+MD5Sum: c3cf8542a4c108505b504f2e4708ebe1
+SHA256sum: 5db5d3ba81d752e5b63c0f8b0d2abc4555ce89d2d4bd4172770b2ba12478f596
+Size: 982
+Filename: tzdata_2026e-r0_all.ipk
 Source: tzdata.bb
 Description: Timezone data
 OE: tzdata
 HomePage: http://www.iana.org/time-zones
-License: PD & BSD-3-Clause
+License: BSD-3-Clause AND LicenseRef-PD
 Priority: optional
 
 Package: update-rc.d-dbg
@@ -1137,26 +1135,26 @@ Version: 3-r0
 Section: base
 Architecture: all
 Maintainer: PLi team
-MD5Sum: 0eb825f47a9cc211fbf56c55014b41a9
-SHA256sum: 91a7e4563546d1ea54c7a3da2523fdac63056d7a121a74252dd27bbd25326718
-Size: 972
+MD5Sum: bdc42c45985cc21025b1fa5115271cdc
+SHA256sum: 050d5bc7b484316a9c8d4ecd7be16d15d12c4ce217e3bfce18ce4f00237e27d8
+Size: 974
 Filename: volatile-media_3-r0_all.ipk
 Source: volatile-media.bb
 Description: volatile-media version 3-r0
 OE: volatile-media
-License: GPL-2.0-only
+License: GPL-2.0-or-later
 Priority: optional
 
 Package: wireless-regdb-static
-Version: 2025.10.07-r0
+Version: 2026.09.03-r0
 Section: net
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 5a0c7471aed3fd2c1f67a4da4d0ab424
-SHA256sum: ae80ad80921a5970596cd8dae3b2980778f320e279916c759095e30a46c364f2
-Size: 4430
-Filename: wireless-regdb-static_2025.10.07-r0_all.ipk
-Source: wireless-regdb_2025.10.07.bb
+MD5Sum: 1946bdfdb84f6806ffe8e90fd52b83bf
+SHA256sum: ad66b29aed169379be68842df837693d90882a626fcd3439469e95d43f35d90e
+Size: 4474
+Filename: wireless-regdb-static_2026.09.03-r0_all.ipk
+Source: wireless-regdb_2026.09.03.bb
 Description: Wireless Central Regulatory Domain Database
 OE: wireless-regdb
 HomePage: https://wireless.wiki.kernel.org/en/developers/regulatory/crda
@@ -1164,17 +1162,17 @@ License: ISC
 Priority: optional
 
 Package: wireless-regdb
-Version: 2025.10.07-r0
+Version: 2026.09.03-r0
 Conflicts: wireless-regdb-static
 Suggests: crda
 Section: net
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 6ae92a35afa7a29b713f083f7953bb8c
-SHA256sum: cab78ae1565628987294213b7158a931fca1e2666058d5d386bf1bab17b4adb8
-Size: 4660
-Filename: wireless-regdb_2025.10.07-r0_all.ipk
-Source: wireless-regdb_2025.10.07.bb
+MD5Sum: 15b0a0f293e7657f4fd8bc9bf681d20d
+SHA256sum: 6e7a73afb8b3268b4069594308cb880dab61a95380c9a23142238b23f3a6c104
+Size: 4700
+Filename: wireless-regdb_2026.09.03-r0_all.ipk
+Source: wireless-regdb_2026.09.03.bb
 Description: Wireless Central Regulatory Domain Database
 OE: wireless-regdb
 HomePage: https://wireless.wiki.kernel.org/en/developers/regulatory/crda
