@@ -810,14 +810,14 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: tuxbox-common-dbg
-Version: 2+git1626+da14f7e-3
+Version: 2+git1627+d8b36ad-3
 Section: devel
 Architecture: all
 Maintainer: PLi team
-MD5Sum: f05378c2134749b06a3711511c164130
-SHA256sum: 1e2f0677935814d96ad721cc7f7a655023bd8d5cfdc1db3d408cf50f8ae8ece1
+MD5Sum: 560f3230f69a97079319fd2592c6cc4f
+SHA256sum: 27427c936d1fdc0c325cfa7d69e9d98467e2a7afd476fd52196f17eb10ec21c6
 Size: 562
-Filename: tuxbox-common-dbg_2+git1626+da14f7e-3_all.ipk
+Filename: tuxbox-common-dbg_2+git1627+d8b36ad-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3 - Debugging files
 OE: tuxbox-common
@@ -825,15 +825,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: tuxbox-common-dev
-Version: 2+git1626+da14f7e-3
-Recommends: tuxbox-common (>= 2+git1626+da14f7e-3), tuxbox-common (<< 2+git1626+da14f7e-3.0), xz-dev
+Version: 2+git1627+d8b36ad-3
+Recommends: tuxbox-common (>= 2+git1627+d8b36ad-3), tuxbox-common (<< 2+git1627+d8b36ad-3.0), xz-dev
 Section: devel
 Architecture: all
 Maintainer: PLi team
-MD5Sum: 6766d3c43d3884b2f144dd7a4b3a26ee
-SHA256sum: 781839f7ba268bbe793b824a8e0656f52fcd7ed2d59f124a33cc83b9fd4dcf81
+MD5Sum: 86ffd6e196d4662eb286f4f26afc9429
+SHA256sum: d14376db78b4fb85f2077f5693111cfa7c731021b5d381be6f8dc3060d0701a9
 Size: 616
-Filename: tuxbox-common-dev_2+git1626+da14f7e-3_all.ipk
+Filename: tuxbox-common-dev_2+git1627+d8b36ad-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3 - Development files
 OE: tuxbox-common
@@ -841,15 +841,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: tuxbox-common
-Version: 2+git1626+da14f7e-3
+Version: 2+git1627+d8b36ad-3
 Depends: xz
 Section: base
 Architecture: all
 Maintainer: PLi team
-MD5Sum: 5f43c25169c0442b2f3cf84d05905fa7
-SHA256sum: e8728818aceca6bfda7a55d181b90aac81631d4fd41b364ba30dd38cfd1744fa
-Size: 69266
-Filename: tuxbox-common_2+git1626+da14f7e-3_all.ipk
+MD5Sum: d1989078a7e26d6d1ee67b612ccdd76f
+SHA256sum: 04abb9e50d4340c4fdd64c1238f9049d4eca67996bbff2cc0db073e24570e34a
+Size: 69272
+Filename: tuxbox-common_2+git1627+d8b36ad-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3
 OE: tuxbox-common

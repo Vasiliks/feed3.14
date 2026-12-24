@@ -229,15 +229,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: aio-grab-dbg
-Version: 1.0+git145+52d9ece-r0
+Version: 1.0+git147+cd3fd6c-r0
 Recommends: glibc-dbg, libgomp-dbg, libjpeg-turbo-dbg, libpng-dbg
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: f88a595ad9654e254e9ca90410412865
-SHA256sum: 6267b94c8e51c01e526a398d774adf424869402e3e573f25baf1cefde95393aa
-Size: 168806
-Filename: aio-grab-dbg_1.0+git145+52d9ece-r0_armv7ahf-neon.ipk
+MD5Sum: d90e822199bb12f4c0b56276be2a4c57
+SHA256sum: 566b716b0a10948e3c347778ab02e51ad3dfe3578049ae4cdc6df622c70f5e68
+Size: 169126
+Filename: aio-grab-dbg_1.0+git147+cd3fd6c-r0_armv7ahf-neon.ipk
 Source: aio-grab.bb
 Description: aio-grab version 1.0+git-r0 - Debugging files
 OE: aio-grab
@@ -245,15 +245,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: aio-grab-dev
-Version: 1.0+git145+52d9ece-r0
-Recommends: aio-grab (= 1.0+git145+52d9ece-r0), glibc-dev, jpeg-dev, libgomp-dev, libjpeg-turbo-dev, libpng-dev, zlib-dev
+Version: 1.0+git147+cd3fd6c-r0
+Recommends: aio-grab (= 1.0+git147+cd3fd6c-r0), glibc-dev, jpeg-dev, libgomp-dev, libjpeg-turbo-dev, libpng-dev, zlib-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: 3d2bfbc240f074c7c7389848eb32ea2c
-SHA256sum: 0610c1d925611399ceffe5868af559376251e44bfeb599bbebcde1d09d7bc60a
+MD5Sum: 4bc900746ee0e40d89e80f9180a83d3d
+SHA256sum: 58abf69a1d1c83c7183bca7d4b94154b93de703dbaf4bb4b548a29c949a1816a
 Size: 642
-Filename: aio-grab-dev_1.0+git145+52d9ece-r0_armv7ahf-neon.ipk
+Filename: aio-grab-dev_1.0+git147+cd3fd6c-r0_armv7ahf-neon.ipk
 Source: aio-grab.bb
 Description: aio-grab version 1.0+git-r0 - Development files
 OE: aio-grab
@@ -261,15 +261,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: aio-grab
-Version: 1.0+git145+52d9ece-r0
+Version: 1.0+git147+cd3fd6c-r0
 Depends: libc6 (>= 2.44+git), libgomp1 (>= 16.2.0), libjpeg62 (>= 3.2.0), libpng16-16 (>= 1.6.59)
 Section: base
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: ec49641b557ae4c873b0658b68cd1412
-SHA256sum: 8d984d813ac114e008243f5bb1048e6d0f6711d82dbc327e3018d2619c24ccc0
-Size: 54410
-Filename: aio-grab_1.0+git145+52d9ece-r0_armv7ahf-neon.ipk
+MD5Sum: df1d87255df932e92f630b80cd992055
+SHA256sum: 56231d869784dce285adb0fb2ddb6398444a66e687551f5ec7c0597701213775
+Size: 54428
+Filename: aio-grab_1.0+git147+cd3fd6c-r0_armv7ahf-neon.ipk
 Source: aio-grab.bb
 Description: aio-grab version 1.0+git-r0
 OE: aio-grab
@@ -67609,14 +67609,14 @@ License: BSD-2-Clause
 Priority: optional
 
 Package: openpli-bootlogo-dbg
-Version: 20261223-r1
+Version: 20261224-r1
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: f5163a2893f2864e3fcd3fa9f56d3233
-SHA256sum: 4e5643bcc83431f864bb8f1b58d111588ef7ead8cf9b8e2970293562279c3df7
+MD5Sum: 55378252ec185258bc421c71f16dfe08
+SHA256sum: ad723a2c21df5650df1503021d63b0694b1088854f2017dcaa660128e32c0a84
 Size: 568
-Filename: openpli-bootlogo-dbg_20261223-r1_armv7ahf-neon.ipk
+Filename: openpli-bootlogo-dbg_20261224-r1_armv7ahf-neon.ipk
 Source: openpli-bootlogo.bb
 Description: openpli-bootlogo version 1.0-r1 - Debugging files
 OE: openpli-bootlogo
@@ -67624,15 +67624,15 @@ License: CC-BY-NC-ND-4.0
 Priority: required
 
 Package: openpli-bootlogo-dev
-Version: 20261223-r1
-Recommends: initscripts-dev, openpli-bootlogo (= 20261223-r1), showiframe-dev, update-rc.d-dev
+Version: 20261224-r1
+Recommends: initscripts-dev, openpli-bootlogo (= 20261224-r1), showiframe-dev, update-rc.d-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: 3ebd44b12053a62d6a2bf59ff915695c
-SHA256sum: 2a91cf1e6c673eb00bbb7feeca4800ced4596045ffa63af11f0b3170aa4e63ae
-Size: 634
-Filename: openpli-bootlogo-dev_20261223-r1_armv7ahf-neon.ipk
+MD5Sum: edca20b85b552694733d0b47820c15a4
+SHA256sum: 7be990b5de780b30f9c42af6526f76f20db222d4b338af9c00e0923685cdfb47
+Size: 632
+Filename: openpli-bootlogo-dev_20261224-r1_armv7ahf-neon.ipk
 Source: openpli-bootlogo.bb
 Description: openpli-bootlogo version 1.0-r1 - Development files
 OE: openpli-bootlogo
@@ -67640,16 +67640,16 @@ License: CC-BY-NC-ND-4.0
 Priority: required
 
 Package: openpli-bootlogo
-Version: 20261223-r1
+Version: 20261224-r1
 Depends: showiframe
 Recommends: update-rc.d
 Section: base
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: a6086e76c929084a7fb8fec86b0674a4
-SHA256sum: 8ac6ec222f4b91a032bb057e3c17ce7e405fba8cbcee2778604d4b039b1e97c7
+MD5Sum: 2e1122adafd3d86b12cf10d31707488f
+SHA256sum: 2df1c43d36b63f4d79141cb9dcf101ba9fa6532c0f315c20a106809ff99aa107
 Size: 294286
-Filename: openpli-bootlogo_20261223-r1_armv7ahf-neon.ipk
+Filename: openpli-bootlogo_20261224-r1_armv7ahf-neon.ipk
 Source: openpli-bootlogo.bb
 Description: openpli-bootlogo version 1.0-r1
 OE: openpli-bootlogo
