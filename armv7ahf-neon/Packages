@@ -229,15 +229,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: aio-grab-dbg
-Version: 1.0+git147+cd3fd6c-r0
+Version: 1.0+git152+f61b468-r0
 Recommends: glibc-dbg, libgomp-dbg, libjpeg-turbo-dbg, libpng-dbg
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: d90e822199bb12f4c0b56276be2a4c57
-SHA256sum: 566b716b0a10948e3c347778ab02e51ad3dfe3578049ae4cdc6df622c70f5e68
-Size: 169126
-Filename: aio-grab-dbg_1.0+git147+cd3fd6c-r0_armv7ahf-neon.ipk
+MD5Sum: de90a6b6e9b86f14c1cbc716994a44e8
+SHA256sum: c65955fba7a8e2cd3752c7955cd4c7e335346fc40b2ff5b39acd34e4bf0184d1
+Size: 169554
+Filename: aio-grab-dbg_1.0+git152+f61b468-r0_armv7ahf-neon.ipk
 Source: aio-grab.bb
 Description: aio-grab version 1.0+git-r0 - Debugging files
 OE: aio-grab
@@ -245,15 +245,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: aio-grab-dev
-Version: 1.0+git147+cd3fd6c-r0
-Recommends: aio-grab (= 1.0+git147+cd3fd6c-r0), glibc-dev, jpeg-dev, libgomp-dev, libjpeg-turbo-dev, libpng-dev, zlib-dev
+Version: 1.0+git152+f61b468-r0
+Recommends: aio-grab (= 1.0+git152+f61b468-r0), glibc-dev, jpeg-dev, libgomp-dev, libjpeg-turbo-dev, libpng-dev, zlib-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: 4bc900746ee0e40d89e80f9180a83d3d
-SHA256sum: 58abf69a1d1c83c7183bca7d4b94154b93de703dbaf4bb4b548a29c949a1816a
+MD5Sum: cd33bd6d755f0a4f773556f30f71d8a1
+SHA256sum: ebece091a4708944bcb572022c47809e4b57bdd7babf8b8b0387b3942a6efd2c
 Size: 642
-Filename: aio-grab-dev_1.0+git147+cd3fd6c-r0_armv7ahf-neon.ipk
+Filename: aio-grab-dev_1.0+git152+f61b468-r0_armv7ahf-neon.ipk
 Source: aio-grab.bb
 Description: aio-grab version 1.0+git-r0 - Development files
 OE: aio-grab
@@ -261,15 +261,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: aio-grab
-Version: 1.0+git147+cd3fd6c-r0
+Version: 1.0+git152+f61b468-r0
 Depends: libc6 (>= 2.44+git), libgomp1 (>= 16.2.0), libjpeg62 (>= 3.2.0), libpng16-16 (>= 1.6.59)
 Section: base
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: df1d87255df932e92f630b80cd992055
-SHA256sum: 56231d869784dce285adb0fb2ddb6398444a66e687551f5ec7c0597701213775
-Size: 54428
-Filename: aio-grab_1.0+git147+cd3fd6c-r0_armv7ahf-neon.ipk
+MD5Sum: 099c6d90e08d22d7075be26be9551fa1
+SHA256sum: 64ad715fa54639f7b1d8a7480b3d9a806749d911e2192f612f27e8a9891b68d7
+Size: 54590
+Filename: aio-grab_1.0+git152+f61b468-r0_armv7ahf-neon.ipk
 Source: aio-grab.bb
 Description: aio-grab version 1.0+git-r0
 OE: aio-grab
@@ -3626,91 +3626,6 @@ HomePage: https://sourceware.org/bzip2/
 License: bzip2-1.0.6
 Priority: optional
 
-Package: cdparanoia-dbg
-Version: 10.2-r0
-Recommends: glibc-dbg
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: da06ce8f38ae21f920e9fcc014e8120d
-SHA256sum: 0b857dc65fd9cf037130d115889907f9b6d021ded0cb35b5a7170152e2cd9599
-Size: 329622
-Filename: cdparanoia-dbg_10.2-r0_armv7ahf-neon.ipk
-Source: cdparanoia_10.2.bb
-Description: cdparanoia library - Debugging files
-OE: cdparanoia
-HomePage: https://www.xiph.org/
-License: LGPL-2.1-only
-Priority: optional
-
-Package: cdparanoia-dev
-Version: 10.2-r0
-Depends: cdparanoia
-Recommends: cdparanoia (= 10.2-r0), glibc-dev
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a233252eb65048805532fff4d7a09588
-SHA256sum: 87379ef0277545c5f87bc7091a73f257b2576de248d3b9e46ccaf0ff668463d0
-Size: 4286
-Filename: cdparanoia-dev_10.2-r0_armv7ahf-neon.ipk
-Source: cdparanoia_10.2.bb
-Description: cdparanoia library - Development files
-OE: cdparanoia
-HomePage: https://www.xiph.org/
-License: LGPL-2.1-only
-Priority: optional
-
-Package: cdparanoia-doc
-Version: 10.2-r0
-Section: doc
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 96589d52974f937d834140e5589fae92
-SHA256sum: fbed8d911cbb8bf722a87e17a4def0f1ee00c3ad17649bbd4ab12777ecd471cf
-Size: 5212
-Filename: cdparanoia-doc_10.2-r0_armv7ahf-neon.ipk
-Source: cdparanoia_10.2.bb
-Description: cdparanoia library - Documentation files
-OE: cdparanoia
-HomePage: https://www.xiph.org/
-License: LGPL-2.1-only
-Priority: optional
-
-Package: cdparanoia-staticdev
-Version: 10.2-r0
-Depends: cdparanoia-dev (= 10.2-r0)
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: abad54dcc6f86fa896f7a09ebd257ded
-SHA256sum: 75600daeb7bae0073e51846f2ebce8e7468411754a4974a5e7e2553e863e4540
-Size: 298474
-Filename: cdparanoia-staticdev_10.2-r0_armv7ahf-neon.ipk
-Source: cdparanoia_10.2.bb
-Description: cdparanoia library - Development files (Static Libraries)
-OE: cdparanoia
-HomePage: https://www.xiph.org/
-License: LGPL-2.1-only
-Priority: optional
-
-Package: cdparanoia
-Version: 10.2-r0
-Depends: libc6 (>= 2.44+git)
-Section: multimedia
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a7587df79721131a6a124a7c7c443902
-SHA256sum: 1e992e7a08cb060e174979ccd8dbcff5daf31f1a2ca98b9003e8f037f183df74
-Size: 99426
-Filename: cdparanoia_10.2-r0_armv7ahf-neon.ipk
-Source: cdparanoia_10.2.bb
-Description: cdparanoia library
-OE: cdparanoia
-HomePage: https://www.xiph.org/
-License: LGPL-2.1-only
-Priority: optional
-
 Package: cdrkit-dbg
 Version: 1.1.11-r0
 Recommends: file-dbg, glibc-dbg, libbz2-dbg, libcap-dbg, zlib-dbg
@@ -5154,74 +5069,6 @@ HomePage: https://dbus.freedesktop.org
 License: AFL-2.1 OR GPL-2.0-or-later
 Priority: optional
 
-Package: directfb-dbg
-Version: 1.7.7-r0
-Recommends: freetype-dbg, glibc-dbg, libgcc-dbg, libjpeg-turbo-dbg, libpng-dbg, libstdc++-dbg, zlib-dbg
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 8fc0c62861e8751bf264bfe2f2e42ea7
-SHA256sum: 6af1754f424a833e1e2a17cbb8eab86b1039cfd58147b986ea4833c6af976a87
-Size: 6434802
-Filename: directfb-dbg_1.7.7-r0_armv7ahf-neon.ipk
-Source: directfb_1.7.7.bb
-Description: Graphics abstraction library for the Linux Framebuffer Device - Debugging files
-OE: directfb
-HomePage: http://directfb.org
-License: LGPL-2.1-only
-Priority: optional
-
-Package: directfb-dev
-Version: 1.7.7-r0
-Depends: directfb
-Recommends: directfb (= 1.7.7-r0), freetype-dev, glibc-dev, jpeg-dev, libgcc-dev, libjpeg-turbo-dev, libpng-dev, libstdc++-dev, zlib-dev
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 87857023932bd6e105692b52f780e966
-SHA256sum: faea5642ae27cd92b1202edaba33f6baaad747fe4e1ec34d40679c5953a6b6c8
-Size: 253460
-Filename: directfb-dev_1.7.7-r0_armv7ahf-neon.ipk
-Source: directfb_1.7.7.bb
-Description: Graphics abstraction library for the Linux Framebuffer Device - Development files
-OE: directfb
-HomePage: http://directfb.org
-License: LGPL-2.1-only
-Priority: optional
-
-Package: directfb-doc
-Version: 1.7.7-r0
-Section: doc
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 78c59a0685d67ce176b7f280f815d91d
-SHA256sum: 36f5a8bdb2d06e07ac5e6901b99d6b2dbd4741739059e549fd01ecab6cb02c5e
-Size: 8626
-Filename: directfb-doc_1.7.7-r0_armv7ahf-neon.ipk
-Source: directfb_1.7.7.bb
-Description: Graphics abstraction library for the Linux Framebuffer Device - Documentation files
-OE: directfb
-HomePage: http://directfb.org
-License: LGPL-2.1-only
-Priority: optional
-
-Package: directfb
-Version: 1.7.7-r0
-Depends: libc6 (>= 2.44+git), libfreetype6 (>= 2.15.0), libgcc1 (>= 16.2.0), libjpeg62 (>= 3.2.0), libpng16-16 (>= 1.6.59), libstdc++6 (>= 16.2.0), libz1 (>= 1.3.2)
-Section: libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 461b3c397cd57521cf060bcde366f8cb
-SHA256sum: 960d11bf67a141edc6bfd3b81b2ed5686df9a2de1a5841dc7edb49415c082bdd
-Size: 1332274
-Filename: directfb_1.7.7-r0_armv7ahf-neon.ipk
-Source: directfb_1.7.7.bb
-Description: Graphics abstraction library for the Linux Framebuffer Device
-OE: directfb
-HomePage: http://directfb.org
-License: LGPL-2.1-only
-Priority: optional
-
 Package: dirsplit
 Version: 1.1.11-r0
 Depends: perl
@@ -6403,14 +6250,14 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-backupsuite-dbg
-Version: 28+git575+dbe70c7-r0
+Version: 28+git576+4df4fe2-r0
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9e9801b2b58dcd2c0ebffaecbefa6f56
-SHA256sum: f2a7ad7608827d755d5501da9e69f580c7ef3bd90d476d13e016c870b849f473
+MD5Sum: 5b5d98c777227aea6c9885dd84061832
+SHA256sum: 365247d171f577778ca7273fcbd4e00192d64aebda5c229f2bdb9625425c179b
 Size: 614
-Filename: enigma2-plugin-extensions-backupsuite-dbg_28+git575+dbe70c7-r0_armv7ahf-neon.ipk
+Filename: enigma2-plugin-extensions-backupsuite-dbg_28+git576+4df4fe2-r0_armv7ahf-neon.ipk
 Source: enigma2-plugin-extensions-backupsuite.bb
 Description: enigma2-plugin-extensions-backupsuite version 28+git-r0 - Debugging files
 OE: enigma2-plugin-extensions-backupsuite
@@ -6418,15 +6265,15 @@ License: GPL-3.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-backupsuite-dev
-Version: 28+git575+dbe70c7-r0
-Recommends: bzip2-dev, enigma2-plugin-extensions-backupsuite (= 28+git575+dbe70c7-r0), mtd-utils-dev, mtd-utils-ubifs-dev, ofgwrite-dev, python3-core-dev, python3-dev, zip-dev
+Version: 28+git576+4df4fe2-r0
+Recommends: bzip2-dev, enigma2-plugin-extensions-backupsuite (= 28+git576+4df4fe2-r0), mtd-utils-dev, mtd-utils-ubifs-dev, ofgwrite-dev, python3-core-dev, python3-dev, zip-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: ebe39b2f2b1dde8dd06bd8418f30834a
-SHA256sum: f067ad107bcc6884995310f872b8981de7331439e7e96c24e4d84266fff60345
-Size: 692
-Filename: enigma2-plugin-extensions-backupsuite-dev_28+git575+dbe70c7-r0_armv7ahf-neon.ipk
+MD5Sum: 1b32a50575585060a8f65c7719f624a6
+SHA256sum: a1fd25cc801ea477a88e2e0c15c268b7b5c4f3f1f0b09699e80baa546ad8c2c3
+Size: 696
+Filename: enigma2-plugin-extensions-backupsuite-dev_28+git576+4df4fe2-r0_armv7ahf-neon.ipk
 Source: enigma2-plugin-extensions-backupsuite.bb
 Description: enigma2-plugin-extensions-backupsuite version 28+git-r0 - Development files
 OE: enigma2-plugin-extensions-backupsuite
@@ -6434,15 +6281,15 @@ License: GPL-3.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-backupsuite-src
-Version: 28+git575+dbe70c7-r0
+Version: 28+git576+4df4fe2-r0
 Depends: enigma2-plugin-extensions-backupsuite
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 0168fc3b3141b9a8b57fc045bb4e7333
-SHA256sum: 135d15e189e028a7b164f2fd4d68500e56955d18e8a0e4a2aba636560ed92571
+MD5Sum: b85b38d17bd033f3c793f9bb6c158896
+SHA256sum: 4095bab1844ad5e01266209ef7f45003fae1ea11589141c815338b58ddec7a44
 Size: 11492
-Filename: enigma2-plugin-extensions-backupsuite-src_28+git575+dbe70c7-r0_armv7ahf-neon.ipk
+Filename: enigma2-plugin-extensions-backupsuite-src_28+git576+4df4fe2-r0_armv7ahf-neon.ipk
 Source: enigma2-plugin-extensions-backupsuite.bb
 Description: enigma2-plugin-extensions-backupsuite version 28+git-r0 - Source files
 OE: enigma2-plugin-extensions-backupsuite
@@ -6450,15 +6297,15 @@ License: GPL-3.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-backupsuite
-Version: 28+git575+dbe70c7-r0
+Version: 28+git576+4df4fe2-r0
 Depends: bzip2, enigma2-plugin-extensions-backupsuite, mtd-utils, mtd-utils-ubifs, ofgwrite, python3-core, zip
 Section: base
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b3c4ba8901fc2a772f7bdf9bc7275d20
-SHA256sum: 6043f40338cf528f5fa9354ab6225f3a96155d6f8799ae6ebd1d4cffe3c7ac1b
-Size: 114546
-Filename: enigma2-plugin-extensions-backupsuite_28+git575+dbe70c7-r0_armv7ahf-neon.ipk
+MD5Sum: 216776ce80906e70b9d7358e46cf9a17
+SHA256sum: 15db407809bbaa17e1ab9e908815dd6a8386c9bd70fa54647294ec5b48808c45
+Size: 114986
+Filename: enigma2-plugin-extensions-backupsuite_28+git576+4df4fe2-r0_armv7ahf-neon.ipk
 Source: enigma2-plugin-extensions-backupsuite.bb
 Description: Enigma2 Plugin: extensions-backupsuite
 OE: enigma2-plugin-extensions-backupsuite
@@ -6763,15 +6610,15 @@ License: GPL-2.0-or-later AND LGPL-2.1-or-later
 Priority: optional
 
 Package: exteplayer3-dbg
-Version: 191+gitr653+ea9b864-r0
+Version: 191+gitr669+d421ee9-r0
 Recommends: glibc-dbg, libavcodec-dbg, libavformat-dbg, libavutil-dbg, libswresample-dbg, libswscale-dbg
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 04da580591ee54fe48380723dc3331c1
-SHA256sum: f2d0e5565a1ef28dec9684c214f1e957c29547c81ce79003b16b06056778fdad
-Size: 29636
-Filename: exteplayer3-dbg_191+gitr653+ea9b864-r0_armv7ahf-neon.ipk
+MD5Sum: 4b6bff375632e71c2d5ae2e10abcfd0a
+SHA256sum: 85829734c940a94e3da2e1fecd9544ea9c30b327cfec0870c0e2279f201fcfd4
+Size: 30476
+Filename: exteplayer3-dbg_191+gitr669+d421ee9-r0_armv7ahf-neon.ipk
 Source: exteplayer3_191.bb
 Description: exteplayer3 - media player for E2 - Debugging files
 OE: exteplayer3
@@ -6779,15 +6626,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: exteplayer3-dev
-Version: 191+gitr653+ea9b864-r0
-Recommends: exteplayer3 (= 191+gitr653+ea9b864-r0), ffmpeg-dev, glibc-dev, libavcodec-dev, libavformat-dev, libavutil-dev, libswresample-dev, libswscale-dev
+Version: 191+gitr669+d421ee9-r0
+Recommends: exteplayer3 (= 191+gitr669+d421ee9-r0), ffmpeg-dev, glibc-dev, libavcodec-dev, libavformat-dev, libavutil-dev, libswresample-dev, libswscale-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 986ef36bf8c1a2092ebe1804fe9a13c2
-SHA256sum: 946a6adc52b510fb4415af25f6fe219dde73f388033537679fd2064de9a69626
-Size: 716
-Filename: exteplayer3-dev_191+gitr653+ea9b864-r0_armv7ahf-neon.ipk
+MD5Sum: a11afd8b00de17501bdf489586bdce77
+SHA256sum: 0ffff8cf2d6e793ee7c45aa4e64ac091d1bedb3c74143a3584d68cf572cdcfe1
+Size: 714
+Filename: exteplayer3-dev_191+gitr669+d421ee9-r0_armv7ahf-neon.ipk
 Source: exteplayer3_191.bb
 Description: exteplayer3 - media player for E2 - Development files
 OE: exteplayer3
@@ -6795,15 +6642,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: exteplayer3
-Version: 191+gitr653+ea9b864-r0
-Depends: ffmpeg, libavcodec63 (>= 9.1+git128567+97bfcd7), libavformat63 (>= 9.1+git128567+97bfcd7), libavutil61 (>= 9.1+git128567+97bfcd7), libc6 (>= 2.44+git), libswresample7 (>= 9.1+git128567+97bfcd7), libswscale10 (>= 9.1+git128567+97bfcd7)
+Version: 191+gitr669+d421ee9-r0
+Depends: ffmpeg, libavcodec63 (>= 9.1+git128574+8012bd6), libavformat63 (>= 9.1+git128574+8012bd6), libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git), libswresample7 (>= 9.1+git128574+8012bd6), libswscale10 (>= 9.1+git128574+8012bd6)
 Section: multimedia
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: c4df28615f39b94761d6de5eadde5761
-SHA256sum: f8f3df8a7ed74ce6e984dc1478192aa78aa8a1e06592b7fc5ec25f85e32be7cf
-Size: 289718
-Filename: exteplayer3_191+gitr653+ea9b864-r0_armv7ahf-neon.ipk
+MD5Sum: e79f3c7ba03bebbb3ead019eb3e87723
+SHA256sum: deb301b9d8ef5b4faccd569fd783bb294fb620ee6c6ae33c5e9d7b9d101c01a2
+Size: 306666
+Filename: exteplayer3_191+gitr669+d421ee9-r0_armv7ahf-neon.ipk
 Source: exteplayer3_191.bb
 Description: exteplayer3 - media player for E2
 OE: exteplayer3
@@ -6946,15 +6793,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: ffmpeg-dbg
-Version: 9.1+git128567+97bfcd7-r0
-Recommends: alsa-lib-dbg, freetype-dbg, glibc-dbg, libavcodec-dbg, libavdevice-dbg, libavfilter-dbg, libavformat-dbg, libavutil-dbg, libbluray-dbg, libbz2-dbg, libcrypto-dbg, liblzma-dbg, libssl-dbg, libswresample-dbg, libswscale-dbg, libx11-dbg, libxcb-dbg, libxcb-shape-dbg, libxcb-shm-dbg, libxcb-xfixes-dbg, libxext-dbg, libxml2-dbg, libxv-dbg, rtmpdump-dbg, srt-dbg, x264-dbg, zlib-dbg
+Version: 9.1+git128574+8012bd6-r0
+Recommends: alsa-lib-dbg, dav1d-dbg, freetype-dbg, glibc-dbg, libavcodec-dbg, libavdevice-dbg, libavfilter-dbg, libavformat-dbg, libavutil-dbg, libbluray-dbg, libbz2-dbg, libcrypto-dbg, liblzma-dbg, libssl-dbg, libswresample-dbg, libswscale-dbg, libx11-dbg, libxcb-dbg, libxcb-shape-dbg, libxcb-shm-dbg, libxcb-xfixes-dbg, libxext-dbg, libxml2-dbg, libxv-dbg, rtmpdump-dbg, srt-dbg, x264-dbg, zlib-dbg
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 95684f694ac6fbebafae8ccd384e0f96
-SHA256sum: e3bddbf8071509304d3abdb14072aec9455d95f721074db856370eff232e5f2c
-Size: 42154412
-Filename: ffmpeg-dbg_9.1+git128567+97bfcd7-r0_armv7ahf-neon.ipk
+MD5Sum: 47cb5fc81b0d80958564da3bbcb80704
+SHA256sum: 15706ca878d2c01be8f56ed8d543d84d9a14b3f6ea21b943fec8fae46078f999
+Size: 42213224
+Filename: ffmpeg-dbg_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video. - Debugging files
 OE: ffmpeg
@@ -6963,16 +6810,16 @@ License: GPL-2.0-or-later AND LGPL-2.1-or-later AND ISC AND MIT AND BSD-2-Clause
 Priority: optional
 
 Package: ffmpeg-dev
-Version: 9.1+git128567+97bfcd7-r0
+Version: 9.1+git128574+8012bd6-r0
 Depends: libavcodec, libavdevice, libavfilter, libavformat, libavutil, libswresample, libswscale
-Recommends: alsa-lib-dev, bzip2-dev, dav1d-dev, ffmpeg (= 9.1+git128567+97bfcd7-r0), freetype-dev, glibc-dev, libavcodec-dev, libavdevice-dev, libavfilter-dev, libavformat-dev, libavutil-dev, libbluray-dev, libbz2-dev, libcrypto-dev, liblzma-dev, libogg-dev, librtmp-dev, libssl-dev, libswresample-dev, libswscale-dev, libtheora-dev, libx11-dev, libxcb-dev, libxcb-shape-dev, libxcb-shm-dev, libxcb-xfixes-dev, libxext-dev, libxml2-dev, libxv-dev, openssl-dev, rtmpdump-dev, srt-dev, x264-dev, x265-dev, xz-dev, zlib-dev
+Recommends: alsa-lib-dev, bzip2-dev, dav1d-dev, ffmpeg (= 9.1+git128574+8012bd6-r0), freetype-dev, glibc-dev, libavcodec-dev, libavdevice-dev, libavfilter-dev, libavformat-dev, libavutil-dev, libbluray-dev, libbz2-dev, libcrypto-dev, liblzma-dev, libogg-dev, librtmp-dev, libssl-dev, libswresample-dev, libswscale-dev, libtheora-dev, libx11-dev, libxcb-dev, libxcb-shape-dev, libxcb-shm-dev, libxcb-xfixes-dev, libxext-dev, libxml2-dev, libxv-dev, openssl-dev, rtmpdump-dev, srt-dev, x264-dev, x265-dev, xz-dev, zlib-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 29826ef14c7984080ef28e91df86efdd
-SHA256sum: fdfa1e3f3438b3a96418c8d49d8e979e67397a0c2f331bd74d4c46d5c499e4b7
-Size: 319668
-Filename: ffmpeg-dev_9.1+git128567+97bfcd7-r0_armv7ahf-neon.ipk
+MD5Sum: a6b1642e4e6e71d5e7c6ce1e103bc57f
+SHA256sum: 5310640dc48bc745f96c23587cf15fe4936c1607db8fdeb8212caf788279d489
+Size: 319682
+Filename: ffmpeg-dev_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video. - Development files
 OE: ffmpeg
@@ -6981,14 +6828,14 @@ License: GPL-2.0-or-later AND LGPL-2.1-or-later AND ISC AND MIT AND BSD-2-Clause
 Priority: optional
 
 Package: ffmpeg-examples
-Version: 9.1+git128567+97bfcd7-r0
+Version: 9.1+git128574+8012bd6-r0
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b3682117a0b84ec91f83dac92be72511
-SHA256sum: 1f2fa50b006e6b7f025ae10c75a9f6fc22777a922f2dd9dfc27346b181786811
-Size: 49334
-Filename: ffmpeg-examples_9.1+git128567+97bfcd7-r0_armv7ahf-neon.ipk
+MD5Sum: e7c91f7d87da614eb9067353c8c1f5eb
+SHA256sum: 90f09992c900d598f0f965064fb0578f90d8f06733ddc543dc3ddbf730cc9a57
+Size: 49330
+Filename: ffmpeg-examples_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -6997,15 +6844,15 @@ License: GPL-2.0-or-later AND LGPL-2.1-or-later AND ISC AND MIT AND BSD-2-Clause
 Priority: optional
 
 Package: ffmpeg
-Version: 9.1+git128567+97bfcd7-r0
-Depends: libavcodec63 (>= 9.1+git128567+97bfcd7), libavdevice63 (>= 9.1+git128567+97bfcd7), libavfilter12 (>= 9.1+git128567+97bfcd7), libavformat63 (>= 9.1+git128567+97bfcd7), libavutil61 (>= 9.1+git128567+97bfcd7), libc6 (>= 2.44+git), libswresample7 (>= 9.1+git128567+97bfcd7), libswscale10 (>= 9.1+git128567+97bfcd7), libz1 (>= 1.3.2)
+Version: 9.1+git128574+8012bd6-r0
+Depends: libavcodec63 (>= 9.1+git128574+8012bd6), libavdevice63 (>= 9.1+git128574+8012bd6), libavfilter12 (>= 9.1+git128574+8012bd6), libavformat63 (>= 9.1+git128574+8012bd6), libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git), libswresample7 (>= 9.1+git128574+8012bd6), libswscale10 (>= 9.1+git128574+8012bd6), libz1 (>= 1.3.2)
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a693172b1b00dd25a07620b57213382c
-SHA256sum: 7c5501fae729dd643276f163844614f7e7ca19da083a05b7a16c5e623fa1368f
-Size: 275024
-Filename: ffmpeg_9.1+git128567+97bfcd7-r0_armv7ahf-neon.ipk
+MD5Sum: 6cfe8efb9ace079b56ee04c81b309765
+SHA256sum: 867340bf84cd8b3c8707282a40ca5c26d4afdb845f8db25f8bebe2ea6f215c3c
+Size: 275232
+Filename: ffmpeg_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -25626,15 +25473,15 @@ License: GPL-2.0-only AND LGPL-2.1-or-later
 Priority: optional
 
 Package: gst-ifdsrc-dbg
-Version: 1.0+git61+469d007-r1
+Version: 1.0+git62+154e108-r1
 Recommends: glib-2.0-dbg, glibc-dbg, gstreamer1.0-dbg
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: samsamsam
-MD5Sum: 0f31d480f41b19cb9d56c48c1527e122
-SHA256sum: ac35c98ec54531dc9a195d2d952db746a1b674773badc3b18826feef17e3beb0
-Size: 43010
-Filename: gst-ifdsrc-dbg_1.0+git61+469d007-r1_armv7ahf-neon.ipk
+MD5Sum: b5a184f38b96cf33a329f7dac9fa4475
+SHA256sum: ddfb9a2c1f12c6af4d838b202dc637228989155f08326fc35603dfa1ed803c0c
+Size: 43012
+Filename: gst-ifdsrc-dbg_1.0+git62+154e108-r1_armv7ahf-neon.ipk
 Source: gst-ifdsrc_git.bb
 Description: gst-ifdsrc version 1.0+git-r1 - Debugging files
 OE: gst-ifdsrc
@@ -25642,15 +25489,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: gst-ifdsrc-dev
-Version: 1.0+git61+469d007-r1
-Recommends: glib-2.0-dev, glibc-dev, gst-ifdsrc (= 1.0+git61+469d007-r1), gstreamer1.0-dev, gstreamer1.0-plugins-base-dev
+Version: 1.0+git62+154e108-r1
+Recommends: glib-2.0-dev, glibc-dev, gst-ifdsrc (= 1.0+git62+154e108-r1), gstreamer1.0-dev, gstreamer1.0-plugins-base-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: samsamsam
-MD5Sum: 764464b6123a9084fd921960ed3bb35f
-SHA256sum: 7228b5398286d7cf68570393dc2d815703804c655837318badbb7112f5dbb186
-Size: 660
-Filename: gst-ifdsrc-dev_1.0+git61+469d007-r1_armv7ahf-neon.ipk
+MD5Sum: 40b975de5f08e35dc5e5365621a6f501
+SHA256sum: d2f1f05f94e2c68bc93d7767e5f3a70e39fdb6778e90fece2113d54592d015b8
+Size: 662
+Filename: gst-ifdsrc-dev_1.0+git62+154e108-r1_armv7ahf-neon.ipk
 Source: gst-ifdsrc_git.bb
 Description: gst-ifdsrc version 1.0+git-r1 - Development files
 OE: gst-ifdsrc
@@ -25658,15 +25505,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: gst-ifdsrc
-Version: 1.0+git61+469d007-r1
+Version: 1.0+git62+154e108-r1
 Depends: gstreamer1.0 (>= 1.28.10), libc6 (>= 2.44+git), libglib-2.0-0 (>= 2.90.0)
 Section: base
 Architecture: armv7ahf-neon
 Maintainer: samsamsam
-MD5Sum: d65a53d78073cc0c036cc94670387e3f
-SHA256sum: c46dc81804c4bb4952ed2ea205cbcab1e20612cff7b2f91b0d8d3ad31d86f4ea
+MD5Sum: 86d2ce2ea7de00e1173f8de1c4937473
+SHA256sum: cea079cdaedc1568d50a12748d5506ac144b8d343556ae5384b02edecb61762c
 Size: 10420
-Filename: gst-ifdsrc_1.0+git61+469d007-r1_armv7ahf-neon.ipk
+Filename: gst-ifdsrc_1.0+git62+154e108-r1_armv7ahf-neon.ipk
 Source: gst-ifdsrc_git.bb
 Description: gst-ifdsrc version 1.0+git-r1
 OE: gst-ifdsrc
@@ -25706,15 +25553,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: gstplayer2-dbg
-Version: 70+dd08034-r0
+Version: 72+e6ed5fd-r0
 Recommends: glib-2.0-dbg, glibc-dbg, gstreamer1.0-dbg, libgstpbutils-1.0-dbg, libgsttag-1.0-dbg, libgstvideo-1.0-dbg
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a32143a8b92476aa929b5f6e694fa680
-SHA256sum: f6b533dc9b268de42822512c6f685b4460c712fc79a170ef732e78b60a1d82f8
-Size: 678584
-Filename: gstplayer2-dbg_70+dd08034-r0_armv7ahf-neon.ipk
+MD5Sum: 6f42104b794e6017fd09b9bd53008f29
+SHA256sum: 042badf4fd7c081dc9076548550219f387d01de57c82617f97b0cbf21eedae57
+Size: 709522
+Filename: gstplayer2-dbg_72+e6ed5fd-r0_armv7ahf-neon.ipk
 Source: gstplayer2_git.bb
 Description: gstplayer2 - GStreamer media player for E2iPlayer and ServiceApp - Debugging files
 OE: gstplayer2
@@ -25723,15 +25570,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: gstplayer2-dev
-Version: 70+dd08034-r0
-Recommends: glib-2.0-dev, glibc-dev, gstplayer2 (= 70+dd08034-r0), gstreamer1.0-dev, gstreamer1.0-plugins-base-dev, libgstpbutils-1.0-dev, libgsttag-1.0-dev, libgstvideo-1.0-dev
+Version: 72+e6ed5fd-r0
+Recommends: glib-2.0-dev, glibc-dev, gstplayer2 (= 72+e6ed5fd-r0), gstreamer1.0-dev, gstreamer1.0-plugins-base-dev, libgstpbutils-1.0-dev, libgsttag-1.0-dev, libgstvideo-1.0-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f6f1060ca21c050b5adfdfab4261ecb5
-SHA256sum: f122ba98f6e8bd79d47b3bd46a6c9cec53908ba15ff576a880b8fad57315af21
-Size: 850
-Filename: gstplayer2-dev_70+dd08034-r0_armv7ahf-neon.ipk
+MD5Sum: 96028b77666cf6c6486eed13a20e922f
+SHA256sum: a040be77533237d1d3d9f19f45c46df3642417634afd720e444b78542eadec1e
+Size: 848
+Filename: gstplayer2-dev_72+e6ed5fd-r0_armv7ahf-neon.ipk
 Source: gstplayer2_git.bb
 Description: gstplayer2 - GStreamer media player for E2iPlayer and ServiceApp - Development files
 OE: gstplayer2
@@ -25740,16 +25587,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: gstplayer2
-Version: 70+dd08034-r0
+Version: 72+e6ed5fd-r0
 Depends: gstreamer1.0 (>= 1.28.10), libc6 (>= 2.44+git), libglib-2.0-0 (>= 2.90.0), libgstpbutils-1.0-0 (>= 1.28.10), libgsttag-1.0-0 (>= 1.28.10), libgstvideo-1.0-0 (>= 1.28.10)
 Recommends: gst-ifdsrc, gstreamer1.0-plugin-subsink
 Section: multimedia
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7412a551bb76e3450126ce63280e2907
-SHA256sum: 9af31f1c2e6f6a18b08891e034152a736730107054f6b4633de7ec2678135526
-Size: 148076
-Filename: gstplayer2_70+dd08034-r0_armv7ahf-neon.ipk
+MD5Sum: 7e13fdfb0ec40011206de5e63d4fa291
+SHA256sum: ad2af870a5b3f86bc82de18add52debb183a5e31d93bd5fa28d2c5806b017d9a
+Size: 153512
+Filename: gstplayer2_72+e6ed5fd-r0_armv7ahf-neon.ipk
 Source: gstplayer2_git.bb
 Description: gstplayer2 - GStreamer media player for E2iPlayer and ServiceApp
 OE: gstplayer2
@@ -25860,12 +25707,12 @@ Priority: optional
 
 Package: gstreamer1.0-libav
 Version: 1.28.10-r0
-Depends: gstreamer1.0 (>= 1.28.10), libavcodec63 (>= 9.1+git128567+97bfcd7), libavfilter12 (>= 9.1+git128567+97bfcd7), libavformat63 (>= 9.1+git128567+97bfcd7), libavutil61 (>= 9.1+git128567+97bfcd7), libc6 (>= 2.44+git), libglib-2.0-0 (>= 2.90.0), libgstaudio-1.0-0 (>= 1.28.10), libgstpbutils-1.0-0 (>= 1.28.10), libgstvideo-1.0-0 (>= 1.28.10)
+Depends: gstreamer1.0 (>= 1.28.10), libavcodec63 (>= 9.1+git128574+8012bd6), libavfilter12 (>= 9.1+git128574+8012bd6), libavformat63 (>= 9.1+git128574+8012bd6), libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git), libglib-2.0-0 (>= 2.90.0), libgstaudio-1.0-0 (>= 1.28.10), libgstpbutils-1.0-0 (>= 1.28.10), libgstvideo-1.0-0 (>= 1.28.10)
 Section: multimedia
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 81589dd91bfbdfe26ef02747559307d7
-SHA256sum: f2e4cee3c8c6e1fda242873d577babc5f5fe886646d915bc2e232ed14180f183
+MD5Sum: e5c287b94510aef18156d4b522aed476
+SHA256sum: 623ad315c9fc7806fcb087e0d4d877a63da2180ec9718c114900fdbd65af1d98
 Size: 128900
 Filename: gstreamer1.0-libav_1.28.10-r0_armv7ahf-neon.ipk
 Source: gstreamer1.0-libav_1.28.5.bb
@@ -36967,59 +36814,6 @@ HomePage: http://www.alsa-project.org
 License: GPL-2.0-or-later AND LGPL-2.1-only
 Priority: optional
 
-Package: libass-dbg
-Version: 0.17.5-r0
-Recommends: fontconfig-dbg, freetype-dbg, fribidi-dbg, glibc-dbg, harfbuzz-dbg
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 0520bb053c5caabe00ecb7754c47c911
-SHA256sum: fc7ffe5c689db48a28764f1be0709bd0f0f108e70d913d1011b53bb887eed950
-Size: 595604
-Filename: libass-dbg_0.17.5-r0_armv7ahf-neon.ipk
-Source: libass_0.17.5.bb
-Description: libass version 0.17.5-r0 - Debugging files
-OE: libass
-HomePage: https://github.com/libass/libass
-License: ISC
-Priority: optional
-
-Package: libass-dev
-Version: 0.17.5-r0
-Depends: fontconfig-dev, freetype-dev, fribidi-dev, harfbuzz-dev, libass
-Recommends: fontconfig-dev, freetype-dev, fribidi-dev, glibc-dev, harfbuzz-dev, libass9 (= 0.17.5-r0)
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: ebb912a83efce42b876fc3f914ea5130
-SHA256sum: f032ce6726a6fea4d5e9f10dd69f0f426ce06182e43b5fc938ec32e31e88f571
-Size: 16304
-Filename: libass-dev_0.17.5-r0_armv7ahf-neon.ipk
-Source: libass_0.17.5.bb
-Description: libass version 0.17.5-r0 - Development files
-OE: libass
-HomePage: https://github.com/libass/libass
-License: ISC
-Priority: optional
-
-Package: libass9
-Version: 0.17.5-r0
-Depends: libc6 (>= 2.44+git), libfontconfig1 (>= 2.18.3), libfreetype6 (>= 2.15.0), libfribidi0 (>= 1.0.17), libharfbuzz0 (>= 14.6.0)
-Provides: libass
-Section: libs/multimedia
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: ee79b8080381bf1247d689fe73d79360
-SHA256sum: cea2c6293520996cff2583132838830b90945747cfc5d25e07e6b8ef56acbad1
-Size: 144026
-Filename: libass9_0.17.5-r0_armv7ahf-neon.ipk
-Source: libass_0.17.5.bb
-Description: libass version 0.17.5-r0
-OE: libass
-HomePage: https://github.com/libass/libass
-License: ISC
-Priority: optional
-
 Package: libatomic-dev
 Version: 16.2.0-r0
 Depends: libatomic
@@ -37349,16 +37143,16 @@ License: LGPL-2.1-or-later
 Priority: optional
 
 Package: libavcodec63
-Version: 9.1+git128567+97bfcd7-r0
-Depends: libavutil61 (>= 9.1+git128567+97bfcd7), libc6 (>= 2.44+git), liblzma5 (>= 5.8.4), libswresample7 (>= 9.1+git128567+97bfcd7), libx264-165 (>= r3039+git), libz1 (>= 1.3.2)
+Version: 9.1+git128574+8012bd6-r0
+Depends: dav1d (>= 1.5.4), libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git), liblzma5 (>= 5.8.4), libswresample7 (>= 9.1+git128574+8012bd6), libx264-165 (>= r3039+git), libz1 (>= 1.3.2)
 Provides: libavcodec
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9e3eaded04521426d99118cc0663cec2
-SHA256sum: 7448e0b1ea491ffb29fcc5a8f6cf04b5ef6b4368a7072eef416892867c5f30db
-Size: 7583170
-Filename: libavcodec63_9.1+git128567+97bfcd7-r0_armv7ahf-neon.ipk
+MD5Sum: 9e3dc0c56ada71dadc32c66737a68ae5
+SHA256sum: b187141c12a357e2f32127ed682b70c0ad9b94d27a6baa9043cd1088f02a1339
+Size: 7591286
+Filename: libavcodec63_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -37367,16 +37161,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: libavdevice63
-Version: 9.1+git128567+97bfcd7-r0
-Depends: libasound2 (>= 1.2.16.1), libavcodec63 (>= 9.1+git128567+97bfcd7), libavfilter12 (>= 9.1+git128567+97bfcd7), libavformat63 (>= 9.1+git128567+97bfcd7), libavutil61 (>= 9.1+git128567+97bfcd7), libc6 (>= 2.44+git), libx11-6 (>= 1.8.13), libxcb-shape0 (>= 1.17.0), libxcb-shm0 (>= 1.17.0), libxcb-xfixes0 (>= 1.17.0), libxcb1 (>= 1.17.0), libxext6 (>= 1.3.7), libxv1 (>= 1.0.13)
+Version: 9.1+git128574+8012bd6-r0
+Depends: libasound2 (>= 1.2.16.1), libavcodec63 (>= 9.1+git128574+8012bd6), libavfilter12 (>= 9.1+git128574+8012bd6), libavformat63 (>= 9.1+git128574+8012bd6), libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git), libx11-6 (>= 1.8.13), libxcb-shape0 (>= 1.17.0), libxcb-shm0 (>= 1.17.0), libxcb-xfixes0 (>= 1.17.0), libxcb1 (>= 1.17.0), libxext6 (>= 1.3.7), libxv1 (>= 1.0.13)
 Provides: libavdevice
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b5e91d79f8d122277976c962db9e05da
-SHA256sum: 7a19bce5b3bbe4fa105f08f8fd6faf251fe6a675fda755e2749042fdacf5af60
-Size: 43146
-Filename: libavdevice63_9.1+git128567+97bfcd7-r0_armv7ahf-neon.ipk
+MD5Sum: 02171464162aacc49ec91f30e5a344cc
+SHA256sum: f0b285862159c5d72697d4919f0a2259404ef34f85b208145c187c38313512fe
+Size: 43148
+Filename: libavdevice63_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -37385,16 +37179,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: libavfilter12
-Version: 9.1+git128567+97bfcd7-r0
-Depends: libavcodec63 (>= 9.1+git128567+97bfcd7), libavformat63 (>= 9.1+git128567+97bfcd7), libavutil61 (>= 9.1+git128567+97bfcd7), libc6 (>= 2.44+git), libfreetype6 (>= 2.15.0), libswresample7 (>= 9.1+git128567+97bfcd7), libswscale10 (>= 9.1+git128567+97bfcd7)
+Version: 9.1+git128574+8012bd6-r0
+Depends: libavcodec63 (>= 9.1+git128574+8012bd6), libavformat63 (>= 9.1+git128574+8012bd6), libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git), libfreetype6 (>= 2.15.0), libswresample7 (>= 9.1+git128574+8012bd6), libswscale10 (>= 9.1+git128574+8012bd6)
 Provides: libavfilter
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 86aa6f015e4adbde5c99739ac572c49b
-SHA256sum: 38892f7e8213f61d809195600a3e8c152e71674426106e8d59d2c159e8231fca
-Size: 2115290
-Filename: libavfilter12_9.1+git128567+97bfcd7-r0_armv7ahf-neon.ipk
+MD5Sum: 385691721b8c9c877b58304f06cb75b3
+SHA256sum: 70c9c7f8a466250efabcd21e21de9d4b43d95129f2ce5c43e82a223919e42877
+Size: 2115406
+Filename: libavfilter12_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -37403,16 +37197,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: libavformat63
-Version: 9.1+git128567+97bfcd7-r0
-Depends: libavcodec63 (>= 9.1+git128567+97bfcd7), libavutil61 (>= 9.1+git128567+97bfcd7), libbluray (>= v1.4.0+git3077+7121a00), libbz2-1 (>= 1.0.8), libc6 (>= 2.44+git), libcrypto4 (>= 4.1.0), libsrt1.5 (>= 1.5.7), libssl4 (>= 4.1.0), libxml2 (>= 2.15.4), libz1 (>= 1.3.2), rtmpdump (>= 2.6+git)
+Version: 9.1+git128574+8012bd6-r0
+Depends: libavcodec63 (>= 9.1+git128574+8012bd6), libavutil61 (>= 9.1+git128574+8012bd6), libbluray (>= v1.4.0+git3077+7121a00), libbz2-1 (>= 1.0.8), libc6 (>= 2.44+git), libcrypto4 (>= 4.1.0), libsrt1.5 (>= 1.5.7), libssl4 (>= 4.1.0), libxml2 (>= 2.15.4), libz1 (>= 1.3.2), rtmpdump (>= 2.6+git)
 Provides: libavformat
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 1307e2e8f0d781614d2e4ab2a937b849
-SHA256sum: 8b26058cfa25698b2f2c9465bdc30f288c47444aac058957dfbb7b9240918d1a
-Size: 1324342
-Filename: libavformat63_9.1+git128567+97bfcd7-r0_armv7ahf-neon.ipk
+MD5Sum: 9e8259e3e705f158dbe7a29d9673de6a
+SHA256sum: b19e0493c64434d5238e8e920f41648514c97364eca5c422fb55054a88da94fe
+Size: 1322030
+Filename: libavformat63_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -37474,16 +37268,16 @@ License: BSD-2-Clause AND BSD-3-Clause AND IJG
 Priority: optional
 
 Package: libavutil61
-Version: 9.1+git128567+97bfcd7-r0
+Version: 9.1+git128574+8012bd6-r0
 Depends: libc6 (>= 2.44+git), libcrypto4 (>= 4.1.0)
 Provides: libavutil
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7a9cec926ea6405a1014aee5a12a5db3
-SHA256sum: 4f11240e7275ffd53eeab08742ae39e6f89a7f2c146886ace0e61271e369e323
-Size: 386686
-Filename: libavutil61_9.1+git128567+97bfcd7-r0_armv7ahf-neon.ipk
+MD5Sum: 9f99dc008d8549ae25a2a081ea230120
+SHA256sum: 70cdf03b9bbbc00a5901098a6a816be970f6dbc5abf02e8c10257d9424f94f49
+Size: 386688
+Filename: libavutil61_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -39192,57 +38986,6 @@ Description: Samba dcerpc library
 OE: samba
 HomePage: https://www.samba.org/
 License: GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-3.0-or-later
-Priority: optional
-
-Package: libde265-dbg
-Version: 1.0.19-r0
-Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3489eab63c7e4d7afe665f51c4bd95bb
-SHA256sum: 558a2f66b832c5b1ef2f260fc068353bcd9efee8c3daedc70f4c89c92f7f1f71
-Size: 2205074
-Filename: libde265-dbg_1.0.19-r0_armv7ahf-neon.ipk
-Source: libde265_1.0.19.bb
-Description: libde265 version 1.0.19-r0 - Debugging files
-OE: libde265
-HomePage: http://www.libde265.org/
-License: LGPL-3.0-only AND MIT
-Priority: optional
-
-Package: libde265-dev
-Version: 1.0.19-r0
-Recommends: glibc-dev, libde265 (= 1.0.19-r0), libgcc-dev, libstdc++-dev
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: c8640176c9e0e5c4423f9ddd64710c27
-SHA256sum: 393ac9ba256a665e42e26869b09343cbe0f63032d86135112fc3d22d81ac1bba
-Size: 10344
-Filename: libde265-dev_1.0.19-r0_armv7ahf-neon.ipk
-Source: libde265_1.0.19.bb
-Description: libde265 version 1.0.19-r0 - Development files
-OE: libde265
-HomePage: http://www.libde265.org/
-License: LGPL-3.0-only AND MIT
-Priority: optional
-
-Package: libde265
-Version: 1.0.19-r0
-Depends: libc6 (>= 2.44+git), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0)
-Section: libs/multimedia
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 8db199dd824ab88052cd9552cb38d42e
-SHA256sum: c00efb45cca350f574d48a19b8004b3611bab6ba331e5fbe184955053f61d4da
-Size: 327202
-Filename: libde265_1.0.19-r0_armv7ahf-neon.ipk
-Source: libde265_1.0.19.bb
-Description: libde265 version 1.0.19-r0
-OE: libde265
-HomePage: http://www.libde265.org/
-License: LGPL-3.0-only AND MIT
 Priority: optional
 
 Package: libdebuginfod1
@@ -48050,78 +47793,6 @@ HomePage: http://projectne10.github.io/Ne10/
 License: BSD-3-Clause
 Priority: optional
 
-Package: libneon-dbg
-Version: 0.37.1-r0
-Provides: neon-dbg
-Recommends: expat-dbg, glibc-dbg, libcrypto-dbg, libproxy-dbg, libssl-dbg, zlib-dbg
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 66e174c61ce88126b5670be808b6a09d
-SHA256sum: 56882c1443ef8d59fbbc94eac1b0ce8a374c515b5d01cffd7518d93c19cf309f
-Size: 387912
-Filename: libneon-dbg_0.37.1-r0_armv7ahf-neon.ipk
-Source: neon_0.37.1.bb
-Description: An HTTP and WebDAV client library with a C interface - Debugging files
-OE: neon
-HomePage: https://notroj.github.io/neon/
-License: LGPL-2.0-or-later
-Priority: optional
-
-Package: libneon-dev
-Version: 0.37.1-r0
-Depends: neon
-Provides: neon-dev
-Recommends: expat-dev, glibc-dev, libcrypto-dev, libneon27 (= 0.37.1-r0), libproxy-dev, libssl-dev, openssl-dev, zlib-dev
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 787e1865ca08a515c137e6e276834e27
-SHA256sum: 55f24573475442a10b97df3fd8715c91ad95e354435426a61f4b3b0dc55220a5
-Size: 41668
-Filename: libneon-dev_0.37.1-r0_armv7ahf-neon.ipk
-Source: neon_0.37.1.bb
-Description: An HTTP and WebDAV client library with a C interface - Development files
-OE: neon
-HomePage: https://notroj.github.io/neon/
-License: LGPL-2.0-or-later
-Priority: optional
-
-Package: libneon-locale
-Version: 0.37.1-r0
-Provides: neon-locale
-Section: libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9f82c97ca4ffc503752a90cff98794e1
-SHA256sum: 8db2aae49eecf7d649061b0d80ccff77a12eaa3af15428d15142d55c0d6fa342
-Size: 15910
-Filename: libneon-locale_0.37.1-r0_armv7ahf-neon.ipk
-Source: neon_0.37.1.bb
-Description: An HTTP and WebDAV client library with a C interface
-OE: neon
-HomePage: https://notroj.github.io/neon/
-License: LGPL-2.0-or-later
-Priority: optional
-
-Package: libneon27
-Version: 0.37.1-r0
-Depends: libc6 (>= 2.44+git), libcrypto4 (>= 4.1.0), libexpat1 (>= 2.9.0), libproxy (>= 0.5.12), libssl4 (>= 4.1.0), libz1 (>= 1.3.2)
-Provides: neon
-Section: libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 271daec542e5f88a67560e3dacf47d7f
-SHA256sum: 01ffb54f67512fb375cd1fdc7ec0c5a4e427d6b7eb1457b33b60588f57a8dfc0
-Size: 82344
-Filename: libneon27_0.37.1-r0_armv7ahf-neon.ipk
-Source: neon_0.37.1.bb
-Description: An HTTP and WebDAV client library with a C interface
-OE: neon
-HomePage: https://notroj.github.io/neon/
-License: LGPL-2.0-or-later
-Priority: optional
-
 Package: libnet-keytab-private-samba
 Version: 4.25.2-r2
 Depends: libc6 (>= 2.44+git), libcom-err-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libgse-private-samba (>= 4.25.2), libkrb5-private-samba (>= 4.25.2), libkrb5samba-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), samba-common
@@ -51473,91 +51144,6 @@ HomePage: https://www.samba.org/
 License: GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-3.0-or-later
 Priority: optional
 
-Package: libproxy-dbg
-Version: 0.5.12-r0
-Recommends: glib-2.0-dbg, glibc-dbg
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4c398410ed8b3e1a3d78db7e44fa7016
-SHA256sum: ba4c0a4754151dd3d25a870f26175e3a3113de3cf7e829d129e72cf5922de053
-Size: 81430
-Filename: libproxy-dbg_0.5.12-r0_armv7ahf-neon.ipk
-Source: libproxy_0.5.12.bb
-Description: Library providing automatic proxy configuration management - Debugging files
-OE: libproxy
-HomePage: https://github.com/libproxy/libproxy
-License: LGPL-2.1-or-later
-Priority: optional
-
-Package: libproxy-dev
-Version: 0.5.12-r0
-Depends: glib-2.0-dev, libproxy
-Recommends: glib-2.0-dev, glibc-dev, gobject-introspection-dev, libproxy (= 0.5.12-r0), vala-dev
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7f780f9976a0311b87e2dae0d38de778
-SHA256sum: 8112273d9f1a70581c063a2c82cd66f359f455e41ad17af1b6db9c968759a8bb
-Size: 5044
-Filename: libproxy-dev_0.5.12-r0_armv7ahf-neon.ipk
-Source: libproxy_0.5.12.bb
-Description: Library providing automatic proxy configuration management - Development files
-OE: libproxy
-HomePage: https://github.com/libproxy/libproxy
-License: LGPL-2.1-or-later
-Priority: optional
-
-Package: libproxy-doc
-Version: 0.5.12-r0
-Section: doc
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 2dc2bd3029bbeeefd788e7459c92ff90
-SHA256sum: ef92cee18d196835b0cf74bb6bcb3ac91ef13c2d1a86d1ac13ede3157b08df12
-Size: 1426
-Filename: libproxy-doc_0.5.12-r0_armv7ahf-neon.ipk
-Source: libproxy_0.5.12.bb
-Description: Library providing automatic proxy configuration management - Documentation files
-OE: libproxy
-HomePage: https://github.com/libproxy/libproxy
-License: LGPL-2.1-or-later
-Priority: optional
-
-Package: libproxy-staticdev
-Version: 0.5.12-r0
-Depends: libproxy-dev (= 0.5.12-r0)
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 2432e8566f6c2413dd4db30aac4492f3
-SHA256sum: 8d339924091c4c4697ccfe0e63c22bb96a7fe3b50e7e6c380589519996b5ce18
-Size: 5478
-Filename: libproxy-staticdev_0.5.12-r0_armv7ahf-neon.ipk
-Source: libproxy_0.5.12.bb
-Description: Library providing automatic proxy configuration management - Development files (Static Libraries)
-OE: libproxy
-HomePage: https://github.com/libproxy/libproxy
-License: LGPL-2.1-or-later
-Priority: optional
-
-Package: libproxy
-Version: 0.5.12-r0
-Depends: libc6 (>= 2.44+git), libglib-2.0-0 (>= 2.90.0)
-Section: libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 16db8bd441485b9022c82508d793f914
-SHA256sum: 4f1ccfbefdbcec5ea7c81aaac893873359082d5823790b0c4a40be7b20d58e2f
-Size: 17728
-Filename: libproxy_0.5.12-r0_armv7ahf-neon.ipk
-Source: libproxy_0.5.12.bb
-Description: Library providing automatic proxy configuration management
-OE: libproxy
-HomePage: https://github.com/libproxy/libproxy
-License: LGPL-2.1-or-later
-Priority: optional
-
 Package: libpsl-bin
 Version: 0.23.3-r0
 Depends: libc6 (>= 2.44+git), libpsl5 (>= 0.23.3)
@@ -53151,75 +52737,6 @@ HomePage: http://www.gnu.org/software/libc/libc.html
 License: GPL-2.0-only AND LGPL-2.1-or-later
 Priority: optional
 
-Package: libsoup-2.4-dbg
-Version: 2.74.3-r0
-Recommends: glib-2.0-dbg, glibc-dbg, libpsl-dbg, libsqlite3-dbg, libxml2-dbg, zlib-dbg
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e55ad18f83dedd133a18dfcb7eafd4ba
-SHA256sum: 9f0841b65ab86cd41e9c82e02953a52fee3167e9e27d828f2fa3a11dc95c9f84
-Size: 1338110
-Filename: libsoup-2.4-dbg_2.74.3-r0_armv7ahf-neon.ipk
-Source: libsoup-2.4_2.74.3.bb
-Description: An HTTP library implementation in C - Debugging files
-OE: libsoup-2.4
-HomePage: https://wiki.gnome.org/Projects/libsoup
-License: LGPL-2.0-only
-Priority: optional
-
-Package: libsoup-2.4-dev
-Version: 2.74.3-r0
-Depends: glib-2.0-dev, libpsl-dev, libsoup-2.4, libsqlite3-dev, libxml2-dev, zlib-dev
-Recommends: glib-2.0-dev, glibc-dev, gobject-introspection-dev, libpsl-dev, libsoup-2.4 (= 2.74.3-r0), libsqlite3-dev, libxml2-dev, sqlite3-dev, zlib-dev
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 8df402ca1d652af35d57fd4c49158711
-SHA256sum: 95c790117dadb5510f73d696ed4f2f9bda62064c6f76b82bdef0c2168c282c6a
-Size: 190748
-Filename: libsoup-2.4-dev_2.74.3-r0_armv7ahf-neon.ipk
-Source: libsoup-2.4_2.74.3.bb
-Description: An HTTP library implementation in C - Development files
-OE: libsoup-2.4
-HomePage: https://wiki.gnome.org/Projects/libsoup
-License: LGPL-2.0-only
-Priority: optional
-
-Package: libsoup-2.4-locale
-Version: 2.74.3-r0
-Section: x11/gnome/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 08f582a7e1b3f4ba083765432bacd31d
-SHA256sum: d5d983e3716e96113654ec66703df4b154b4a64b117c367e9e0bf4595a4127e6
-Size: 64272
-Filename: libsoup-2.4-locale_2.74.3-r0_armv7ahf-neon.ipk
-Source: libsoup-2.4_2.74.3.bb
-Description: An HTTP library implementation in C
-OE: libsoup-2.4
-HomePage: https://wiki.gnome.org/Projects/libsoup
-License: LGPL-2.0-only
-Priority: optional
-
-Package: libsoup-2.4
-Version: 2.74.3-r0
-Depends: libc6 (>= 2.44+git), libglib-2.0-0 (>= 2.90.0), libpsl5 (>= 0.23.3), libsqlite3-0 (>= 3.54.1), libxml2 (>= 2.15.4), libz1 (>= 1.3.2)
-Recommends: glib-networking
-Section: x11/gnome/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: cccc4615865c4a781ec4a6d119eb111a
-SHA256sum: b80fd0b7172d432583f44af8f3bfe0b7c9f58fa8493b3fea665c743245e92a79
-Size: 281740
-Filename: libsoup-2.4_2.74.3-r0_armv7ahf-neon.ipk
-Source: libsoup-2.4_2.74.3.bb
-Description: An HTTP library implementation in C
-OE: libsoup-2.4
-HomePage: https://wiki.gnome.org/Projects/libsoup
-License: LGPL-2.0-only
-Priority: optional
-
 Package: libsoup-3.0-dbg
 Version: 3.8.0-r0
 Provides: libsoup-dbg
@@ -53739,16 +53256,16 @@ License: GPL-3.0-or-later WITH GCC-exception-3.1
 Priority: optional
 
 Package: libswresample7
-Version: 9.1+git128567+97bfcd7-r0
-Depends: libavutil61 (>= 9.1+git128567+97bfcd7), libc6 (>= 2.44+git)
+Version: 9.1+git128574+8012bd6-r0
+Depends: libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git)
 Provides: libswresample
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4f27732ea849fbeac5d5a74698b15e41
-SHA256sum: 4562fafcf6b694d0f1bffa903f1006c6815f0c70be06e99713d6dc85e836c646
-Size: 66932
-Filename: libswresample7_9.1+git128567+97bfcd7-r0_armv7ahf-neon.ipk
+MD5Sum: 464863c844386fa6e26f72818efa269b
+SHA256sum: db479a84a027b4ff7508f964c56d57e0602583bfd9e6a476be0ef1ba5dc2b9a4
+Size: 66934
+Filename: libswresample7_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -53757,16 +53274,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: libswscale10
-Version: 9.1+git128567+97bfcd7-r0
-Depends: libavutil61 (>= 9.1+git128567+97bfcd7), libc6 (>= 2.44+git)
+Version: 9.1+git128574+8012bd6-r0
+Depends: libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git)
 Provides: libswscale
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 95ab87e8ea51d00cb8a66b2f98da7f6b
-SHA256sum: 77e16a87fe92915e731d3b8f4aa82ec1c93825ac83af36f3b296a4235498334e
-Size: 649472
-Filename: libswscale10_9.1+git128567+97bfcd7-r0_armv7ahf-neon.ipk
+MD5Sum: 28060fc334fa362b52d7478f0c5b036c
+SHA256sum: a9e0d0796b3b16158de9a1635523659fa70837acdad5cc1dc3e30372f393892d
+Size: 649476
+Filename: libswscale10_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -55105,58 +54622,6 @@ HomePage: https://xiph.org/vorbis/
 License: BSD-3-Clause
 Priority: optional
 
-Package: libvorbisidec-dbg
-Version: 20180319-r0
-Provides: tremor-dbg
-Recommends: glibc-dbg, libogg-dbg
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: eab6204c580d1970bb1825b2c9c8f99d
-SHA256sum: 4bbe1850d27761d57a4a014194a058ebdef996bdc8968470faaea23842488c64
-Size: 244784
-Filename: libvorbisidec-dbg_20180319-r0_armv7ahf-neon.ipk
-Source: tremor_20180319.bb
-Description: Fixed-point decoder - Debugging files
-OE: tremor
-License: BSD-3-Clause
-Priority: optional
-
-Package: libvorbisidec-dev
-Version: 20180319-r0
-Depends: libogg-dev, tremor
-Provides: tremor-dev
-Recommends: glibc-dev, libogg-dev, libvorbisidec1 (= 20180319-r0)
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e8bb4189c2344e4842c77550937fbca6
-SHA256sum: 6fcd4acb5527d1cd4d55067dd40bb5b8bb551fb6ce57b66c2787593b84971717
-Size: 4808
-Filename: libvorbisidec-dev_20180319-r0_armv7ahf-neon.ipk
-Source: tremor_20180319.bb
-Description: Fixed-point decoder - Development files
-OE: tremor
-License: BSD-3-Clause
-Priority: optional
-
-Package: libvorbisidec1
-Version: 20180319-r0
-Depends: libc6 (>= 2.44+git), libogg0 (>= 1.3.6)
-Provides: tremor
-Section: libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e03920412158163919359b980cdfa217
-SHA256sum: 62c4744a29f4ebddc359aeb8cc5d775ed768de29733a74b8afc0a0a2962ef5e2
-Size: 92734
-Filename: libvorbisidec1_20180319-r0_armv7ahf-neon.ipk
-Source: tremor_20180319.bb
-Description: Fixed-point decoder
-OE: tremor
-License: BSD-3-Clause
-Priority: optional
-
 Package: libvpx-dbg
 Version: 1.17.0-r0
 Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
@@ -56245,59 +55710,6 @@ HomePage: https://github.com/besser82/libxcrypt
 License: 0BSD AND BSD-3-Clause AND LGPL-2.1-only
 Priority: optional
 
-Package: libxdamage-dbg
-Version: 1:1.1.7-r0
-Recommends: glibc-dbg, libx11-dbg, libxfixes-dbg, xorgproto-dbg
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9e9fe6c4bab81bff2f55d6cc09e45228
-SHA256sum: 60a60cae12d3f5427b6c75a874f5e5cf180df9bafe7a702c82fc04392ae8b57e
-Size: 26704
-Filename: libxdamage-dbg_1.1.7-r0_armv7ahf-neon.ipk
-Source: libxdamage_1.1.7.bb
-Description: Xdamage: X Damage extension library - Debugging files
-OE: libxdamage
-HomePage: http://www.x.org
-License: MIT
-Priority: optional
-
-Package: libxdamage-dev
-Version: 1:1.1.7-r0
-Depends: libx11-dev, libxdamage, libxfixes-dev, xorgproto-dev
-Recommends: glibc-dev, libx11-dev, libxdamage1 (= 1:1.1.7-r0), libxfixes-dev, xorgproto-dev
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7e5f39c004666a58d9f06d57fd1224c0
-SHA256sum: 4e604cdaff4e6c16ce8266f4ec7fe5fd8f83d3b43fcd9a88b4911bad442c1717
-Size: 2648
-Filename: libxdamage-dev_1.1.7-r0_armv7ahf-neon.ipk
-Source: libxdamage_1.1.7.bb
-Description: Xdamage: X Damage extension library - Development files
-OE: libxdamage
-HomePage: http://www.x.org
-License: MIT
-Priority: optional
-
-Package: libxdamage1
-Version: 1:1.1.7-r0
-Depends: libc6 (>= 2.44+git), libx11-6 (>= 1.8.13)
-Provides: libxdamage
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: d1940dbe1cca85f5185b5b403b7a7c7d
-SHA256sum: 8311c14754b829d0ef538be7473d85bf35ced1628188aa4e42e33ec455b4c5d6
-Size: 4464
-Filename: libxdamage1_1.1.7-r0_armv7ahf-neon.ipk
-Source: libxdamage_1.1.7.bb
-Description: Xdamage: X Damage extension library
-OE: libxdamage
-HomePage: http://www.x.org
-License: MIT
-Priority: optional
-
 Package: libxdmcp-dbg
 Version: 1:1.1.5-r0
 Recommends: glibc-dbg, xorgproto-dbg
@@ -56625,129 +56037,6 @@ Description: XI: X Input extension library
 OE: libxi
 HomePage: http://www.x.org
 License: MIT
-Priority: optional
-
-Package: libxkbcommon-bash-completion
-Version: 1.13.2-r0
-Depends: bash-completion
-Section: base
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4c61638ac876e5c54ca1e53a3483c48f
-SHA256sum: 2f27de804419d476af4352b1aa3f2293af9c7c4373c4711210b846192cc633f4
-Size: 2154
-Filename: libxkbcommon-bash-completion_1.13.2-r0_armv7ahf-neon.ipk
-Source: libxkbcommon_1.13.2.bb
-Description: Generic XKB keymap library
-OE: libxkbcommon
-HomePage: http://www.xkbcommon.org
-License: HPND AND HPND-sell-variant AND MIT AND MIT-open-group AND X11
-Priority: optional
-
-Package: libxkbcommon-dbg
-Version: 1.13.2-r0
-Recommends: glibc-dbg, libxcb-dbg, libxcb-xkb-dbg, libxkbcommon-x11-dbg, libxkbregistry-dbg, libxml2-dbg
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: fe03e1f4946cb66f0aa062cc058925d6
-SHA256sum: ecfc03af1d5c4cbefc9c20f55102492323a859802541e6521d22785e4b01e37e
-Size: 1132636
-Filename: libxkbcommon-dbg_1.13.2-r0_armv7ahf-neon.ipk
-Source: libxkbcommon_1.13.2.bb
-Description: Generic XKB keymap library - Debugging files
-OE: libxkbcommon
-HomePage: http://www.xkbcommon.org
-License: HPND AND HPND-sell-variant AND MIT AND MIT-open-group AND X11
-Priority: optional
-
-Package: libxkbcommon-dev
-Version: 1.13.2-r0
-Depends: libxcb-dev, libxkbcommon, libxkbcommon-x11, libxkbregistry, libxml2-dev
-Recommends: bash-completion-dev, glibc-dev, libxcb-dev, libxcb-xkb-dev, libxkbcommon-x11-dev, libxkbcommon0 (= 1.13.2-r0), libxkbregistry-dev, libxml2-dev, xkeyboard-config-dev
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 228ae4d3964bf21e5536e521d706da56
-SHA256sum: 89684d969c314d8aebd3b96803b05ed5c72cc9adbd4c8dbcd7b1ab584f38ebf9
-Size: 83360
-Filename: libxkbcommon-dev_1.13.2-r0_armv7ahf-neon.ipk
-Source: libxkbcommon_1.13.2.bb
-Description: Generic XKB keymap library - Development files
-OE: libxkbcommon
-HomePage: http://www.xkbcommon.org
-License: HPND AND HPND-sell-variant AND MIT AND MIT-open-group AND X11
-Priority: optional
-
-Package: libxkbcommon-doc
-Version: 1.13.2-r0
-Section: doc
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a6567cb417b7b7312ab340e73a315325
-SHA256sum: f525fff0f60298e0b26d67e5a935005734a85853159ff146dba0b2a38f964e72
-Size: 4722
-Filename: libxkbcommon-doc_1.13.2-r0_armv7ahf-neon.ipk
-Source: libxkbcommon_1.13.2.bb
-Description: Generic XKB keymap library - Documentation files
-OE: libxkbcommon
-HomePage: http://www.xkbcommon.org
-License: HPND AND HPND-sell-variant AND MIT AND MIT-open-group AND X11
-Priority: optional
-
-Package: libxkbcommon-x11-0
-Version: 1.13.2-r0
-Depends: libc6 (>= 2.44+git), libxcb-xkb1 (>= 1.17.0), libxcb1 (>= 1.17.0), libxkbcommon0 (>= 1.13.2)
-Provides: libxkbcommon-x11
-Section: base
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 2befe869f47779be9d1fa44dc518ec3e
-SHA256sum: 521e7d75dd134f1c2d060acef61159e688f89c354b474fd9bfcde90020ce3d84
-Size: 20712
-Filename: libxkbcommon-x11-0_1.13.2-r0_armv7ahf-neon.ipk
-Source: libxkbcommon_1.13.2.bb
-Description: libxkbcommon-x11 library
-OE: libxkbcommon
-HomePage: http://www.xkbcommon.org
-License: HPND AND HPND-sell-variant AND MIT AND MIT-open-group AND X11
-Priority: optional
-
-Package: libxkbcommon0
-Version: 1.13.2-r0
-Depends: libc6 (>= 2.44+git)
-Provides: libxkbcommon
-Recommends: libx11-locale
-Section: base
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: fcb93156fd55e180af0b3a05dbf7a220
-SHA256sum: 36bf504f24d2129e3bb6e2ad240ab3a282d508840457f4b796fbb97b3d480064
-Size: 185380
-Filename: libxkbcommon0_1.13.2-r0_armv7ahf-neon.ipk
-Source: libxkbcommon_1.13.2.bb
-Description: libxkbcommon library
-OE: libxkbcommon
-HomePage: http://www.xkbcommon.org
-License: HPND AND HPND-sell-variant AND MIT AND MIT-open-group AND X11
-Priority: optional
-
-Package: libxkbregistry0
-Version: 1.13.2-r0
-Depends: libc6 (>= 2.44+git), libxml2 (>= 2.15.4)
-Provides: libxkbregistry
-Section: base
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 0d43f6e9bfb470553e270488a3fa63ff
-SHA256sum: 1329e68264c9ff1c761d0b2f0ef2fd0874ae8af4d1574b94fe20ea123017db22
-Size: 14510
-Filename: libxkbregistry0_1.13.2-r0_armv7ahf-neon.ipk
-Source: libxkbcommon_1.13.2.bb
-Description: libxkbregistry library
-OE: libxkbcommon
-HomePage: http://www.xkbcommon.org
-License: HPND AND HPND-sell-variant AND MIT AND MIT-open-group AND X11
 Priority: optional
 
 Package: libxml2-dbg
@@ -67456,14 +66745,14 @@ License: GPL-2.0-only AND LGPL-2.1-only
 Priority: optional
 
 Package: ofgwrite-dbg
-Version: 5.x+git254+83f36e2-r0
+Version: 5.x+git256+821c501-r0
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: Betacentauri
-MD5Sum: f5ec310d0d62f855ae70b527a1a834cc
-SHA256sum: 287365858658ff065d04b2ef24aaa6d003db7ea04c65e24d494d6efdb3e68c37
-Size: 9508358
-Filename: ofgwrite-dbg_5.x+git254+83f36e2-r0_armv7ahf-neon.ipk
+MD5Sum: 979c87cffbc63ab9020d8497fb39e12a
+SHA256sum: 137e6b5b5b5726e4c197d5d8a972267f0c1a33bcdcc2ba1e6470eedcfa1cef79
+Size: 9509326
+Filename: ofgwrite-dbg_5.x+git256+821c501-r0_armv7ahf-neon.ipk
 Source: ofgwrite.bb
 Description: Betacentauris couch flashing - Debugging files
 OE: ofgwrite
@@ -67471,15 +66760,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: ofgwrite-dev
-Version: 5.x+git254+83f36e2-r0
-Recommends: ofgwrite (= 5.x+git254+83f36e2-r0), openssl-dev
+Version: 5.x+git256+821c501-r0
+Recommends: ofgwrite (= 5.x+git256+821c501-r0), openssl-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: Betacentauri
-MD5Sum: 1d13c3d76a198e336efdb2c3499651ef
-SHA256sum: aaa0f6bda6e004e61e903420b38d319553cd5afe048e3f9782f3bc0083eb870e
+MD5Sum: cbf3e3e5dfbe36913759a978d973bf26
+SHA256sum: 1c688239f84827aef50348653df8a6a6465015ccf681307ee0dd01aeed10d6be
 Size: 610
-Filename: ofgwrite-dev_5.x+git254+83f36e2-r0_armv7ahf-neon.ipk
+Filename: ofgwrite-dev_5.x+git256+821c501-r0_armv7ahf-neon.ipk
 Source: ofgwrite.bb
 Description: Betacentauris couch flashing - Development files
 OE: ofgwrite
@@ -67487,14 +66776,14 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: ofgwrite
-Version: 5.x+git254+83f36e2-r0
+Version: 5.x+git256+821c501-r0
 Section: base
 Architecture: armv7ahf-neon
 Maintainer: Betacentauri
-MD5Sum: 3e5eebfe403a96296cc96bf67969df46
-SHA256sum: 07afbb35cc4dec43252cff78468bc5b836fee86d443e9a2505f1b722e4ec97dd
-Size: 2510292
-Filename: ofgwrite_5.x+git254+83f36e2-r0_armv7ahf-neon.ipk
+MD5Sum: f63be8a31076990158e4f910a3ffcda6
+SHA256sum: 44a3cd697693bc99c2b4ad9e31fa496c3ac68b5c5799afd992cf00165c4b4b02
+Size: 2510620
+Filename: ofgwrite_5.x+git256+821c501-r0_armv7ahf-neon.ipk
 Source: ofgwrite.bb
 Description: Betacentauris couch flashing
 OE: ofgwrite
@@ -67709,14 +66998,14 @@ License: BSD-2-Clause
 Priority: optional
 
 Package: openpli-bootlogo-dbg
-Version: 20261226-r1
+Version: 20261231-r1
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: eda31139b3e3d9d91af6772c993dc685
-SHA256sum: 52a52eee712320fe490dd78ee2e4f74ba0d71b4a13aa0c7a5732030cdca9a821
+MD5Sum: 45f1ef53de2188ab1efe4114ca6dabfb
+SHA256sum: 6897fa4decd09587f6b516e72858e4cbeb344cca450203fcbb8b4ba6164a4923
 Size: 568
-Filename: openpli-bootlogo-dbg_20261226-r1_armv7ahf-neon.ipk
+Filename: openpli-bootlogo-dbg_20261231-r1_armv7ahf-neon.ipk
 Source: openpli-bootlogo.bb
 Description: openpli-bootlogo version 1.0-r1 - Debugging files
 OE: openpli-bootlogo
@@ -67724,15 +67013,15 @@ License: CC-BY-NC-ND-4.0
 Priority: required
 
 Package: openpli-bootlogo-dev
-Version: 20261226-r1
-Recommends: initscripts-dev, openpli-bootlogo (= 20261226-r1), showiframe-dev, update-rc.d-dev
+Version: 20261231-r1
+Recommends: initscripts-dev, openpli-bootlogo (= 20261231-r1), showiframe-dev, update-rc.d-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: 35b3f5683559b8a078058b6eff1e5f54
-SHA256sum: 6738f47ea562cba86c27651fae7bc96aa1f04eaf6656f9ee274d137312fe6fe4
+MD5Sum: 7136f7dfcac8fa5c68031ded02b03041
+SHA256sum: 6f89a872948efbe71aacfb9059e07eb3a901c6657dac45f844d59b8f69f09ff2
 Size: 632
-Filename: openpli-bootlogo-dev_20261226-r1_armv7ahf-neon.ipk
+Filename: openpli-bootlogo-dev_20261231-r1_armv7ahf-neon.ipk
 Source: openpli-bootlogo.bb
 Description: openpli-bootlogo version 1.0-r1 - Development files
 OE: openpli-bootlogo
@@ -67740,16 +67029,16 @@ License: CC-BY-NC-ND-4.0
 Priority: required
 
 Package: openpli-bootlogo
-Version: 20261226-r1
+Version: 20261231-r1
 Depends: showiframe
 Recommends: update-rc.d
 Section: base
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: 6ffcc0e6c210f0fa0c28b5f59e213509
-SHA256sum: 61c404e6b11bbca5b270eecdfcdea8af0df8d0fcd0ac64a0a4ebd2cadd1fea60
+MD5Sum: 3788c00dbcfe9f8d67b8c836d5ee9bd8
+SHA256sum: 47829de94eed2a5c997096548e6dd7421bed1a7ebcdf3015523d64697ef28220
 Size: 294286
-Filename: openpli-bootlogo_20261226-r1_armv7ahf-neon.ipk
+Filename: openpli-bootlogo_20261231-r1_armv7ahf-neon.ipk
 Source: openpli-bootlogo.bb
 Description: openpli-bootlogo version 1.0-r1
 OE: openpli-bootlogo
@@ -83798,8 +83087,8 @@ Recommends: glibc-dbg, libgcc-dbg, libpng-dbg, libstdc++-dbg
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b9cad71c7c1d19b2f50d78f4e3ed6fed
-SHA256sum: 266a5a35f7bf287deac71056656352163f4efbecf72d4ef7429f28d20054a8c5
+MD5Sum: 663224d8c5b7edd01a17a22a4b04a6bd
+SHA256sum: f18a077c7ba2e1940cb2b3c34233c7a85faf885de42fb64651c12c846b6a32e7
 Size: 5782
 Filename: png-util-dbg_1.0-r0_armv7ahf-neon.ipk
 Source: png-util.bb
@@ -83830,9 +83119,9 @@ Depends: libc6 (>= 2.44+git), libgcc1 (>= 16.2.0), libpng16-16 (>= 1.6.59), libs
 Section: base
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 26ab1fd8336575c6f22ec91f32f32eea
-SHA256sum: 5321d77d963d74ea322a5bfb4f951605e74e57d7aad9eea887b8038d119a611e
-Size: 17960
+MD5Sum: eb1331580eddfa1deb49576a3546d8db
+SHA256sum: ea6db4b46faa44ed8f566192ac72d30f3f6e7e4a1e4f2068370de7a1346659ae
+Size: 17954
 Filename: png-util_1.0-r0_armv7ahf-neon.ipk
 Source: png-util.bb
 Description: png-util version 1.0-r0
@@ -86379,9 +85668,9 @@ Depends: libc6 (>= 2.44+git), libpython3.14-1.0 (>= 3.14.11), libusb-0.1-4 (>= 0
 Section: base
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 95c1b439fc528da30e3dfdfaf175ac0b
-SHA256sum: c284b1eaa1a36c41013b65ea8fe3de1449cda90f19f74d8cb12c874e3af8c114
-Size: 57676
+MD5Sum: cf188b55bb91bb092a4f5c75c51b383f
+SHA256sum: 256b0b619fc05a1e8eabe81aabffd9ae1fdfff7d53ee5431e0f41fa853ce1590
+Size: 57666
 Filename: pydpflib_4.0.+git61+fcd1158-r0_armv7ahf-neon.ipk
 Source: pydpflib.bb
 Description: pydpflib version 4.0.+git-r0
@@ -91866,14 +91155,14 @@ License: PSF-2.0
 Priority: optional
 
 Package: python3-yt-dlp-dbg
-Version: 0.0-24163-g525b8eb-r0
+Version: 0.0-24164-g526601c-r0
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4cae2eb80fa153f121d1f227a98e59e8
-SHA256sum: 78907699d9e8e200d223cfb9ff9f540c316f2fabcd75ac73742b6d71469010cf
+MD5Sum: 0ba2fb0824f1bd79293cabcd8bba5ce5
+SHA256sum: bb5aba139098efd6a246736b5a0dfc8b16b5889d28b297ee977c40b177b32e37
 Size: 730
-Filename: python3-yt-dlp-dbg_0.0-24163-g525b8eb-r0_armv7ahf-neon.ipk
+Filename: python3-yt-dlp-dbg_0.0-24164-g526601c-r0_armv7ahf-neon.ipk
 Source: python3-yt-dlp.bb
 Description: A youtube-dl fork with additional features and fixes - Debugging files
 OE: python3-yt-dlp
@@ -91882,15 +91171,15 @@ License: Unlicense
 Priority: optional
 
 Package: python3-yt-dlp-dev
-Version: 0.0-24163-g525b8eb-r0
-Recommends: bash-completion-dev, libxml2-dev, python3-core-dev, python3-ctypes-dev, python3-dev, python3-email-dev, python3-gdata-python3-dev, python3-html-dev, python3-unixadmin-dev, python3-yt-dlp (= 0.0-24163-g525b8eb-r0)
+Version: 0.0-24164-g526601c-r0
+Recommends: bash-completion-dev, libxml2-dev, python3-core-dev, python3-ctypes-dev, python3-dev, python3-email-dev, python3-gdata-python3-dev, python3-html-dev, python3-unixadmin-dev, python3-yt-dlp (= 0.0-24164-g526601c-r0)
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4a35df27d07f790d1e78b26a1c312c49
-SHA256sum: 3cc5f7a4cadded3ddb176f751af43f4bbc443a896455625bf57ab763fd83a25a
-Size: 822
-Filename: python3-yt-dlp-dev_0.0-24163-g525b8eb-r0_armv7ahf-neon.ipk
+MD5Sum: 8835b5bab7504966ed30ac2b3835635b
+SHA256sum: 068273f221e995ff3fbf9a52da7b7fb89d2ec1eee6d14066772755f8c4596861
+Size: 820
+Filename: python3-yt-dlp-dev_0.0-24164-g526601c-r0_armv7ahf-neon.ipk
 Source: python3-yt-dlp.bb
 Description: A youtube-dl fork with additional features and fixes - Development files
 OE: python3-yt-dlp
@@ -91899,14 +91188,14 @@ License: Unlicense
 Priority: optional
 
 Package: python3-yt-dlp-src
-Version: 0.0-24163-g525b8eb-r0
+Version: 0.0-24164-g526601c-r0
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 80e0ce9e91fae4fedc7eca518a744d7a
-SHA256sum: 70a828b8657680b957886ac9e0521acfe79fecb2721c8b59cc8c3ce11800af9a
-Size: 2436018
-Filename: python3-yt-dlp-src_0.0-24163-g525b8eb-r0_armv7ahf-neon.ipk
+MD5Sum: dc8d221f969e6912cc12a7cdb84ad104
+SHA256sum: 0f6c9b94e6737efe3202073b223655f101b581d6a22fde29f572f279f72f1a59
+Size: 2435904
+Filename: python3-yt-dlp-src_0.0-24164-g526601c-r0_armv7ahf-neon.ipk
 Source: python3-yt-dlp.bb
 Description: A youtube-dl fork with additional features and fixes - Source files
 OE: python3-yt-dlp
@@ -91915,15 +91204,15 @@ License: Unlicense
 Priority: optional
 
 Package: python3-yt-dlp
-Version: 0.0-24163-g525b8eb-r0
+Version: 0.0-24164-g526601c-r0
 Depends: python3-core, python3-ctypes, python3-email, python3-gdata-python3, python3-html, python3-unixadmin
 Section: devel/python
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: d86aaea2713fe0629c6492a9e824753a
-SHA256sum: a8eeb28d5cbab4049eae5d8bd13dc24d3a5ce16d2b8df959e467d40f683c82a1
-Size: 4617236
-Filename: python3-yt-dlp_0.0-24163-g525b8eb-r0_armv7ahf-neon.ipk
+MD5Sum: a5e27459651d9c8445143fe3a6173a84
+SHA256sum: 17163e7871f8ecd6d4efe9ce8c6f28d402167016df529f6065232f35da6cb35d
+Size: 4617228
+Filename: python3-yt-dlp_0.0-24164-g526601c-r0_armv7ahf-neon.ipk
 Source: python3-yt-dlp.bb
 Description: A youtube-dl fork with additional features and fixes
 OE: python3-yt-dlp
@@ -92132,9 +91421,9 @@ Recommends: glibc-dbg
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 5c20cc0f59f0b96452d336b34d2f0e56
-SHA256sum: 3155b1b70136b84f88eb9a85b1a69e67c9cb10077215bec8139d594ef5d9ff6d
-Size: 157020
+MD5Sum: 5d8168a6fb984548b464072c24ae2130
+SHA256sum: 993f3b10c4c21895ca2899a7fcbd444d036c003dcc56deb6fd99b7d3d3257fe5
+Size: 157022
 Filename: replex-dbg_0.1.6.8-r0_armv7ahf-neon.ipk
 Source: replex_0.1.6.8.bb
 Description: replex remultiplexes TS (DVB) to PS (DVD) - Debugging files
@@ -92164,8 +91453,8 @@ Depends: libc6 (>= 2.44+git)
 Section: console/multimedia
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: d3dcae7f30dc61c347d71646cc5fcc69
-SHA256sum: 9818e4a1a203371f0f35df5388f564d41613f3e62ae867a6e39af42d88762760
+MD5Sum: e8cf1a183a483305a920df78b9ba5f92
+SHA256sum: 3ed7ac9051132257bb7f1c86a3287e0bfb041f6bb567e12b98256552dc694233
 Size: 59024
 Filename: replex_0.1.6.8-r0_armv7ahf-neon.ipk
 Source: replex_0.1.6.8.bb
@@ -92520,9 +91809,9 @@ Recommends: glibc-dbg, gnutls-dbg, libaddns-private-samba-dbg, libads-private-sa
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 70f66ecead4dce5c773e0f02b36a7c5a
-SHA256sum: 197d41275de9797eb3b244c1706a8a8ede4a0fa8a4bc52b1830f08583990b9d4
-Size: 40574436
+MD5Sum: c5ee88756a4dc0556d8e81374f55b2bd
+SHA256sum: 1c245aa6961db91565264b24d606f1145ce4f1606d5cabcbb7475dcfcc88303b
+Size: 40573730
 Filename: samba-dbg_4.25.2-r2_armv7ahf-neon.ipk
 Source: samba.bb
 Description: samba version 4.25.2-r2 - Debugging files
@@ -96354,9 +95643,9 @@ Depends: libc6 (>= 2.44+git), libcrypto4 (>= 4.1.0), libcurl4 (>= 8.23.0), libev
 Section: network
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 445c5bfe0362ac84626191fa610d94ab
-SHA256sum: 8c19ce745a7047df6153186c7e97c3ac74a845eef6a84813a83057ed6a9ed4d1
-Size: 5783280
+MD5Sum: 3b98a6b7cc5af11b3e643302e8fc77f6
+SHA256sum: d694352ecebea0772342900482eec541f65206ef3a8891671220c8dbd3e4de49
+Size: 5783958
 Filename: transmission-client_4.1.5-r0_armv7ahf-neon.ipk
 Source: transmission_4.1.5.bb
 Description: transmission version 4.1.5-r0
@@ -96422,9 +95711,9 @@ Recommends: update-rc.d
 Section: network
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4b055c54ab4eaac53208f5c050bbe040
-SHA256sum: 54293f9eac633e3734b553cf7249573912f03c0116152a89a1ad3596df38200b
-Size: 1265870
+MD5Sum: 1974a2b4f145c3ed07fe27d9bda1f0a4
+SHA256sum: 287dcc9ce94fe30973b3909c06ccbd70765e534a340b467b4253fd89669d5a62
+Size: 1265872
 Filename: transmission_4.1.5-r0_armv7ahf-neon.ipk
 Source: transmission_4.1.5.bb
 Description: transmission version 4.1.5-r0
@@ -100119,916 +99408,6 @@ Source: xcb-proto_1.17.0.bb
 Description: XCB: The X protocol C binding headers - Development files
 OE: xcb-proto
 HomePage: http://xcb.freedesktop.org
-License: MIT
-Priority: optional
-
-Package: xkbcli
-Version: 1.13.2-r0
-Depends: libc6 (>= 2.44+git), libxcb-xkb1 (>= 1.17.0), libxcb1 (>= 1.17.0), libxkbcommon-x11-0 (>= 1.13.2), libxkbcommon0 (>= 1.13.2), libxkbregistry0 (>= 1.13.2)
-Section: base
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: ff7326ce6f9f463ad324aab5244074a3
-SHA256sum: 86ed70228d60bbba1ac274133efb8f30dd2e322a5274367582e1f934afb46a12
-Size: 61520
-Filename: xkbcli_1.13.2-r0_armv7ahf-neon.ipk
-Source: libxkbcommon_1.13.2.bb
-Description: Generic XKB keymap library
-OE: libxkbcommon
-HomePage: http://www.xkbcommon.org
-License: HPND AND HPND-sell-variant AND MIT AND MIT-open-group AND X11
-Priority: optional
-
-Package: xkeyboard-config-dbg
-Version: 2.48-r0
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f5fca275a89ff55c4c899c712e1745e8
-SHA256sum: 2f8611e977c0c941651df017186b18c174ed182692e9040a6b5c9fa28ad0e0aa
-Size: 754
-Filename: xkeyboard-config-dbg_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - Debugging files
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-dev
-Version: 2.48-r0
-Recommends: xkeyboard-config (= 2.48-r0)
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 27b9401669bbb36a50b09784c4560c44
-SHA256sum: 9978a734662cbba65852077d92ddac3d008d1c9d9d7b1a0bd383865f8d2c8059
-Size: 1046
-Filename: xkeyboard-config-dev_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - Development files
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-doc
-Version: 2.48-r0
-Section: doc
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 28e060451a487f6d88bb4209c0e6ae2e
-SHA256sum: baf05b7d05080cb598150f7c042853eca643516d3eec3950ac6466b243f4fdf9
-Size: 14186
-Filename: xkeyboard-config-doc_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - Documentation files
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-af
-Version: 2.48-r0
-Provides: af-translation, xkeyboard-config-locale
-Recommends: virtual-locale-af
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 2c19c935d99ccc5430eba078eaa9a7c6
-SHA256sum: 8108f4e7d0540e9a4663e3fdacd3d6d2986eb652508c20ddb1e48cf1f711897c
-Size: 9112
-Filename: xkeyboard-config-locale-af_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - af translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-ar
-Version: 2.48-r0
-Provides: ar-translation, xkeyboard-config-locale
-Recommends: virtual-locale-ar
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e18e825babfebb5ae5744c940b38f447
-SHA256sum: 11f9a37abd5807032e4d6586d0b8b2a0ee4dbc775b0823f29ecdaf103bb3e981
-Size: 36318
-Filename: xkeyboard-config-locale-ar_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - ar translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-az
-Version: 2.48-r0
-Provides: az-translation, xkeyboard-config-locale
-Recommends: virtual-locale-az
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f388aa31a3ac92f37b98c925cc5d5cfb
-SHA256sum: 2f76cd272c56e432f1e9961ecb21b88876d9e225c6f7afbea37d378b87d6d2b8
-Size: 9562
-Filename: xkeyboard-config-locale-az_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - az translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-bg
-Version: 2.48-r0
-Provides: bg-translation, xkeyboard-config-locale
-Recommends: virtual-locale-bg
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 6e1b1bb849c21a7ec214bb89616ac87e
-SHA256sum: cec8278171d622a238575095c197c334d60b4c7a9b20f0e63390104ad026bb15
-Size: 36066
-Filename: xkeyboard-config-locale-bg_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - bg translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-ca
-Version: 2.48-r0
-Provides: ca-translation, xkeyboard-config-locale
-Recommends: virtual-locale-ca
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 619a783bad7582c62e985683eb418e4c
-SHA256sum: 082c1a180d57cc90a5476f3702fa16f717563c53900ec841f27f8a2a2705934e
-Size: 32090
-Filename: xkeyboard-config-locale-ca_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - ca translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-crh
-Version: 2.48-r0
-Provides: crh-translation, xkeyboard-config-locale
-Recommends: virtual-locale-crh
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 09237f3fc2e449e9d762af7248b14edc
-SHA256sum: 08611eb3dd96a7cbaed73f5cd67ab86b040c2bf3224b04299dac11a3c1befd98
-Size: 18676
-Filename: xkeyboard-config-locale-crh_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - crh translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-cs
-Version: 2.48-r0
-Provides: cs-translation, xkeyboard-config-locale
-Recommends: virtual-locale-cs
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: cd8c823bbd2b7675fae9b27c6ad45014
-SHA256sum: b4e197a5fb33179b262f7cdd84da127fc10153fc86afbb3f7ce34f22b8b842cf
-Size: 33494
-Filename: xkeyboard-config-locale-cs_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - cs translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-da
-Version: 2.48-r0
-Provides: da-translation, xkeyboard-config-locale
-Recommends: virtual-locale-da
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 70cb23abd887bd11e881a64bcfd5532f
-SHA256sum: 6439ab0697dd380036899841d0c23da1c8f8f34643991ce5b2100ac8afe1b4b3
-Size: 28220
-Filename: xkeyboard-config-locale-da_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - da translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-de
-Version: 2.48-r0
-Provides: de-translation, xkeyboard-config-locale
-Recommends: virtual-locale-de
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 650d42e22c93a4d7aa693413465d03b3
-SHA256sum: 351397994e63ecc7042f61645260ecd8ee0a8a32ae2e1b2a6811d793140a5331
-Size: 32718
-Filename: xkeyboard-config-locale-de_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - de translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-el
-Version: 2.48-r0
-Provides: el-translation, xkeyboard-config-locale
-Recommends: virtual-locale-el
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f273869188dbbecc22413c14cae02eb4
-SHA256sum: 667862762b0302fae0916f8148f0e2af98617a72083d13144351528beb409853
-Size: 29398
-Filename: xkeyboard-config-locale-el_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - el translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-en-gb
-Version: 2.48-r0
-Provides: en-gb-translation, xkeyboard-config-locale
-Recommends: virtual-locale-en-gb
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 680744cabd3265e883cdc0befaa18319
-SHA256sum: 677551fd045231c17e6e35974f5e13987813fa0fbf1299966d9657032e0b7e76
-Size: 7868
-Filename: xkeyboard-config-locale-en-gb_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - en_GB translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-eo
-Version: 2.48-r0
-Provides: eo-translation, xkeyboard-config-locale
-Recommends: virtual-locale-eo
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: af0eabde4b444081e8002bacb3711569
-SHA256sum: f19340ac4560b628068dc8fb59ebe8bc00f27d046bc1ace6cddce89a7f2c767d
-Size: 30672
-Filename: xkeyboard-config-locale-eo_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - eo translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-es
-Version: 2.48-r0
-Provides: es-translation, xkeyboard-config-locale
-Recommends: virtual-locale-es
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 377f8b59b556f826f56943b678e5c2af
-SHA256sum: 9b69946df62d7259fdb5d92f5eecf98e7dc573a910d7860935d16937f11eb1cd
-Size: 32662
-Filename: xkeyboard-config-locale-es_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - es translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-fa
-Version: 2.48-r0
-Provides: fa-translation, xkeyboard-config-locale
-Recommends: virtual-locale-fa
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: af82ac780f9fde539c5962272c4604f5
-SHA256sum: c2bda84c2d5a465ebd1532a6e580f0879f61a5b14c3ea4b8a6cccf6ae05330fc
-Size: 14906
-Filename: xkeyboard-config-locale-fa_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - fa translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-fi
-Version: 2.48-r0
-Provides: fi-translation, xkeyboard-config-locale
-Recommends: virtual-locale-fi
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 2e2a748a654c79b0cbc65b168f3a1238
-SHA256sum: 6dde42066cf2c3dee434dee5aa6552995fbe1602c8b3c417c00cfa683ee6efa3
-Size: 32922
-Filename: xkeyboard-config-locale-fi_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - fi translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-fr
-Version: 2.48-r0
-Provides: fr-translation, xkeyboard-config-locale
-Recommends: virtual-locale-fr
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 5ea842fd44f115075c2884b1790c73f4
-SHA256sum: 15ea3653c27986eed3ff109177e3719758294018d7b886c8bd53a41ec81e01e5
-Size: 32526
-Filename: xkeyboard-config-locale-fr_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - fr translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-fur
-Version: 2.48-r0
-Provides: fur-translation, xkeyboard-config-locale
-Recommends: virtual-locale-fur
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 64cae0ae0d33d30bbafda6e0674d5ce4
-SHA256sum: 6adbda6100be9c8749ed771f3d62c6400e2e593f1f49e9f344e0ba25a83ea7dd
-Size: 32098
-Filename: xkeyboard-config-locale-fur_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - fur translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-gl
-Version: 2.48-r0
-Provides: gl-translation, xkeyboard-config-locale
-Recommends: virtual-locale-gl
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 285b6d49076aa0c631925be50743d161
-SHA256sum: b632bb4f6a3f77e701b57db343151c1216c4581e92029ccce6ea5fbdf1500a1f
-Size: 30154
-Filename: xkeyboard-config-locale-gl_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - gl translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-he
-Version: 2.48-r0
-Provides: he-translation, xkeyboard-config-locale
-Recommends: virtual-locale-he
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 97f8e34e9d269314afc0b3ee2b1ff318
-SHA256sum: 4827ee898ed8e79c83d95591fa2a3657857a15f53befdc69caf6f3345aa7a830
-Size: 34490
-Filename: xkeyboard-config-locale-he_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - he translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-hr
-Version: 2.48-r0
-Provides: hr-translation, xkeyboard-config-locale
-Recommends: virtual-locale-hr
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b5118870ee78ed7b2dc9cd720fe18953
-SHA256sum: 7416bfd057e8e657df4f2d071c20b3a2c32b9c1375b71bc725e5bfb0fdf98414
-Size: 31274
-Filename: xkeyboard-config-locale-hr_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - hr translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-hu
-Version: 2.48-r0
-Provides: hu-translation, xkeyboard-config-locale
-Recommends: virtual-locale-hu
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 8e25fe8db8cae734ccc50c4a739608cb
-SHA256sum: d235721947be40d2d7b81f181e6bda5bebd27a4b6edb9c209408a91bbfaed177
-Size: 30392
-Filename: xkeyboard-config-locale-hu_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - hu translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-id
-Version: 2.48-r0
-Provides: id-translation, xkeyboard-config-locale
-Recommends: virtual-locale-id
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 17887cc5c9634b7c7914bb6a1a6d621a
-SHA256sum: b61d1fb0035ae078b56ca55bd1a7eb80d9ee0a285464a2d109cee75f41701b9f
-Size: 31250
-Filename: xkeyboard-config-locale-id_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - id translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-it
-Version: 2.48-r0
-Provides: it-translation, xkeyboard-config-locale
-Recommends: virtual-locale-it
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 5b897e49bed4e5eb2f634e24cd5b31c2
-SHA256sum: 579fb853556061c55972e31b9d4e9b26650c5a741f5c6d1a79b735ce213e3fc9
-Size: 29322
-Filename: xkeyboard-config-locale-it_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - it translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-ja
-Version: 2.48-r0
-Provides: ja-translation, xkeyboard-config-locale
-Recommends: virtual-locale-ja
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 17c0024daa0c86fbe81da97f8315511f
-SHA256sum: 8aa95e6e4e2020126e5fade420f2658533cf26f0bd3c53870e8c0d941077fac1
-Size: 25128
-Filename: xkeyboard-config-locale-ja_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - ja translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-ka
-Version: 2.48-r0
-Provides: ka-translation, xkeyboard-config-locale
-Recommends: virtual-locale-ka
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 0e3d5598d824178bf065d658609e1533
-SHA256sum: a00614b6e2c67db644be6624abcc9c611d2a9d30e3bd88e471db981ca166d23e
-Size: 37156
-Filename: xkeyboard-config-locale-ka_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - ka translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-ko
-Version: 2.48-r0
-Provides: ko-translation, xkeyboard-config-locale
-Recommends: virtual-locale-ko
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a01a94f9bec85f817d1cf509164c673d
-SHA256sum: dc80a7afb8b4071a472a52197118df2e3e18fc37b684bf3d3e3a70f48f78d8d8
-Size: 34710
-Filename: xkeyboard-config-locale-ko_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - ko translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-ky
-Version: 2.48-r0
-Provides: ky-translation, xkeyboard-config-locale
-Recommends: virtual-locale-ky
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 8054ae5fe4b1f63040466fb5ed61d6dc
-SHA256sum: 090509e5d480d7ca95cbef63588b31cd9ced23aee1ea3c7acdc26f3de05c996d
-Size: 15802
-Filename: xkeyboard-config-locale-ky_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - ky translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-lt
-Version: 2.48-r0
-Provides: lt-translation, xkeyboard-config-locale
-Recommends: virtual-locale-lt
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 8db3bc686d8f915abe91973f759ebbd0
-SHA256sum: 4568dc75e6674645a8b1df35d89139c05d8848383330e71e0184972bf9a0379d
-Size: 33494
-Filename: xkeyboard-config-locale-lt_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - lt translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-nb
-Version: 2.48-r0
-Provides: nb-translation, xkeyboard-config-locale
-Recommends: virtual-locale-nb
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 47b2a3b587781c740cb6d68ef9a74bcf
-SHA256sum: af3d35b439fb4894c360dea2f7e8f87d7d4800fddcbe3461ed0d9fd4b529fab5
-Size: 3646
-Filename: xkeyboard-config-locale-nb_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - nb translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-nl
-Version: 2.48-r0
-Provides: nl-translation, xkeyboard-config-locale
-Recommends: virtual-locale-nl
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 16a4122ccbb91f6de66be205024d6376
-SHA256sum: 57760a684e13b6058da150dc82c5170e08bc81141ad4c20a69db092f364c443d
-Size: 30770
-Filename: xkeyboard-config-locale-nl_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - nl translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-pl
-Version: 2.48-r0
-Provides: pl-translation, xkeyboard-config-locale
-Recommends: virtual-locale-pl
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 444a0b4cffe398130a7c78284046f556
-SHA256sum: 86c7fe839437f2be0ef5aa27906636e744e65ef9cece165e7b91d1c8a9a2f64e
-Size: 32436
-Filename: xkeyboard-config-locale-pl_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - pl translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-pt-br
-Version: 2.48-r0
-Provides: pt-br-translation, xkeyboard-config-locale
-Recommends: virtual-locale-pt-br
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f21a4ca26324ee5114027e485f18780c
-SHA256sum: 0c35eed8e1d0422cf85e94f5fdf23df6acfcfa8de3edf93388d5451edef6c249
-Size: 31842
-Filename: xkeyboard-config-locale-pt-br_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - pt_BR translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-pt
-Version: 2.48-r0
-Provides: pt-translation, xkeyboard-config-locale
-Recommends: virtual-locale-pt
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4fd0bb06c0db0531da9d0080a4a362cd
-SHA256sum: f557a42191e82a771f9104570c1929e6eb394f079769b79588b30c5ef0f72b76
-Size: 31598
-Filename: xkeyboard-config-locale-pt_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - pt translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-ro
-Version: 2.48-r0
-Provides: ro-translation, xkeyboard-config-locale
-Recommends: virtual-locale-ro
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 0d246de51a1afa5928ce98b286a812b9
-SHA256sum: 2d38d37cd35d41b290617ff4aedd689ba77cb998cb0a9fff8d73bd85a95bec31
-Size: 32820
-Filename: xkeyboard-config-locale-ro_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - ro translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-ru
-Version: 2.48-r0
-Provides: ru-translation, xkeyboard-config-locale
-Recommends: virtual-locale-ru
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 8827a258a756b98801a53a41c504375c
-SHA256sum: b07f5739a88f710628923febbfb336009f6ddfcb484ada977e4704c83ab919d4
-Size: 35492
-Filename: xkeyboard-config-locale-ru_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - ru translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-rw
-Version: 2.48-r0
-Provides: rw-translation, xkeyboard-config-locale
-Recommends: virtual-locale-rw
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 1056ded8a772bf1878f0274102a7a27f
-SHA256sum: 6b2e3a5d6bfa4e2c1b0b59387d57ea7963cd6151f7400156645c1aacdd0ecd6b
-Size: 2900
-Filename: xkeyboard-config-locale-rw_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - rw translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-sk
-Version: 2.48-r0
-Provides: sk-translation, xkeyboard-config-locale
-Recommends: virtual-locale-sk
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 277efc61881bf70a4b7c416d108f9ab2
-SHA256sum: 1b68573b417b7636849a2e73924c73fdede93a003e2317dfac7d0a2ff6187a94
-Size: 8886
-Filename: xkeyboard-config-locale-sk_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - sk translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-sl
-Version: 2.48-r0
-Provides: sl-translation, xkeyboard-config-locale
-Recommends: virtual-locale-sl
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 590e2c38a974fa482f8f6b23eec749c7
-SHA256sum: b4431af169b580c5f5d47e11ca721f83a73e9d5a0627bc90d5da486a19b1e264
-Size: 33214
-Filename: xkeyboard-config-locale-sl_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - sl translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-sq
-Version: 2.48-r0
-Provides: sq-translation, xkeyboard-config-locale
-Recommends: virtual-locale-sq
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: c218ad801b2709a6397b956bbb1825e2
-SHA256sum: a3ac9bd3a0852fa7f3090f2187f371443d9af9ac335c44232533239c1f9760c8
-Size: 31860
-Filename: xkeyboard-config-locale-sq_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - sq translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-sr
-Version: 2.48-r0
-Provides: sr-translation, xkeyboard-config-locale
-Recommends: virtual-locale-sr
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9cc5ee6eba9cf4bc5d1e4df363c06e90
-SHA256sum: cc659707a12a4f2ebd1e8d691fa726c77649c35a7aeae9bc4fa16ed03b9879c9
-Size: 35452
-Filename: xkeyboard-config-locale-sr_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - sr translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-sv
-Version: 2.48-r0
-Provides: sv-translation, xkeyboard-config-locale
-Recommends: virtual-locale-sv
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 230935e7e9e219b871503eb315f2b33c
-SHA256sum: 3581fdb93dbd9201943258284f4004d7363f15b5680b5cdc1c9e7a02622a2367
-Size: 31942
-Filename: xkeyboard-config-locale-sv_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - sv translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-tr
-Version: 2.48-r0
-Provides: tr-translation, xkeyboard-config-locale
-Recommends: virtual-locale-tr
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 29b32317cf93907509c2c2af119379a2
-SHA256sum: aeb2242ce2f25d517461392c4ca5ae5a2900adb68b81d090433a53b8e97fef65
-Size: 32840
-Filename: xkeyboard-config-locale-tr_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - tr translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-uk
-Version: 2.48-r0
-Provides: uk-translation, xkeyboard-config-locale
-Recommends: virtual-locale-uk
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3c4da040607d19c5f40477345260f4fe
-SHA256sum: b3c9150046110c2ed44331c030bfcb91c5bd0ee9929cb4b19815e3f4ea93dc4c
-Size: 35940
-Filename: xkeyboard-config-locale-uk_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - uk translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-vi
-Version: 2.48-r0
-Provides: vi-translation, xkeyboard-config-locale
-Recommends: virtual-locale-vi
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f230e77d5eb8d59b54f3c092ea4fb19e
-SHA256sum: 3a3ea6ed7853724c04e30af5e946d8d94cd26c8ffac18d800d68714d5e8338e2
-Size: 29948
-Filename: xkeyboard-config-locale-vi_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - vi translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-zh-cn
-Version: 2.48-r0
-Provides: xkeyboard-config-locale, zh-cn-translation
-Recommends: virtual-locale-zh-cn
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e9ddd05618e9992c911c7f594a8e35bc
-SHA256sum: cb395726c686d7678a4a63eccd0a0be09ea3fb447ca840fc60d0ca6229ebeef6
-Size: 34236
-Filename: xkeyboard-config-locale-zh-cn_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - zh_CN translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config-locale-zh-tw
-Version: 2.48-r0
-Provides: xkeyboard-config-locale, zh-tw-translation
-Recommends: virtual-locale-zh-tw
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 89226211d4cdbb557a499705747297ad
-SHA256sum: 358a3014f54237f45d53e426abec89bb6d8ed8624f8f8c9bae17f7ad5e85eb49
-Size: 27394
-Filename: xkeyboard-config-locale-zh-tw_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window - zh_TW translations
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
-License: MIT
-Priority: optional
-
-Package: xkeyboard-config
-Version: 2.48-r0
-Section: x11/libs
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f61c23343ee9d83f1b1880f0f9f5e18f
-SHA256sum: a4b9c01a4850543787c546de8bd9d5db3d3fba1642740ae3cdf387d8a2a86561
-Size: 504458
-Filename: xkeyboard-config_2.48-r0_armv7ahf-neon.ipk
-Source: xkeyboard-config_2.48.bb
-Description: Keyboard configuration database for X Window
-OE: xkeyboard-config
-HomePage: http://freedesktop.org/wiki/Software/XKeyboardConfig
 License: MIT
 Priority: optional
 
