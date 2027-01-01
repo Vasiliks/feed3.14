@@ -6610,15 +6610,15 @@ License: GPL-2.0-or-later AND LGPL-2.1-or-later
 Priority: optional
 
 Package: exteplayer3-dbg
-Version: 191+gitr682+7b53ce3-r0
+Version: 191+gitr684+b04125b-r0
 Recommends: glibc-dbg, libavcodec-dbg, libavformat-dbg, libavutil-dbg, libswresample-dbg, libswscale-dbg
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e78050c798d7c9caddb023a6463b433a
-SHA256sum: 543983dc5188d055b21814cf56e34ef1c8344ac34a9f78bbc6a025808293a896
-Size: 31764
-Filename: exteplayer3-dbg_191+gitr682+7b53ce3-r0_armv7ahf-neon.ipk
+MD5Sum: a4f271eb963b0fa07ae63c82eb49c06a
+SHA256sum: a92b2937aa44ccde9879a5642260b553ffc52ee7a7d9b13b26b30445e576c098
+Size: 31832
+Filename: exteplayer3-dbg_191+gitr684+b04125b-r0_armv7ahf-neon.ipk
 Source: exteplayer3_191.bb
 Description: exteplayer3 - media player for E2 - Debugging files
 OE: exteplayer3
@@ -6626,15 +6626,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: exteplayer3-dev
-Version: 191+gitr682+7b53ce3-r0
-Recommends: exteplayer3 (= 191+gitr682+7b53ce3-r0), ffmpeg-dev, glibc-dev, libavcodec-dev, libavformat-dev, libavutil-dev, libswresample-dev, libswscale-dev
+Version: 191+gitr684+b04125b-r0
+Recommends: exteplayer3 (= 191+gitr684+b04125b-r0), ffmpeg-dev, glibc-dev, libavcodec-dev, libavformat-dev, libavutil-dev, libswresample-dev, libswscale-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 26caf81aa2d37ca1bb9b13f8f24fb4b7
-SHA256sum: 0c61a268437a27f164a0fddefc3b82dcd23959150a22a70aed64245ccf1dc2e5
+MD5Sum: 2cd7ae4d5b90696b9e74e1c5bf603214
+SHA256sum: d7650770381eec80c5aed2953c87d7517df45bbcf343d077f34edf26203d0093
 Size: 714
-Filename: exteplayer3-dev_191+gitr682+7b53ce3-r0_armv7ahf-neon.ipk
+Filename: exteplayer3-dev_191+gitr684+b04125b-r0_armv7ahf-neon.ipk
 Source: exteplayer3_191.bb
 Description: exteplayer3 - media player for E2 - Development files
 OE: exteplayer3
@@ -6642,15 +6642,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: exteplayer3
-Version: 191+gitr682+7b53ce3-r0
+Version: 191+gitr684+b04125b-r0
 Depends: ffmpeg, libavcodec63 (>= 9.1+git128575+6642cd7), libavformat63 (>= 9.1+git128575+6642cd7), libavutil61 (>= 9.1+git128575+6642cd7), libc6 (>= 2.44+git), libswresample7 (>= 9.1+git128575+6642cd7), libswscale10 (>= 9.1+git128575+6642cd7)
 Section: multimedia
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 789b19354187e0f551885cb18e592547
-SHA256sum: 14658bd848e1546b8c7cc1f403c94bb3fad6bc5a17b256811c3153fe781bd21c
-Size: 317650
-Filename: exteplayer3_191+gitr682+7b53ce3-r0_armv7ahf-neon.ipk
+MD5Sum: ad0db13d8e788f94dc8b613d9ab2b2d0
+SHA256sum: 6918a33c277b43971d5b6b40344013f784f5e2ac523d15f330bfe775ef22fa8c
+Size: 319142
+Filename: exteplayer3_191+gitr684+b04125b-r0_armv7ahf-neon.ipk
 Source: exteplayer3_191.bb
 Description: exteplayer3 - media player for E2
 OE: exteplayer3
@@ -25520,38 +25520,6 @@ OE: gst-ifdsrc
 License: GPL-2.0-or-later
 Priority: optional
 
-Package: gstplayer-dbg
-Version: 0.1-r0
-Recommends: glib-2.0-dbg, glibc-dbg, gstreamer1.0-dbg, libgstaudio-1.0-dbg, libgstpbutils-1.0-dbg, libgstvideo-1.0-dbg
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: abcbb55d48058100d8264b8d8e73fec4
-SHA256sum: e572a46d53647c1cc08518260624221fe013034d12f1160ab3fd4b2ab5f7df13
-Size: 9572
-Filename: gstplayer-dbg_0.1-r0_armv7ahf-neon.ipk
-Source: gstplayer_0.1.bb
-Description: gstplayer version 0.1-r0 - Debugging files
-OE: gstplayer
-License: GPL-2.0-only
-Priority: optional
-
-Package: gstplayer-dev
-Version: 0.1-r0
-Recommends: glib-2.0-dev, glibc-dev, gstplayer (= 0.1-r0), gstreamer1.0-dev, gstreamer1.0-plugins-base-dev, libgstaudio-1.0-dev, libgstpbutils-1.0-dev, libgstvideo-1.0-dev
-Section: devel
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 6ee40e3c4b4df671bfe9a039b4904039
-SHA256sum: acc0410ff7a50bea69c9120b2a848b824114c5cb86d02a0a8805433719d67ee8
-Size: 672
-Filename: gstplayer-dev_0.1-r0_armv7ahf-neon.ipk
-Source: gstplayer_0.1.bb
-Description: gstplayer version 0.1-r0 - Development files
-OE: gstplayer
-License: GPL-2.0-only
-Priority: optional
-
 Package: gstplayer2-dbg
 Version: 10049-git72+e6ed5fd-r0
 Recommends: glib-2.0-dbg, glibc-dbg, gstreamer1.0-dbg, libgstpbutils-1.0-dbg, libgsttag-1.0-dbg, libgstvideo-1.0-dbg
@@ -25593,31 +25561,15 @@ Recommends: gst-ifdsrc, gstreamer1.0-plugin-subsink
 Section: multimedia
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: d4fee8c2b19b1e4763c37d4860eb0bb0
-SHA256sum: a862778e59f62a22d7d25a3cd431464d44e447ab393bbeb3d75bd40b5cbccff0
-Size: 153344
+MD5Sum: 6826c80ccb16f79c5d7e74bc4fb99f10
+SHA256sum: f7ca851e854b4dd050bb4c1d78fbc5515196fac1181b80388a2cbccb57d79246
+Size: 153520
 Filename: gstplayer2_10049-git72+e6ed5fd-r0_armv7ahf-neon.ipk
 Source: gstplayer2_git.bb
 Description: gstplayer2 - GStreamer media player for E2iPlayer and ServiceApp
 OE: gstplayer2
 HomePage: https://github.com/oe-mirrors/gstplayer2
 License: GPL-2.0-or-later
-Priority: optional
-
-Package: gstplayer
-Version: 0.1-r0
-Depends: gstreamer1.0 (>= 1.28.10), libc6 (>= 2.44+git), libglib-2.0-0 (>= 2.90.0), libgstaudio-1.0-0 (>= 1.28.10), libgstpbutils-1.0-0 (>= 1.28.10), libgstvideo-1.0-0 (>= 1.28.10)
-Section: multimedia
-Architecture: armv7ahf-neon
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7cbb814b314e60b5bada843b29e635d3
-SHA256sum: 818d47fa801e6855df11146e34875ba0c0e953dc967087eca5e9abfce7a0b32d
-Size: 15584
-Filename: gstplayer_0.1-r0_armv7ahf-neon.ipk
-Source: gstplayer_0.1.bb
-Description: gstplayer version 0.1-r0
-OE: gstplayer
-License: GPL-2.0-only
 Priority: optional
 
 Package: gstreamer1.0-dbg
