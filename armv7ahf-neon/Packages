@@ -229,15 +229,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: aio-grab-dbg
-Version: 1.0+git152+f61b468-r0
+Version: 1.0+git153+769e43a-r0
 Recommends: glibc-dbg, libgomp-dbg, libjpeg-turbo-dbg, libpng-dbg
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: de90a6b6e9b86f14c1cbc716994a44e8
-SHA256sum: c65955fba7a8e2cd3752c7955cd4c7e335346fc40b2ff5b39acd34e4bf0184d1
-Size: 169554
-Filename: aio-grab-dbg_1.0+git152+f61b468-r0_armv7ahf-neon.ipk
+MD5Sum: 4b83ca4ecca2269a0d6b942c8f616afa
+SHA256sum: 89f498cac5a21670746bb4a803ea6a31f6c7b0535ea862099a0a0aa4d5d04434
+Size: 169512
+Filename: aio-grab-dbg_1.0+git153+769e43a-r0_armv7ahf-neon.ipk
 Source: aio-grab.bb
 Description: aio-grab version 1.0+git-r0 - Debugging files
 OE: aio-grab
@@ -245,15 +245,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: aio-grab-dev
-Version: 1.0+git152+f61b468-r0
-Recommends: aio-grab (= 1.0+git152+f61b468-r0), glibc-dev, jpeg-dev, libgomp-dev, libjpeg-turbo-dev, libpng-dev, zlib-dev
+Version: 1.0+git153+769e43a-r0
+Recommends: aio-grab (= 1.0+git153+769e43a-r0), glibc-dev, jpeg-dev, libgomp-dev, libjpeg-turbo-dev, libpng-dev, zlib-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: cd33bd6d755f0a4f773556f30f71d8a1
-SHA256sum: ebece091a4708944bcb572022c47809e4b57bdd7babf8b8b0387b3942a6efd2c
+MD5Sum: b6916479ac6bcab7841f01376184638d
+SHA256sum: 30c4f1c9dcd671bdb22c067c79a588198f3271eff0a884b0ee00539b4a454599
 Size: 642
-Filename: aio-grab-dev_1.0+git152+f61b468-r0_armv7ahf-neon.ipk
+Filename: aio-grab-dev_1.0+git153+769e43a-r0_armv7ahf-neon.ipk
 Source: aio-grab.bb
 Description: aio-grab version 1.0+git-r0 - Development files
 OE: aio-grab
@@ -261,15 +261,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: aio-grab
-Version: 1.0+git152+f61b468-r0
+Version: 1.0+git153+769e43a-r0
 Depends: libc6 (>= 2.44+git), libgomp1 (>= 16.2.0), libjpeg62 (>= 3.2.0), libpng16-16 (>= 1.6.59)
 Section: base
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: 099c6d90e08d22d7075be26be9551fa1
-SHA256sum: 64ad715fa54639f7b1d8a7480b3d9a806749d911e2192f612f27e8a9891b68d7
-Size: 54590
-Filename: aio-grab_1.0+git152+f61b468-r0_armv7ahf-neon.ipk
+MD5Sum: 0358a4fa2d457d27c2e964d08d05d4a0
+SHA256sum: a3d787a60a0913796728b3eec9d9a3bdb8c3f6a424cecfa0531a55cfa4d212a6
+Size: 54592
+Filename: aio-grab_1.0+git153+769e43a-r0_armv7ahf-neon.ipk
 Source: aio-grab.bb
 Description: aio-grab version 1.0+git-r0
 OE: aio-grab
@@ -6610,15 +6610,15 @@ License: GPL-2.0-or-later AND LGPL-2.1-or-later
 Priority: optional
 
 Package: exteplayer3-dbg
-Version: 191+gitr669+d421ee9-r0
+Version: 191+gitr682+7b53ce3-r0
 Recommends: glibc-dbg, libavcodec-dbg, libavformat-dbg, libavutil-dbg, libswresample-dbg, libswscale-dbg
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4b6bff375632e71c2d5ae2e10abcfd0a
-SHA256sum: 85829734c940a94e3da2e1fecd9544ea9c30b327cfec0870c0e2279f201fcfd4
-Size: 30476
-Filename: exteplayer3-dbg_191+gitr669+d421ee9-r0_armv7ahf-neon.ipk
+MD5Sum: e78050c798d7c9caddb023a6463b433a
+SHA256sum: 543983dc5188d055b21814cf56e34ef1c8344ac34a9f78bbc6a025808293a896
+Size: 31764
+Filename: exteplayer3-dbg_191+gitr682+7b53ce3-r0_armv7ahf-neon.ipk
 Source: exteplayer3_191.bb
 Description: exteplayer3 - media player for E2 - Debugging files
 OE: exteplayer3
@@ -6626,15 +6626,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: exteplayer3-dev
-Version: 191+gitr669+d421ee9-r0
-Recommends: exteplayer3 (= 191+gitr669+d421ee9-r0), ffmpeg-dev, glibc-dev, libavcodec-dev, libavformat-dev, libavutil-dev, libswresample-dev, libswscale-dev
+Version: 191+gitr682+7b53ce3-r0
+Recommends: exteplayer3 (= 191+gitr682+7b53ce3-r0), ffmpeg-dev, glibc-dev, libavcodec-dev, libavformat-dev, libavutil-dev, libswresample-dev, libswscale-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a11afd8b00de17501bdf489586bdce77
-SHA256sum: 0ffff8cf2d6e793ee7c45aa4e64ac091d1bedb3c74143a3584d68cf572cdcfe1
+MD5Sum: 26caf81aa2d37ca1bb9b13f8f24fb4b7
+SHA256sum: 0c61a268437a27f164a0fddefc3b82dcd23959150a22a70aed64245ccf1dc2e5
 Size: 714
-Filename: exteplayer3-dev_191+gitr669+d421ee9-r0_armv7ahf-neon.ipk
+Filename: exteplayer3-dev_191+gitr682+7b53ce3-r0_armv7ahf-neon.ipk
 Source: exteplayer3_191.bb
 Description: exteplayer3 - media player for E2 - Development files
 OE: exteplayer3
@@ -6642,15 +6642,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: exteplayer3
-Version: 191+gitr669+d421ee9-r0
-Depends: ffmpeg, libavcodec63 (>= 9.1+git128574+8012bd6), libavformat63 (>= 9.1+git128574+8012bd6), libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git), libswresample7 (>= 9.1+git128574+8012bd6), libswscale10 (>= 9.1+git128574+8012bd6)
+Version: 191+gitr682+7b53ce3-r0
+Depends: ffmpeg, libavcodec63 (>= 9.1+git128575+6642cd7), libavformat63 (>= 9.1+git128575+6642cd7), libavutil61 (>= 9.1+git128575+6642cd7), libc6 (>= 2.44+git), libswresample7 (>= 9.1+git128575+6642cd7), libswscale10 (>= 9.1+git128575+6642cd7)
 Section: multimedia
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e79f3c7ba03bebbb3ead019eb3e87723
-SHA256sum: deb301b9d8ef5b4faccd569fd783bb294fb620ee6c6ae33c5e9d7b9d101c01a2
-Size: 306666
-Filename: exteplayer3_191+gitr669+d421ee9-r0_armv7ahf-neon.ipk
+MD5Sum: 789b19354187e0f551885cb18e592547
+SHA256sum: 14658bd848e1546b8c7cc1f403c94bb3fad6bc5a17b256811c3153fe781bd21c
+Size: 317650
+Filename: exteplayer3_191+gitr682+7b53ce3-r0_armv7ahf-neon.ipk
 Source: exteplayer3_191.bb
 Description: exteplayer3 - media player for E2
 OE: exteplayer3
@@ -6793,15 +6793,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: ffmpeg-dbg
-Version: 9.1+git128574+8012bd6-r0
+Version: 9.1+git128575+6642cd7-r0
 Recommends: alsa-lib-dbg, dav1d-dbg, freetype-dbg, glibc-dbg, libavcodec-dbg, libavdevice-dbg, libavfilter-dbg, libavformat-dbg, libavutil-dbg, libbluray-dbg, libbz2-dbg, libcrypto-dbg, liblzma-dbg, libssl-dbg, libswresample-dbg, libswscale-dbg, libx11-dbg, libxcb-dbg, libxcb-shape-dbg, libxcb-shm-dbg, libxcb-xfixes-dbg, libxext-dbg, libxml2-dbg, libxv-dbg, rtmpdump-dbg, srt-dbg, x264-dbg, zlib-dbg
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 47cb5fc81b0d80958564da3bbcb80704
-SHA256sum: 15706ca878d2c01be8f56ed8d543d84d9a14b3f6ea21b943fec8fae46078f999
-Size: 42213224
-Filename: ffmpeg-dbg_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
+MD5Sum: 662a7815d22f44002e5c935d2e8240af
+SHA256sum: ed3b536ca35f37c86b5d66e47bb626d6c44cdd8bca6a9d5fbc6e3c83a8d0df9a
+Size: 42212392
+Filename: ffmpeg-dbg_9.1+git128575+6642cd7-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video. - Debugging files
 OE: ffmpeg
@@ -6810,16 +6810,16 @@ License: GPL-2.0-or-later AND LGPL-2.1-or-later AND ISC AND MIT AND BSD-2-Clause
 Priority: optional
 
 Package: ffmpeg-dev
-Version: 9.1+git128574+8012bd6-r0
+Version: 9.1+git128575+6642cd7-r0
 Depends: libavcodec, libavdevice, libavfilter, libavformat, libavutil, libswresample, libswscale
-Recommends: alsa-lib-dev, bzip2-dev, dav1d-dev, ffmpeg (= 9.1+git128574+8012bd6-r0), freetype-dev, glibc-dev, libavcodec-dev, libavdevice-dev, libavfilter-dev, libavformat-dev, libavutil-dev, libbluray-dev, libbz2-dev, libcrypto-dev, liblzma-dev, libogg-dev, librtmp-dev, libssl-dev, libswresample-dev, libswscale-dev, libtheora-dev, libx11-dev, libxcb-dev, libxcb-shape-dev, libxcb-shm-dev, libxcb-xfixes-dev, libxext-dev, libxml2-dev, libxv-dev, openssl-dev, rtmpdump-dev, srt-dev, x264-dev, x265-dev, xz-dev, zlib-dev
+Recommends: alsa-lib-dev, bzip2-dev, dav1d-dev, ffmpeg (= 9.1+git128575+6642cd7-r0), freetype-dev, glibc-dev, libavcodec-dev, libavdevice-dev, libavfilter-dev, libavformat-dev, libavutil-dev, libbluray-dev, libbz2-dev, libcrypto-dev, liblzma-dev, libogg-dev, librtmp-dev, libssl-dev, libswresample-dev, libswscale-dev, libtheora-dev, libx11-dev, libxcb-dev, libxcb-shape-dev, libxcb-shm-dev, libxcb-xfixes-dev, libxext-dev, libxml2-dev, libxv-dev, openssl-dev, rtmpdump-dev, srt-dev, x264-dev, x265-dev, xz-dev, zlib-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a6b1642e4e6e71d5e7c6ce1e103bc57f
-SHA256sum: 5310640dc48bc745f96c23587cf15fe4936c1607db8fdeb8212caf788279d489
-Size: 319682
-Filename: ffmpeg-dev_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
+MD5Sum: 8a17fea16b93e2cd749418a7e751e109
+SHA256sum: 0ac2f65f09ea95ddf391cb921ac099a37d62ccc4f648217b1528cafef8f2a090
+Size: 319670
+Filename: ffmpeg-dev_9.1+git128575+6642cd7-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video. - Development files
 OE: ffmpeg
@@ -6828,14 +6828,14 @@ License: GPL-2.0-or-later AND LGPL-2.1-or-later AND ISC AND MIT AND BSD-2-Clause
 Priority: optional
 
 Package: ffmpeg-examples
-Version: 9.1+git128574+8012bd6-r0
+Version: 9.1+git128575+6642cd7-r0
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e7c91f7d87da614eb9067353c8c1f5eb
-SHA256sum: 90f09992c900d598f0f965064fb0578f90d8f06733ddc543dc3ddbf730cc9a57
-Size: 49330
-Filename: ffmpeg-examples_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
+MD5Sum: e1c521ec85b03ed6c4fb5190088fa510
+SHA256sum: 75d4f168fc61f39554c0cd83c5b1c396a19ffab8656f0478ab84e17a1f69eae2
+Size: 49328
+Filename: ffmpeg-examples_9.1+git128575+6642cd7-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -6844,15 +6844,15 @@ License: GPL-2.0-or-later AND LGPL-2.1-or-later AND ISC AND MIT AND BSD-2-Clause
 Priority: optional
 
 Package: ffmpeg
-Version: 9.1+git128574+8012bd6-r0
-Depends: libavcodec63 (>= 9.1+git128574+8012bd6), libavdevice63 (>= 9.1+git128574+8012bd6), libavfilter12 (>= 9.1+git128574+8012bd6), libavformat63 (>= 9.1+git128574+8012bd6), libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git), libswresample7 (>= 9.1+git128574+8012bd6), libswscale10 (>= 9.1+git128574+8012bd6), libz1 (>= 1.3.2)
+Version: 9.1+git128575+6642cd7-r0
+Depends: libavcodec63 (>= 9.1+git128575+6642cd7), libavdevice63 (>= 9.1+git128575+6642cd7), libavfilter12 (>= 9.1+git128575+6642cd7), libavformat63 (>= 9.1+git128575+6642cd7), libavutil61 (>= 9.1+git128575+6642cd7), libc6 (>= 2.44+git), libswresample7 (>= 9.1+git128575+6642cd7), libswscale10 (>= 9.1+git128575+6642cd7), libz1 (>= 1.3.2)
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 6cfe8efb9ace079b56ee04c81b309765
-SHA256sum: 867340bf84cd8b3c8707282a40ca5c26d4afdb845f8db25f8bebe2ea6f215c3c
-Size: 275232
-Filename: ffmpeg_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
+MD5Sum: 9680dea3624faccfe7f3de7e9d7408d5
+SHA256sum: ef829fc0e712007c67e68726da08db37d927f30ef3bd2c2a15feaff09709b41f
+Size: 275226
+Filename: ffmpeg_9.1+git128575+6642cd7-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -25553,15 +25553,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: gstplayer2-dbg
-Version: 72+e6ed5fd-r0
+Version: 10049-git72+e6ed5fd-r0
 Recommends: glib-2.0-dbg, glibc-dbg, gstreamer1.0-dbg, libgstpbutils-1.0-dbg, libgsttag-1.0-dbg, libgstvideo-1.0-dbg
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 6f42104b794e6017fd09b9bd53008f29
-SHA256sum: 042badf4fd7c081dc9076548550219f387d01de57c82617f97b0cbf21eedae57
-Size: 709522
-Filename: gstplayer2-dbg_72+e6ed5fd-r0_armv7ahf-neon.ipk
+MD5Sum: 356b67fcf8f948023747e984751df281
+SHA256sum: 4037ec9793db70bd12a902c12f1f89d8dad821b18d32bdf9388987d83965f7e4
+Size: 709530
+Filename: gstplayer2-dbg_10049-git72+e6ed5fd-r0_armv7ahf-neon.ipk
 Source: gstplayer2_git.bb
 Description: gstplayer2 - GStreamer media player for E2iPlayer and ServiceApp - Debugging files
 OE: gstplayer2
@@ -25570,15 +25570,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: gstplayer2-dev
-Version: 72+e6ed5fd-r0
-Recommends: glib-2.0-dev, glibc-dev, gstplayer2 (= 72+e6ed5fd-r0), gstreamer1.0-dev, gstreamer1.0-plugins-base-dev, libgstpbutils-1.0-dev, libgsttag-1.0-dev, libgstvideo-1.0-dev
+Version: 10049-git72+e6ed5fd-r0
+Recommends: glib-2.0-dev, glibc-dev, gstplayer2 (= 10049-git72+e6ed5fd-r0), gstreamer1.0-dev, gstreamer1.0-plugins-base-dev, libgstpbutils-1.0-dev, libgsttag-1.0-dev, libgstvideo-1.0-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 96028b77666cf6c6486eed13a20e922f
-SHA256sum: a040be77533237d1d3d9f19f45c46df3642417634afd720e444b78542eadec1e
-Size: 848
-Filename: gstplayer2-dev_72+e6ed5fd-r0_armv7ahf-neon.ipk
+MD5Sum: 6a7d019b0a8c17011f78c445dafc92c0
+SHA256sum: f3b70b854bf62de903cd22fc1cee44a1ef174cfaf8890f9fc3a6b80f8a0b63f7
+Size: 856
+Filename: gstplayer2-dev_10049-git72+e6ed5fd-r0_armv7ahf-neon.ipk
 Source: gstplayer2_git.bb
 Description: gstplayer2 - GStreamer media player for E2iPlayer and ServiceApp - Development files
 OE: gstplayer2
@@ -25587,16 +25587,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: gstplayer2
-Version: 72+e6ed5fd-r0
+Version: 10049-git72+e6ed5fd-r0
 Depends: gstreamer1.0 (>= 1.28.10), libc6 (>= 2.44+git), libglib-2.0-0 (>= 2.90.0), libgstpbutils-1.0-0 (>= 1.28.10), libgsttag-1.0-0 (>= 1.28.10), libgstvideo-1.0-0 (>= 1.28.10)
 Recommends: gst-ifdsrc, gstreamer1.0-plugin-subsink
 Section: multimedia
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7e13fdfb0ec40011206de5e63d4fa291
-SHA256sum: ad2af870a5b3f86bc82de18add52debb183a5e31d93bd5fa28d2c5806b017d9a
-Size: 153512
-Filename: gstplayer2_72+e6ed5fd-r0_armv7ahf-neon.ipk
+MD5Sum: d4fee8c2b19b1e4763c37d4860eb0bb0
+SHA256sum: a862778e59f62a22d7d25a3cd431464d44e447ab393bbeb3d75bd40b5cbccff0
+Size: 153344
+Filename: gstplayer2_10049-git72+e6ed5fd-r0_armv7ahf-neon.ipk
 Source: gstplayer2_git.bb
 Description: gstplayer2 - GStreamer media player for E2iPlayer and ServiceApp
 OE: gstplayer2
@@ -25707,12 +25707,12 @@ Priority: optional
 
 Package: gstreamer1.0-libav
 Version: 1.28.10-r0
-Depends: gstreamer1.0 (>= 1.28.10), libavcodec63 (>= 9.1+git128574+8012bd6), libavfilter12 (>= 9.1+git128574+8012bd6), libavformat63 (>= 9.1+git128574+8012bd6), libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git), libglib-2.0-0 (>= 2.90.0), libgstaudio-1.0-0 (>= 1.28.10), libgstpbutils-1.0-0 (>= 1.28.10), libgstvideo-1.0-0 (>= 1.28.10)
+Depends: gstreamer1.0 (>= 1.28.10), libavcodec63 (>= 9.1+git128575+6642cd7), libavfilter12 (>= 9.1+git128575+6642cd7), libavformat63 (>= 9.1+git128575+6642cd7), libavutil61 (>= 9.1+git128575+6642cd7), libc6 (>= 2.44+git), libglib-2.0-0 (>= 2.90.0), libgstaudio-1.0-0 (>= 1.28.10), libgstpbutils-1.0-0 (>= 1.28.10), libgstvideo-1.0-0 (>= 1.28.10)
 Section: multimedia
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e5c287b94510aef18156d4b522aed476
-SHA256sum: 623ad315c9fc7806fcb087e0d4d877a63da2180ec9718c114900fdbd65af1d98
+MD5Sum: c5f6088ede806256478e40a929942a5a
+SHA256sum: 789dd7b8800099ff28e3e57746f2e775ff83462a2e366103a5a1bc456baabc06
 Size: 128900
 Filename: gstreamer1.0-libav_1.28.10-r0_armv7ahf-neon.ipk
 Source: gstreamer1.0-libav_1.28.5.bb
@@ -37143,16 +37143,16 @@ License: LGPL-2.1-or-later
 Priority: optional
 
 Package: libavcodec63
-Version: 9.1+git128574+8012bd6-r0
-Depends: dav1d (>= 1.5.4), libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git), liblzma5 (>= 5.8.4), libswresample7 (>= 9.1+git128574+8012bd6), libx264-165 (>= r3039+git), libz1 (>= 1.3.2)
+Version: 9.1+git128575+6642cd7-r0
+Depends: dav1d (>= 1.5.4), libavutil61 (>= 9.1+git128575+6642cd7), libc6 (>= 2.44+git), liblzma5 (>= 5.8.4), libswresample7 (>= 9.1+git128575+6642cd7), libx264-165 (>= r3039+git), libz1 (>= 1.3.2)
 Provides: libavcodec
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9e3dc0c56ada71dadc32c66737a68ae5
-SHA256sum: b187141c12a357e2f32127ed682b70c0ad9b94d27a6baa9043cd1088f02a1339
-Size: 7591286
-Filename: libavcodec63_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
+MD5Sum: 1f68e049b24e0da8d09c20cf3ddb7192
+SHA256sum: d4a2414c0892047c3a4fa0418cdec33e99239036803ee6d05d8cc8eaaeaa3070
+Size: 7591280
+Filename: libavcodec63_9.1+git128575+6642cd7-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -37161,16 +37161,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: libavdevice63
-Version: 9.1+git128574+8012bd6-r0
-Depends: libasound2 (>= 1.2.16.1), libavcodec63 (>= 9.1+git128574+8012bd6), libavfilter12 (>= 9.1+git128574+8012bd6), libavformat63 (>= 9.1+git128574+8012bd6), libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git), libx11-6 (>= 1.8.13), libxcb-shape0 (>= 1.17.0), libxcb-shm0 (>= 1.17.0), libxcb-xfixes0 (>= 1.17.0), libxcb1 (>= 1.17.0), libxext6 (>= 1.3.7), libxv1 (>= 1.0.13)
+Version: 9.1+git128575+6642cd7-r0
+Depends: libasound2 (>= 1.2.16.1), libavcodec63 (>= 9.1+git128575+6642cd7), libavfilter12 (>= 9.1+git128575+6642cd7), libavformat63 (>= 9.1+git128575+6642cd7), libavutil61 (>= 9.1+git128575+6642cd7), libc6 (>= 2.44+git), libx11-6 (>= 1.8.13), libxcb-shape0 (>= 1.17.0), libxcb-shm0 (>= 1.17.0), libxcb-xfixes0 (>= 1.17.0), libxcb1 (>= 1.17.0), libxext6 (>= 1.3.7), libxv1 (>= 1.0.13)
 Provides: libavdevice
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 02171464162aacc49ec91f30e5a344cc
-SHA256sum: f0b285862159c5d72697d4919f0a2259404ef34f85b208145c187c38313512fe
-Size: 43148
-Filename: libavdevice63_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
+MD5Sum: b00015ff3e24766b0a5d9f91105bc622
+SHA256sum: 8807778e45b4a05d0c78d9871ddda890e91e0063a74864a037f6ec0f29769045
+Size: 43152
+Filename: libavdevice63_9.1+git128575+6642cd7-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -37179,16 +37179,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: libavfilter12
-Version: 9.1+git128574+8012bd6-r0
-Depends: libavcodec63 (>= 9.1+git128574+8012bd6), libavformat63 (>= 9.1+git128574+8012bd6), libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git), libfreetype6 (>= 2.15.0), libswresample7 (>= 9.1+git128574+8012bd6), libswscale10 (>= 9.1+git128574+8012bd6)
+Version: 9.1+git128575+6642cd7-r0
+Depends: libavcodec63 (>= 9.1+git128575+6642cd7), libavformat63 (>= 9.1+git128575+6642cd7), libavutil61 (>= 9.1+git128575+6642cd7), libc6 (>= 2.44+git), libfreetype6 (>= 2.15.0), libswresample7 (>= 9.1+git128575+6642cd7), libswscale10 (>= 9.1+git128575+6642cd7)
 Provides: libavfilter
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 385691721b8c9c877b58304f06cb75b3
-SHA256sum: 70c9c7f8a466250efabcd21e21de9d4b43d95129f2ce5c43e82a223919e42877
-Size: 2115406
-Filename: libavfilter12_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
+MD5Sum: 971df22e0dd4db69518770e2ae06a411
+SHA256sum: 86073faad570159f34afb50cb7ebda17774de0b7c09b9f21c6dc1b541bfdd25f
+Size: 2115410
+Filename: libavfilter12_9.1+git128575+6642cd7-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -37197,16 +37197,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: libavformat63
-Version: 9.1+git128574+8012bd6-r0
-Depends: libavcodec63 (>= 9.1+git128574+8012bd6), libavutil61 (>= 9.1+git128574+8012bd6), libbluray (>= v1.4.0+git3077+7121a00), libbz2-1 (>= 1.0.8), libc6 (>= 2.44+git), libcrypto4 (>= 4.1.0), libsrt1.5 (>= 1.5.7), libssl4 (>= 4.1.0), libxml2 (>= 2.15.4), libz1 (>= 1.3.2), rtmpdump (>= 2.6+git)
+Version: 9.1+git128575+6642cd7-r0
+Depends: libavcodec63 (>= 9.1+git128575+6642cd7), libavutil61 (>= 9.1+git128575+6642cd7), libbluray (>= v1.4.0+git3077+7121a00), libbz2-1 (>= 1.0.8), libc6 (>= 2.44+git), libcrypto4 (>= 4.1.0), libsrt1.5 (>= 1.5.7), libssl4 (>= 4.1.0), libxml2 (>= 2.15.4), libz1 (>= 1.3.2), rtmpdump (>= 2.6+git)
 Provides: libavformat
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9e8259e3e705f158dbe7a29d9673de6a
-SHA256sum: b19e0493c64434d5238e8e920f41648514c97364eca5c422fb55054a88da94fe
-Size: 1322030
-Filename: libavformat63_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
+MD5Sum: 4fb801f9221d4136a20748740ce2e26e
+SHA256sum: 4087bd32fcd64910421c0052539779032e34480d40b693aa06ced6b3f7cd110b
+Size: 1322028
+Filename: libavformat63_9.1+git128575+6642cd7-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -37268,16 +37268,16 @@ License: BSD-2-Clause AND BSD-3-Clause AND IJG
 Priority: optional
 
 Package: libavutil61
-Version: 9.1+git128574+8012bd6-r0
+Version: 9.1+git128575+6642cd7-r0
 Depends: libc6 (>= 2.44+git), libcrypto4 (>= 4.1.0)
 Provides: libavutil
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9f99dc008d8549ae25a2a081ea230120
-SHA256sum: 70cdf03b9bbbc00a5901098a6a816be970f6dbc5abf02e8c10257d9424f94f49
+MD5Sum: a84fecf6a1b90fafc5f9afcf8af7a587
+SHA256sum: b929a07bb54d46b2edd1f6228cfd439d101d1f5e75e11118ab7002d135484512
 Size: 386688
-Filename: libavutil61_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
+Filename: libavutil61_9.1+git128575+6642cd7-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -53256,16 +53256,16 @@ License: GPL-3.0-or-later WITH GCC-exception-3.1
 Priority: optional
 
 Package: libswresample7
-Version: 9.1+git128574+8012bd6-r0
-Depends: libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git)
+Version: 9.1+git128575+6642cd7-r0
+Depends: libavutil61 (>= 9.1+git128575+6642cd7), libc6 (>= 2.44+git)
 Provides: libswresample
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 464863c844386fa6e26f72818efa269b
-SHA256sum: db479a84a027b4ff7508f964c56d57e0602583bfd9e6a476be0ef1ba5dc2b9a4
-Size: 66934
-Filename: libswresample7_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
+MD5Sum: 98d21a725016eb6b8a1ca8a4efb7f805
+SHA256sum: 0c2787533cce009f7ce25c10ab6a776ab30f5b0b7eb204477b221180bd7a1a80
+Size: 66940
+Filename: libswresample7_9.1+git128575+6642cd7-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -53274,16 +53274,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: libswscale10
-Version: 9.1+git128574+8012bd6-r0
-Depends: libavutil61 (>= 9.1+git128574+8012bd6), libc6 (>= 2.44+git)
+Version: 9.1+git128575+6642cd7-r0
+Depends: libavutil61 (>= 9.1+git128575+6642cd7), libc6 (>= 2.44+git)
 Provides: libswscale
 Section: libs
 Architecture: armv7ahf-neon
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 28060fc334fa362b52d7478f0c5b036c
-SHA256sum: a9e0d0796b3b16158de9a1635523659fa70837acdad5cc1dc3e30372f393892d
+MD5Sum: 2a661375dee646f1df285bc10d9f978a
+SHA256sum: faa16e53a2a081cd6e11cfaae526904648f5f75be70a07cc08e5f906c03d5699
 Size: 649476
-Filename: libswscale10_9.1+git128574+8012bd6-r0_armv7ahf-neon.ipk
+Filename: libswscale10_9.1+git128575+6642cd7-r0_armv7ahf-neon.ipk
 Source: ffmpeg_9.1.bb
 Description: A complete, cross-platform solution to record, convert and stream audio and video.
 OE: ffmpeg
@@ -66998,14 +66998,14 @@ License: BSD-2-Clause
 Priority: optional
 
 Package: openpli-bootlogo-dbg
-Version: 20261231-r1
+Version: 20270101-r1
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: 45f1ef53de2188ab1efe4114ca6dabfb
-SHA256sum: 6897fa4decd09587f6b516e72858e4cbeb344cca450203fcbb8b4ba6164a4923
+MD5Sum: 9fe58431c60a745844d5d2d5f620ea10
+SHA256sum: c0c48824ff67d82d8d79d120e25f3de1cee4bf69a778dc89de3556f53bee2249
 Size: 568
-Filename: openpli-bootlogo-dbg_20261231-r1_armv7ahf-neon.ipk
+Filename: openpli-bootlogo-dbg_20270101-r1_armv7ahf-neon.ipk
 Source: openpli-bootlogo.bb
 Description: openpli-bootlogo version 1.0-r1 - Debugging files
 OE: openpli-bootlogo
@@ -67013,15 +67013,15 @@ License: CC-BY-NC-ND-4.0
 Priority: required
 
 Package: openpli-bootlogo-dev
-Version: 20261231-r1
-Recommends: initscripts-dev, openpli-bootlogo (= 20261231-r1), showiframe-dev, update-rc.d-dev
+Version: 20270101-r1
+Recommends: initscripts-dev, openpli-bootlogo (= 20270101-r1), showiframe-dev, update-rc.d-dev
 Section: devel
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: 7136f7dfcac8fa5c68031ded02b03041
-SHA256sum: 6f89a872948efbe71aacfb9059e07eb3a901c6657dac45f844d59b8f69f09ff2
+MD5Sum: 34dc9a47a4e97ca357dcbfabbc754f50
+SHA256sum: 03ff8189b6d5f151edc55e7dd7d7ef7442ae3dbe96ab8d2dd3328ff004b915b3
 Size: 632
-Filename: openpli-bootlogo-dev_20261231-r1_armv7ahf-neon.ipk
+Filename: openpli-bootlogo-dev_20270101-r1_armv7ahf-neon.ipk
 Source: openpli-bootlogo.bb
 Description: openpli-bootlogo version 1.0-r1 - Development files
 OE: openpli-bootlogo
@@ -67029,16 +67029,16 @@ License: CC-BY-NC-ND-4.0
 Priority: required
 
 Package: openpli-bootlogo
-Version: 20261231-r1
+Version: 20270101-r1
 Depends: showiframe
 Recommends: update-rc.d
 Section: base
 Architecture: armv7ahf-neon
 Maintainer: PLi team
-MD5Sum: 3788c00dbcfe9f8d67b8c836d5ee9bd8
-SHA256sum: 47829de94eed2a5c997096548e6dd7421bed1a7ebcdf3015523d64697ef28220
+MD5Sum: e0222bf6ad24b7913d06bb208be35e01
+SHA256sum: 4d5e6a7c571ff2d2b4a35b50abf89e9abac5c60ac8ae8cc63776321ab7efb35d
 Size: 294286
-Filename: openpli-bootlogo_20261231-r1_armv7ahf-neon.ipk
+Filename: openpli-bootlogo_20270101-r1_armv7ahf-neon.ipk
 Source: openpli-bootlogo.bb
 Description: openpli-bootlogo version 1.0-r1
 OE: openpli-bootlogo
